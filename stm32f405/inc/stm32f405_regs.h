@@ -40,6 +40,7 @@ typedef struct {
 #define I2C1_BASE       (APB1PERIPH_BASE + 0x5400UL)
 #define PWR_BASE        (APB1PERIPH_BASE + 0x7000UL)
 
+#define USART1_BASE     (APB2PERIPH_BASE + 0x1000UL)
 #define ADC1_BASE       (APB2PERIPH_BASE + 0x2000UL)
 #define ADC_COMMON_BASE (APB2PERIPH_BASE + 0x2300UL)
 
@@ -183,6 +184,7 @@ typedef struct {
 #define TIM3        ((TIM_TypeDef *)TIM3_BASE)
 #define TIM4        ((TIM_TypeDef *)TIM4_BASE)
 #define I2C1        ((I2C_TypeDef *)I2C1_BASE)
+#define USART1      ((USART_TypeDef *)USART1_BASE)
 #define USART2      ((USART_TypeDef *)USART2_BASE)
 #define ADC1        ((ADC_TypeDef *)ADC1_BASE)
 #define ADC_COMMON  ((ADC_Common_TypeDef *)ADC_COMMON_BASE)

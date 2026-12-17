@@ -11,6 +11,7 @@ A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller progr
   - **Production UI**: 128×64 I²C OLED, EC11 rotary encoder (menu navigate & select only), dedicated **`PROG`** tactile button (**2.0 s push-and-hold** to arm & execute), 3.3 V inline-ASM `WS2812B` RGB status LED (Green / Blue / Amber / Red `1–9` error blink codes), and piezo buzzer.
   - **Production Menu**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #`, `Batch / Auto-Show Last Report`, `Enter MSC Mode`, and `Self-Test`.
   - **Timestamped CSV Reports**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs `date,time,device_serial,status,...` to `<package>_report.csv` in the microSD root.
+- **Optional Wi-Fi Web UI Header (`J7`)**: 8-pin 2.54 mm expansion header (`+5V`, `+3V3`, `GND`, `USART1` `PA9`/`PA10`, `EN`/`IO0`/`RTS`) for a drop-in ESP32-C3/S3 or STM Wi-Fi module hosting a drag-and-drop browser UI (see [docs/wifi_webui.md](docs/wifi_webui.md)).
 - **PC-Tethered Mode**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`).
 
 ## Repository Layout
@@ -20,7 +21,8 @@ universal_programmer/
 ├── Makefile                    # Builds & tests both pc/ and stm32f405/
 ├── project.md                  # Full system architecture & specification
 ├── docs/
-│   └── programmable_dut_supply.md  # Future Rev 2 note (1.1V–5.0V buck-boost DUT supply)
+│   ├── programmable_dut_supply.md  # Future Rev 2 note (1.1V–5.0V buck-boost DUT supply)
+│   └── wifi_webui.md               # Optional J7 Wi-Fi companion header & browser Web UI spec
 ├── pc/                         # C++20 host CLI (.upkg packer/inspector & CSV report analyzer)
 ├── kicad/                      # KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints

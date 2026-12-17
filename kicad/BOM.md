@@ -28,6 +28,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 0.96"/1.3" 128×64 I²C OLED module header |
 | `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG |
 | `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
+| `J7` | 1 | 1×8 2.54 mm Header *(Optional)* | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical` | Optional ESP32 / STM Wi-Fi daughterboard header (`+5V`, `+3V3`, `GND`, `USART1`, `EN`, `IO0`, `RTS`) |
 | `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (menu navigate & select only) |
 | `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button |
 | `BT1` | 1 | `3034` | Keystone Electronics | `Battery:BatteryHolder_Keystone_3034_1x20mm` | SMD CR2032 coin-cell holder (`VBAT` RTC) |

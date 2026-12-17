@@ -26,6 +26,7 @@ FW_SRCS := \
 	src/target_jtag.c \
 	src/target_updi.c \
 	src/target_spi_i2c.c \
+	src/wifi_bridge.c \
 	src/main.c
 
 FW_OBJS := $(patsubst src/%.c,$(OBJ_DIR)/%.o,$(FW_SRCS))

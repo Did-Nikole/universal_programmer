@@ -8696,6 +8696,323 @@
     		)
     		(embedded_fonts no)
     	)
+  
+    (symbol "Connector_Generic:Conn_01x08"
+    		(pin_names
+    			(offset 1.016)
+    			(hide yes)
+    		)
+    		(exclude_from_sim no)
+    		(in_bom yes)
+    		(on_board yes)
+    		(property "Reference" "J"
+    			(at 0 10.16 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Value" "Conn_01x08"
+    			(at 0 -12.7 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Footprint" ""
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "Datasheet" "~"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "ki_keywords" "connector"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "ki_fp_filters" "Connector*:*_1x??_*"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(symbol "Conn_01x08_1_1"
+    			(rectangle
+    				(start -1.27 8.89)
+    				(end 1.27 -11.43)
+    				(stroke
+    					(width 0.254)
+    					(type default)
+    				)
+    				(fill
+    					(type background)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 7.747)
+    				(end 0 7.493)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 5.207)
+    				(end 0 4.953)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 2.667)
+    				(end 0 2.413)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 0.127)
+    				(end 0 -0.127)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 -2.413)
+    				(end 0 -2.667)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 -4.953)
+    				(end 0 -5.207)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 -7.493)
+    				(end 0 -7.747)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(rectangle
+    				(start -1.27 -10.033)
+    				(end 0 -10.287)
+    				(stroke
+    					(width 0.1524)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 7.62 0)
+    				(length 3.81)
+    				(name "Pin_1"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "1"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 5.08 0)
+    				(length 3.81)
+    				(name "Pin_2"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "2"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 2.54 0)
+    				(length 3.81)
+    				(name "Pin_3"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "3"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 0 0)
+    				(length 3.81)
+    				(name "Pin_4"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "4"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 -2.54 0)
+    				(length 3.81)
+    				(name "Pin_5"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "5"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 -5.08 0)
+    				(length 3.81)
+    				(name "Pin_6"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "6"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 -7.62 0)
+    				(length 3.81)
+    				(name "Pin_7"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "7"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin passive line
+    				(at -5.08 -10.16 0)
+    				(length 3.81)
+    				(name "Pin_8"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "8"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    		)
+    		(embedded_fonts no)
+    	)
   )
   (symbol (lib_id "Connector:USB_C_Receptacle_USB2.0_16P") (at 45.72 63.5 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
@@ -10391,11 +10708,11 @@
 
   (no_connect (at 185.42 154.94) (uuid "2f5abe46-895a-469b-9543-c93907e5c729"))
 
-  (no_connect (at 236.22 71.12) (uuid "2c526293-9d0e-4843-8c9d-e8ca179ff8e8"))
 
-  (no_connect (at 236.22 73.66) (uuid "a76418db-11a3-4df0-b676-1dac43cebe40"))
 
-  (no_connect (at 236.22 76.2) (uuid "1c647fa6-6606-47f9-a6c9-4264775fb6fc"))
+
+
+
 
   (no_connect (at 236.22 88.9) (uuid "c5f60f96-3d61-450a-9937-b68eeb49e0a4"))
 
@@ -10409,9 +10726,9 @@
 
   (no_connect (at 236.22 121.92) (uuid "de396426-a3c2-4608-ba91-6d8fd44ae3f8"))
 
-  (no_connect (at 236.22 152.4) (uuid "4bf63730-7163-4f2d-bf67-03c16bd120f9"))
 
-  (no_connect (at 236.22 154.94) (uuid "9af0599a-1beb-4235-b35b-2eff538a63c7"))
+
+
 
   (no_connect (at 236.22 170.18) (uuid "a82671ba-e53e-41cb-8d6f-62e68139d95c"))
 
@@ -10515,6 +10832,28 @@
     (instances
       (project "universal_programmer_stm32f407vg"
         (path "/11111111-2222-4333-8444-555555555555" (reference "R32") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Connector_Generic:Conn_01x08") (at 246.38 236.22 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4c33509d-0718-4c9c-adc0-59a3f6d776d7")
+    (property "Reference" "J7" (at 246.38 232.41 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "WIFI_EXP_8P" (at 246.38 240.03 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 246.38 236.22 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 246.38 236.22 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "6a254b1e-9f82-41ed-850d-ab865ae9c120"))
+    (pin "2" (uuid "8ed53076-9a90-4907-8a03-7972d3a59893"))
+    (pin "3" (uuid "da8c5703-f4a7-4f21-9388-f2d5433d4ccc"))
+    (pin "4" (uuid "d1137d62-8534-4eb6-9aaa-29c4b612960a"))
+    (pin "5" (uuid "f0cbcd37-d0f0-4438-a2c8-c6a0ee3e3bd0"))
+    (pin "6" (uuid "50bbdbdb-d701-43bc-965f-2e469f382dad"))
+    (pin "7" (uuid "628b5eea-9df5-4e6c-8e32-f2500c83d781"))
+    (pin "8" (uuid "4c3d7b63-5d68-4313-9ad5-c56583befa0f"))
+    (instances
+      (project "universal_programmer_stm32f407vg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "J7") (unit 1))
       )
     )
   )
@@ -12246,5 +12585,71 @@
     (at 236.22 116.84 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "d2b14ad5-5b55-4470-9c45-c833236abc7c")
+  )
+
+  (label "+5V"
+    (at 241.3 228.6 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "73f02510-28fa-4bc4-83ac-609d53dbf836")
+  )
+  (label "+3V3"
+    (at 241.3 231.14 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "0a126d09-5f1f-44ea-a57f-ec51e6d9bf3c")
+  )
+  (label "GND"
+    (at 241.3 233.68 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "90242bab-42d9-4de2-810e-f186547afd21")
+  )
+  (label "WIFI_TX"
+    (at 241.3 236.22 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "afbc7a10-36a2-4790-a09b-970c50eb7a93")
+  )
+  (label "WIFI_RX"
+    (at 241.3 238.76 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "b41ad5f7-7050-499a-a6c2-d6eaef3d23e5")
+  )
+  (label "WIFI_EN"
+    (at 241.3 241.3 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "ffb07068-d913-4608-b158-2eec413bccef")
+  )
+  (label "WIFI_IO0"
+    (at 241.3 243.84 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "1eb7d2d5-ca6f-4ff9-99b1-7cba3ca83308")
+  )
+  (label "WIFI_RTS"
+    (at 241.3 246.38 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "b0e0c3af-ca62-4988-ad1f-e0974c036e5d")
+  )
+  (label "WIFI_RTS"
+    (at 236.22 71.12 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "aa4ff080-c892-4095-9c28-c1e268506c4d")
+  )
+  (label "WIFI_TX"
+    (at 236.22 73.66 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "947be06e-90d4-42fe-89ef-3a7c69d270bc")
+  )
+  (label "WIFI_RX"
+    (at 236.22 76.2 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "aa8ba412-dda8-42c4-9797-44462fcc87aa")
+  )
+  (label "WIFI_EN"
+    (at 236.22 152.4 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "5da96b10-ec0c-4fdc-ab0a-335f3401e073")
+  )
+  (label "WIFI_IO0"
+    (at 236.22 154.94 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "5f03aef7-e2e4-4952-8e39-3a58583d4932")
   )
 )

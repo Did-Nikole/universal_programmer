@@ -31,3 +31,5 @@
 | | `HV_PULSE_EN` | `PB10` | `DG419LDY` SPDT + `AO3401A` 12 V inject (10 kΩ pull-down) |
 | **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
 | | `HV_12V_SENSE` | `PA1` | `ADC1_IN1` (100 kΩ / 22 kΩ divider from `+12V_HV`) |
+| **Wi-Fi Header (`J7`, Optional)** | `WIFI_TX` / `WIFI_RX` | `PA9` / `PA10` | `USART1_TX` / `USART1_RX` (921.6 kbps – 2 Mbps companion link) |
+| | `WIFI_EN` / `WIFI_IO0` / `WIFI_RTS` | `PC6` / `PC7` / `PA8` | Module enable/reset, boot/IRQ, and flow-control handshake |

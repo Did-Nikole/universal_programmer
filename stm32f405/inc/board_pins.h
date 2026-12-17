@@ -66,6 +66,18 @@
 #define PIN_SD_CD_PORT      GPIOB
 #define PIN_SD_CD_BIT       15U /* PB15: microSD card detect (active-low) */
 
+/* Optional Wi-Fi Companion Header (J7: WIFI_EXP_8P) */
+#define PIN_WIFI_TX_PORT    GPIOA
+#define PIN_WIFI_TX_BIT     9U  /* PA9:  USART1_TX (AF7) */
+#define PIN_WIFI_RX_PORT    GPIOA
+#define PIN_WIFI_RX_BIT     10U /* PA10: USART1_RX (AF7) */
+#define PIN_WIFI_EN_PORT    GPIOC
+#define PIN_WIFI_EN_BIT     6U  /* PC6:  Wi-Fi module reset/enable */
+#define PIN_WIFI_IO0_PORT   GPIOC
+#define PIN_WIFI_IO0_BIT    7U  /* PC7:  Wi-Fi boot / IRQ */
+#define PIN_WIFI_RTS_PORT   GPIOA
+#define PIN_WIFI_RTS_BIT    8U  /* PA8:  Wi-Fi flow-control / busy */
+
 /* System time & ADC helpers implemented in system_stm32f405.c */
 #include <stdint.h>
 

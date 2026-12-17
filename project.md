@@ -240,7 +240,7 @@ universal_programmer/
 │   ├── src/
 │   ├── tests/
 │   └── build/
-├── docs/               # Future design notes (e.g. programmable_dut_supply.md — Option A)
+├── docs/               # Design notes (`programmable_dut_supply.md`, `wifi_webui.md`)
 ├── kicad/              # Phase 2: Processor-named KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
 │   ├── libs/           # Project-local KiCad libraries (st_emif: EMIF06-MSD02N16)
 │   ├── PINOUT.md
