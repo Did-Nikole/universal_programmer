@@ -69,7 +69,7 @@ make test
 - [docs/programmable_dut_supply.md](docs/programmable_dut_supply.md) — Rev 2 design note for a 1.1 V–5.0 V programmable DUT supply.
 
 ## Credits & License
-- **Company**: openapptnz
+- **Company**: [OpenApptNZ.com](https://OpenApptNZ.com)
 - **Author**: Nikole
 - **Co-Author**: Gemini
 - **License**: [MIT No Attribution (MIT-0)](LICENSE)
