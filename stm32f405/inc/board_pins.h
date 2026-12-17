@@ -1,0 +1,91 @@
+#pragma once
+
+/* Exact STM32F405RGT6 (LQFP64) pin assignments matching kicad/PINOUT.md */
+
+#define SYSCLK_HZ           168000000UL
+#define APB1_CLK_HZ         42000000UL
+#define APB2_CLK_HZ         84000000UL
+
+/* ADC Voltage Monitoring */
+#define PIN_VREF_SENSE_PORT GPIOA
+#define PIN_VREF_SENSE_BIT  0U  /* PA0: ADC1_IN0 (100k / 100k divider) */
+#define PIN_HV12_SENSE_PORT GPIOA
+#define PIN_HV12_SENSE_BIT  1U  /* PA1: ADC1_IN1 (100k / 22k divider) */
+
+/* UPDI + 12V HV Control */
+#define PIN_UPDI_TX_PORT    GPIOA
+#define PIN_UPDI_TX_BIT     2U  /* PA2: USART2_TX (AF7) */
+#define PIN_UPDI_RX_PORT    GPIOA
+#define PIN_UPDI_RX_BIT     3U  /* PA3: USART2_RX (AF7) */
+#define PIN_UPDI_DIR_PORT   GPIOB
+#define PIN_UPDI_DIR_BIT    14U /* PB14: SN74LVC1T45 DIR (1=TX, 0=RX) */
+#define PIN_HV_BOOST_PORT   GPIOB
+#define PIN_HV_BOOST_BIT    2U  /* PB2: MT3608 EN (10k pull-down) */
+#define PIN_HV_PULSE_PORT   GPIOB
+#define PIN_HV_PULSE_BIT    10U /* PB10: DG419DY IN + AO3401A gate (10k pull-down) */
+
+/* Target SWD / JTAG */
+#define PIN_SWDIO_PORT      GPIOA
+#define PIN_SWDIO_BIT       4U  /* PA4 */
+#define PIN_SWDIO_DIR_PORT  GPIOC
+#define PIN_SWDIO_DIR_BIT   1U  /* PC1 */
+#define PIN_SWCLK_PORT      GPIOA
+#define PIN_SWCLK_BIT       5U  /* PA5 */
+#define PIN_SWCLK_DIR_PORT  GPIOC
+#define PIN_SWCLK_DIR_BIT   0U  /* PC0 */
+#define PIN_TDI_PORT        GPIOC
+#define PIN_TDI_BIT         2U  /* PC2 */
+#define PIN_TDI_DIR_PORT    GPIOC
+#define PIN_TDI_DIR_BIT     3U  /* PC3 */
+#define PIN_TDO_PORT        GPIOC
+#define PIN_TDO_BIT         4U  /* PC4 */
+#define PIN_NRST_OUT_PORT   GPIOC
+#define PIN_NRST_OUT_BIT    5U  /* PC5: 2N7002 open-drain active-high */
+#define PIN_NRST_IN_PORT    GPIOB
+#define PIN_NRST_IN_BIT     13U /* PB13: SN74LVC1T45 sense */
+
+/* User Interface: EC11 Select Encoder + Dedicated PROG Button + OLED + WS2812B + Buzzer */
+#define PIN_ENC_A_PORT      GPIOA
+#define PIN_ENC_A_BIT       6U  /* PA6: TIM3_CH1 (AF2) */
+#define PIN_ENC_B_PORT      GPIOA
+#define PIN_ENC_B_BIT       7U  /* PA7: TIM3_CH2 (AF2) */
+#define PIN_ENC_SW_PORT     GPIOB
+#define PIN_ENC_SW_BIT      0U  /* PB0: Active-low select button */
+#define PIN_PROG_BTN_PORT   GPIOB
+#define PIN_PROG_BTN_BIT    1U  /* PB1: Active-low 2s hold-to-program button */
+#define PIN_OLED_SCL_PORT   GPIOB
+#define PIN_OLED_SCL_BIT    6U  /* PB6: I2C1_SCL (AF4) */
+#define PIN_OLED_SDA_PORT   GPIOB
+#define PIN_OLED_SDA_BIT    7U  /* PB7: I2C1_SDA (AF4) */
+#define PIN_BUZZER_PORT     GPIOB
+#define PIN_BUZZER_BIT      8U  /* PB8: TIM4_CH3 (AF2) */
+#define PIN_WS2812_PORT     GPIOB
+#define PIN_WS2812_BIT      12U /* PB12: ASM bit-banged -> SN74LVC1T45 (5V) */
+#define PIN_SD_CD_PORT      GPIOB
+#define PIN_SD_CD_BIT       15U /* PB15: microSD card detect (active-low) */
+
+/* System time & ADC helpers implemented in system_stm32f405.c */
+#include <stdint.h>
+
+typedef struct {
+    uint16_t year;   /* e.g. 2026 */
+    uint8_t  month;  /* 1..12 */
+    uint8_t  day;    /* 1..31 */
+    uint8_t  hour;   /* 0..23 */
+    uint8_t  minute; /* 0..59 */
+    uint8_t  second; /* 0..59 */
+} rtc_datetime_t;
+
+void     board_init(void);
+uint32_t board_millis(void);
+void     board_delay_ms(uint32_t ms);
+void     board_delay_us(uint32_t us);
+uint32_t board_read_vref_mv(void);
+uint32_t board_read_hv12_mv(void);
+void     board_buzzer_beep(uint32_t freq_hz, uint32_t duration_ms);
+int16_t  board_encoder_delta(void);
+uint8_t  board_encoder_pressed(void);
+uint8_t  board_prog_button_pressed(void);
+uint8_t  board_sd_present(void);
+void     board_rtc_get(rtc_datetime_t *dt);
+void     board_rtc_set(const rtc_datetime_t *dt);

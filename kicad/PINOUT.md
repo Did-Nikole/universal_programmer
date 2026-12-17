@@ -1,0 +1,32 @@
+# Universal Programmer — STM32F405RGT6 (LQFP64) Pinout
+
+| Subsystem | Signal | STM32 Pin | Alternate Function / Notes |
+| :--- | :--- | :---: | :--- |
+| **Power & Clocks** | `VBAT` | Pin 1 | CR2032 coin-cell backup battery |
+| | `OSC32_IN` / `OSC32_OUT` | `PC14` / `PC15` | 32.768 kHz LSE crystal (RTC) |
+| | `OSC_IN` / `OSC_OUT` | `PH0` / `PH1` | 8 MHz HSE crystal (USB + 168 MHz PLL) |
+| | `NRST` | Pin 7 | 100 nF to GND |
+| | `BOOT0` | Pin 60 | 10 kΩ pull-down to GND (+ DFU pad) |
+| | `VCAP_1` / `VCAP_2` | Pin 31 / 47 | 2.2 µF X7R ceramic caps to GND |
+| **Probe Debug** | `PROBE_SWDIO` / `PROBE_SWCLK` | `PA13` / `PA14` | 4-pin SWD header (`J_DBG`) for flashing probe |
+| **USB-FS OTG** | `USB_DM` / `USB_DP` | `PA11` / `PA12` | `OTG_FS_DM` / `OTG_FS_DP` via `USBLC6-2SC6` |
+| **microSD (4-bit SDIO)** | `SD_D0` – `SD_D3` | `PC8`–`PC11` | `SDIO_D0`..`D3` via `EMIF06-MSD02N16` (`U13`) |
+| | `SD_CK` / `SD_CMD` | `PC12` / `PD2` | `SDIO_CK` / `SDIO_CMD` via `EMIF06-MSD02N16` (`U13`) |
+| | `SD_CD_N` | `PB15` | Card-detect switch (active-low, ESD via `U13`) |
+| **OLED (128×64 I²C)** | `OLED_SCL` / `OLED_SDA` | `PB6` / `PB7` | `I2C1_SCL` / `I2C1_SDA` (4.7 kΩ pull-ups) |
+| **EC11 Encoder** | `ENC_A` / `ENC_B` | `PA6` / `PA7` | `TIM3_CH1` / `TIM3_CH2` quadrature + RC debounce |
+| | `ENC_SW_N` | `PB0` | Menu select click (active-low + RC debounce) |
+| **PROG Button** | `PROG_BTN_N` | `PB1` | Dedicated 2 s hold-to-program switch (active-low) |
+| **WS2812B LED** | `WS2812_DIN` | `PB12` | Inline-ASM GPIO → `330 Ω` → `WS2812B` (3.3 V direct) |
+| **Piezo Buzzer** | `BUZZER_PWM` | `PB8` | `TIM4_CH3` → `2N7002` low-side driver |
+| **SWD / JTAG** | `TGT_SWCLK_TCK` / `_DIR` | `PA5` / `PC0` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
+| | `TGT_SWDIO_TMS` / `_DIR` | `PA4` / `PC1` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
+| | `TGT_TDI` / `_DIR` | `PC2` / `PC3` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
+| | `TGT_TDO_SWO` | `PC4` | `SN74LXC1T45` (fixed `VREF` → 3.3 V) |
+| | `TGT_NRST_OUT` / `_IN` | `PC5` / `PB13` | Open-drain `2N7002` out + `SN74LXC1T45` sense in |
+| **UPDI + 12 V HV** | `UPDI_TX` / `UPDI_RX` | `PA2` / `PA3` | `USART2_TX` / `USART2_RX` (1 kΩ echo loop) |
+| | `UPDI_DIR` | `PB14` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
+| | `HV_BOOST_EN` | `PB2` | `MT3608` 5 V → 12 V enable (10 kΩ pull-down) |
+| | `HV_PULSE_EN` | `PB10` | `DG419LDY` SPDT + `AO3401A` 12 V inject (10 kΩ pull-down) |
+| **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
+| | `HV_12V_SENSE` | `PA1` | `ADC1_IN1` (100 kΩ / 22 kΩ divider from `+12V_HV`) |

@@ -1,0 +1,26 @@
+# General / System
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.cache/
+
+# C/C++ Desktop
+build/
+bin/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+compile_commands.json
+
+
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak

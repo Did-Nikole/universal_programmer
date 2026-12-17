@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "st_emif")(type "KiCad")(uri "/home/nikole/universal_programmer/kicad/libs/st_emif.kicad_sym")(options "")(descr ""))
+)

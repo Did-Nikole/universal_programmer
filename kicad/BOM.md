@@ -1,0 +1,40 @@
+# Universal Programmer — Verified Bill of Materials (BOM)
+
+All three processor-named KiCad 9 projects pass ERC with **0 errors** and use official KiCad 9 manufacturer footprints (0 missing footprints; PCBs left **unrouted** for component review & manual routing):
+- [universal_programmer_stm32f405rg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f405rg/universal_programmer_stm32f405rg.kicad_sch) — `STM32F405RGT6` (LQFP64, 1 MB Flash, 192 KB RAM)
+- [universal_programmer_stm32f407vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f407vg/universal_programmer_stm32f407vg.kicad_sch) — `STM32F407VGT6` (LQFP100, 1 MB Flash, 192 KB RAM)
+- [universal_programmer_stm32f429vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429vg/universal_programmer_stm32f429vg.kicad_sch) — `STM32F429VGT6` (LQFP100, 1 MB Flash, 256 KB RAM)
+
+## Key ICs, Connectors & Electromechanical Parts
+
+| Ref | Qty | Value / MPN | Manufacturer | KiCad 9 Footprint | Notes / Verification |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `U1` | 1 | `STM32F405RGT6` *(405rg)* / `STM32F407VGT6` *(407vg)* / `STM32F429VGT6` *(429vg)* | STMicroelectronics | `LQFP-64_10x10mm_P0.5mm` *(405rg)* / `LQFP-100_14x14mm_P0.5mm` *(407vg / 429vg)* | All 1 MB Flash; identical active port/pin mapping (`PA..PD`, `PH`) |
+| `U2` | 1 | `USBLC6-2SC6` | STMicroelectronics | `Package_TO_SOT_SMD:SOT-23-6` | USB 2.0 ESD protection |
+| `U3` | 1 | `AP2112K-3.3TRG1` | Diodes Inc. | `Package_TO_SOT_SMD:SOT-23-5` | 600 mA 3.3 V LDO |
+| `U5`–`U10` | 6 | `SN74LXC1T45DBVR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 1.1 V–5.5 V dual-supply level shifters (SWD/JTAG/UPDI, supports 1.2 V targets) |
+| `U11` | 1 | `MT3608` | Aerosemi | `Package_TO_SOT_SMD:SOT-23-6` | 5 V → 12.06 V boost (`R22=191k`, `R23=10k`) |
+| `U12` | 1 | **`DG419DY-T1-E3`** | Vishay Siliconix | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 44 V rated SPDT HV switch with 3.3 V logic (`VL`) |
+| `U13` | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm` | 6-line microSD EMI filter + ESD + integrated pull-ups (replaces `R4`–`R8`); double-check footprint vs ST official CAD before fab |
+| `Q1,Q2,Q4` | 3 | `2N7002` | onsemi / Nexperia | `Package_TO_SOT_SMD:SOT-23` | 60 V N-MOSFET (Buzzer, open-drain `nSRST`, HV gate drive) |
+| `Q3` | 1 | `AO3401A` | Alpha & Omega | `Package_TO_SOT_SMD:SOT-23` | -30 V P-MOSFET (12 V high-side switch) |
+| `D1` | 1 | `WS2812B` | Worldsemi | `LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm` | Powered directly from `+3V3`, driven from `PB12` via `R15` (330 Ω) — no level shifter needed |
+| `D2` | 1 | `SS14` | onsemi / Vishay | `Diode_SMD:D_SMA` | 40 V 1 A Schottky boost rectifier |
+| `L1` | 1 | `22uH` (≥1 A, shielded) | TDK / Murata / Coilcraft | `Inductor_SMD:L_1210_3225Metric` | Boost inductor for `MT3608` |
+| `F1` | 1 | `500mA` PTC Polyfuse | Littelfuse / Bourns | `Fuse:Fuse_1206_3216Metric` | USB VBUS overcurrent protection |
+| `J1` | 1 | `USB4105-GF-A` | GCT | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | 16-pin USB-C 2.0 receptacle |
+| `J2` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | Probe internal SWD flash header |
+| `J3` | 1 | `DM3AT-SF-PEJM5` | Hirose | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | Push-push microSD slot with card-detect |
+| `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 0.96"/1.3" 128×64 I²C OLED module header |
+| `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG |
+| `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
+| `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (menu navigate & select only) |
+| `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button |
+| `BT1` | 1 | `3034` | Keystone Electronics | `Battery:BatteryHolder_Keystone_3034_1x20mm` | SMD CR2032 coin-cell holder (`VBAT` RTC) |
+| `BZ1` | 1 | 12×9.5 mm 3.3 V Piezo | Murata / PUI Audio | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | Batch PASS/FAIL audio buzzer |
+| `Y1` | 1 | `8.000 MHz` (18 pF) | Abracon / Kyocera | `Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm` | HSE crystal for 168 MHz PLL + USB |
+| `Y2` | 1 | `32.768 kHz` (12.5 pF) | Abracon / Epson | `Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm` | LSE crystal for battery-backed RTC |
+
+## Passives (All Standard 0603 SMD, except `C21` 0805 25 V)
+- **Resistors (24× 0603)**: `R1,R2` (5.1k), `R3,R11–R14,R23,R24,R28,R29` (10k), `R9,R10` (4.7k), `R15` (330R), `R16–R18` (33R), `R19,R20,R25` (100k), `R21` (1k), `R22` (191k 1%), `R26` (22k 1%), `R27` (150R). *(SDIO pull-ups `R4`–`R8` replaced by `U13` `EMIF06-MSD02N16`.)*
+- **Capacitors (21× 0603, 1× 0805)**: `C1,C2,C20` (10 µF), `C21` (10 µF 25 V 0805), `C3,C4` (18 pF), `C5,C6` (12 pF), `C7,C8` (2.2 µF X7R `VCAP`), `C9–C13,C18,C19,C22` (100 nF), `C14–C17` (10 nF).
