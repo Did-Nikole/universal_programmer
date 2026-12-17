@@ -1,0 +1,75 @@
+# Universal Programmer
+
+A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller programmer supporting **STM32 SWD**, **JTAG**, and **AVR UPDI (including 12 V high-voltage unlock)** across **1.1 V – 5.5 V** targets.
+
+## Key Features
+- **Protocols**: STM32 SWD, JTAG, and AVR UPDI (single-wire 8E2 + isolated 12 V HV pulse via `MT3608` + `DG419DY` SPDT switch).
+- **Wide Target Voltage (`1.1 V – 5.5 V`)**: Direction-controlled `SN74LXC1T45DBVR` dual-supply level shifters with live `VREF` ADC safety interlock (supports 1.2 V through 5.0 V DUTs).
+- **Standalone Batch Programming**:
+  - **microSD Storage** (4-bit SDIO protected by ST `EMIF06-MSD02N16`) using a flat root filesystem (`*.upkg`, `*_report.csv`, `*_serial.txt`).
+  - **`.upkg` Package Format**: Standard uncompressed POSIX `ustar` `.tar` archive containing `manifest.json` and `firmware.bin` (plus optional `flash_algo.bin`).
+  - **Production UI**: 128×64 I²C OLED, EC11 rotary encoder (menu navigate & select only), dedicated **`PROG`** tactile button (**2.0 s push-and-hold** to arm & execute), 3.3 V inline-ASM `WS2812B` RGB status LED (Green / Blue / Amber / Red `1–9` error blink codes), and piezo buzzer.
+  - **Production Menu**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #`, `Batch / Auto-Show Last Report`, `Enter MSC Mode`, and `Self-Test`.
+  - **Timestamped CSV Reports**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs `date,time,device_serial,status,...` to `<package>_report.csv` in the microSD root.
+- **PC-Tethered Mode**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`).
+
+## Repository Layout
+
+```text
+universal_programmer/
+├── Makefile                    # Builds & tests both pc/ and stm32f405/
+├── project.md                  # Full system architecture & specification
+├── docs/
+│   └── programmable_dut_supply.md  # Future Rev 2 note (1.1V–5.0V buck-boost DUT supply)
+├── pc/                         # C++20 host CLI (.upkg packer/inspector & CSV report analyzer)
+├── kicad/                      # KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
+│   ├── BOM.md                  # Verified manufacturer BOM & footprints
+│   ├── PINOUT.md               # STM32 pin assignments
+│   ├── libs/                   # Project-local KiCad library (st_emif: EMIF06-MSD02N16)
+│   ├── stm32f405rg/            # STM32F405RGT6 (LQFP64, 1 MB Flash, 192 KB RAM)
+│   ├── stm32f407vg/            # STM32F407VGT6 (LQFP100, 1 MB Flash, 192 KB RAM)
+│   └── stm32f429vg/            # STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
+└── stm32f405/                  # Bare-metal STM32 firmware & host unit tests (pure Makefile)
+```
+
+## Build & Test
+
+Requires `g++` (C++20), `make`, and `arm-none-eabi-gcc`:
+
+```bash
+# Build both PC CLI and STM32 firmware (.elf / .bin / .hex)
+make build -j $(nproc)
+
+# Run both PC and STM32 host-side unit test suites
+make test
+```
+
+### PC CLI Examples
+
+```bash
+# Pack an ELF or BIN file into a standalone .upkg (ustar TAR + manifest.json)
+./pc/build/universal_programmer pack \
+  --in firmware.elf --out motor_ctrl_v2.upkg \
+  --protocol swd --target stm32g431 --idcode 0x2BA01477 \
+  --vref-min 3000 --vref-max 3600 \
+  --serial-addr 0x0801F800 --serial-prefix MC2-
+
+# Verify a .upkg archive's manifest and payload CRC32
+./pc/build/universal_programmer inspect motor_ctrl_v2.upkg
+
+# Summarize a batch CSV report (or show only the latest entry)
+./pc/build/universal_programmer report motor_ctrl_v2_report.csv
+./pc/build/universal_programmer report motor_ctrl_v2_report.csv --last
+```
+
+## Documentation
+- [project.md](project.md) — Full hardware, firmware, UX, `.upkg`, and CSV report specification.
+- [kicad/BOM.md](kicad/BOM.md) — Manufacturer Bill of Materials and KiCad 9 footprint audit.
+- [kicad/PINOUT.md](kicad/PINOUT.md) — Conflict-free STM32 pinout table.
+- [docs/programmable_dut_supply.md](docs/programmable_dut_supply.md) — Rev 2 design note for a 1.1 V–5.0 V programmable DUT supply.
+
+## Credits & License
+- **Company**: openapptnz
+- **Author**: Nikole
+- **Co-Author**: Gemini
+- **License**: [MIT No Attribution (MIT-0)](LICENSE)
