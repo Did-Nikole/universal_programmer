@@ -4,9 +4,12 @@
 #include <stdint.h>
 
 typedef enum {
-    UPKG_PROTO_SWD  = 1,
-    UPKG_PROTO_JTAG = 2,
-    UPKG_PROTO_UPDI = 3,
+    UPKG_PROTO_SWD        = 1,
+    UPKG_PROTO_JTAG       = 2,
+    UPKG_PROTO_UPDI       = 3,
+    UPKG_PROTO_SPI_FLASH  = 4,
+    UPKG_PROTO_AVR_ISP    = 5,
+    UPKG_PROTO_I2C_EEPROM = 6,
 } upkg_protocol_t;
 
 typedef struct {
@@ -29,6 +32,9 @@ typedef struct {
     uint32_t        vref_min_mv;
     uint32_t        vref_max_mv;
     uint8_t         hv_updi_unlock;
+    uint8_t         i2c_pullups;
+    uint32_t        i2c_addr;
+    uint32_t        page_size;
     uint8_t         mass_erase;
     uint8_t         verify;
     uint8_t         readout_protect;

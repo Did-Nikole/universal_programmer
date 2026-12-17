@@ -9485,7 +9485,7 @@
 
   (no_connect (at 231.14 129.54) (uuid "5e462dd9-e456-4ade-b8a2-1dfad5fb0237"))
 
-  (no_connect (at 231.14 139.7) (uuid "25491eb4-34dc-4222-acef-a9c6c0fb6126"))
+
 
   (no_connect (at 231.14 144.78) (uuid "7bf20b12-c34e-4ed4-bcb0-d87790792a75"))
 
@@ -9513,6 +9513,94 @@
     (instances
       (project "universal_programmer_stm32f405rg"
         (path "/11111111-2222-4333-8444-555555555555" (reference "U13") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Logic_LevelTranslator:SN74LVC1T45DBV") (at 375.92 129.54 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "582d60ba-b807-4e6c-a8b8-9376cf86f88d")
+    (property "Reference" "U14" (at 375.92 125.73 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "SN74LXC1T45DBVR" (at 375.92 133.35 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 375.92 129.54 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 375.92 129.54 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "3" (uuid "8c186615-7fd0-41c4-b367-a491bea15a9a"))
+    (pin "5" (uuid "9f881a9c-7d18-489f-96ef-570adfe35cbe"))
+    (pin "1" (uuid "1c5f0f11-a50f-47d1-9ebf-e27b6cd7b92c"))
+    (pin "2" (uuid "1a9dfa4e-c57d-4030-86f9-26d3ca260c7c"))
+    (pin "6" (uuid "4673a5cf-9a69-4f3e-8d53-a4d5ab558c3c"))
+    (pin "4" (uuid "54bc0810-c2d4-4650-b248-cb5cb7eb9f4b"))
+    (instances
+      (project "universal_programmer_stm32f405rg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "U14") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Logic_LevelTranslator:SN74LVC1T45DBV") (at 375.92 157.48 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ff3a8baf-2875-4090-845a-92c4f0230309")
+    (property "Reference" "U15" (at 375.92 153.67 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "SN74LXC1T45DBVR" (at 375.92 161.29 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 375.92 157.48 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 375.92 157.48 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "3" (uuid "cb4357fe-d334-4c32-b6a2-fd3f1897d6d1"))
+    (pin "5" (uuid "12da0e05-206e-432b-a86f-a41b108b6fd1"))
+    (pin "1" (uuid "e9a107df-3ede-4832-bb57-dde789eb9399"))
+    (pin "2" (uuid "407e8dd5-b822-482f-accd-498ba8f2f106"))
+    (pin "6" (uuid "4cad2659-cae1-4ac9-8642-fe6e8f286118"))
+    (pin "4" (uuid "66a2f833-2125-4425-b2c6-148d57cf5d5c"))
+    (instances
+      (project "universal_programmer_stm32f405rg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "U15") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Device:R") (at 396.24 129.54 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "fbd027fb-05ab-4306-881a-63ce95187101")
+    (property "Reference" "R30" (at 396.24 125.73 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "4.7k" (at 396.24 133.35 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 396.24 129.54 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 396.24 129.54 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "96dc38b8-386c-4b49-bdbf-3ac82fd824d9"))
+    (pin "2" (uuid "82bc0cf1-bd6b-4b3c-a680-1eb6d7a9bbe1"))
+    (instances
+      (project "universal_programmer_stm32f405rg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "R30") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Device:R") (at 396.24 157.48 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "1f4fb621-5abf-4677-b17a-ed3787f57661")
+    (property "Reference" "R31" (at 396.24 153.67 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "4.7k" (at 396.24 161.29 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 396.24 157.48 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 396.24 157.48 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "6d80a6d3-4f79-4836-a0ec-09bd704d42b8"))
+    (pin "2" (uuid "4af75f60-8b4e-49b5-b4df-42634d69e0c2"))
+    (instances
+      (project "universal_programmer_stm32f405rg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "R31") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Device:R") (at 355.6 147.32 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "a638c7a9-6190-4d9d-8705-6e275c2ba8df")
+    (property "Reference" "R32" (at 355.6 143.51 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "10k" (at 355.6 151.13 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 355.6 147.32 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 355.6 147.32 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "77850bd7-a58c-436a-9d29-96ef35e83e84"))
+    (pin "2" (uuid "06ca1c3d-5ea1-4847-badf-261d6974c208"))
+    (instances
+      (project "universal_programmer_stm32f405rg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "R32") (unit 1))
       )
     )
   )
@@ -11081,5 +11169,101 @@
     (at 55.88 246.38 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "36c171f0-5e6d-416f-a9c9-0f9f4b369f91")
+  )
+
+  (label "+3V3"
+    (at 373.38 119.38 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "3688476f-57a0-465f-af69-3db06ef9088c")
+  )
+  (label "TGT_VREF"
+    (at 378.46 119.38 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "07b24520-1bbd-4001-932e-030a48198662")
+  )
+  (label "GND"
+    (at 375.92 139.7 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "2069a49d-f476-407e-b621-3825d7c9fedd")
+  )
+  (label "+3V3"
+    (at 365.76 129.54 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "78365e65-d460-4eff-9e11-305cce484abe")
+  )
+  (label "I2C_PU_EN"
+    (at 365.76 134.62 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "6f458e7e-aca2-4972-8dea-5ad318ffe4ff")
+  )
+  (label "I2C_PU_SCL"
+    (at 386.08 129.54 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "9937363c-e5e8-4958-9c38-c22e2eefefe9")
+  )
+  (label "I2C_PU_SCL"
+    (at 396.24 125.73 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "6d831163-0919-4af1-acc1-0d0ce4137577")
+  )
+  (label "TGT_SWCLK"
+    (at 396.24 133.35 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "e94f7aae-408a-4564-a142-4ba51f5490ef")
+  )
+  (label "+3V3"
+    (at 373.38 147.32 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "cca06a41-cf04-4a71-a666-fac935f34c50")
+  )
+  (label "TGT_VREF"
+    (at 378.46 147.32 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "9ecb3864-0c97-4329-beb4-4b9d1fd28c78")
+  )
+  (label "GND"
+    (at 375.92 167.64 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "b0294e27-6c70-4d35-871a-ee2b593ef686")
+  )
+  (label "+3V3"
+    (at 365.76 157.48 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "01a5a73b-ec6a-4898-8c74-8d7de43a214a")
+  )
+  (label "I2C_PU_EN"
+    (at 365.76 162.56 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "e299eb4d-d5dd-4076-86a0-d2b1de517d99")
+  )
+  (label "I2C_PU_SDA"
+    (at 386.08 157.48 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "53e9518f-ad78-45cd-b81f-cd30f45a5666")
+  )
+  (label "I2C_PU_SDA"
+    (at 396.24 153.67 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "20f9155c-530b-4048-b1a5-9872dcd4f439")
+  )
+  (label "TGT_SWDIO"
+    (at 396.24 161.29 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "37ff26b3-8c6a-49bf-add5-96e0e7cb6b2b")
+  )
+  (label "I2C_PU_EN"
+    (at 355.6 143.51 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "cb7ee8fa-82f3-42bf-a681-dec2f156c5f3")
+  )
+  (label "GND"
+    (at 355.6 151.13 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "d1f9f0ec-355e-490b-ac9c-cfc6cecd0dba")
+  )
+  (label "I2C_PU_EN"
+    (at 231.14 139.7 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "ac504ad5-a122-46ca-89a2-e37f0469894c")
   )
 )

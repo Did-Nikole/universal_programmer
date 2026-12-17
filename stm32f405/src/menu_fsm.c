@@ -189,12 +189,15 @@ void menu_fsm_on_action_complete(menu_fsm_t *fsm, uint8_t passed, uint8_t error_
 
 const char *menu_mode_name(prog_mode_t m) {
     switch (m) {
-        case MODE_AUTO:      return "Auto";
-        case MODE_SWD:       return "SWD";
-        case MODE_JTAG:      return "JTAG";
-        case MODE_UPDI:      return "UPDI";
-        case MODE_UPDI_HV12: return "UPDI+12V";
-        default:             return "?";
+        case MODE_AUTO:       return "Auto";
+        case MODE_SWD:        return "SWD";
+        case MODE_JTAG:       return "JTAG";
+        case MODE_UPDI:       return "UPDI";
+        case MODE_UPDI_HV12:  return "UPDI+12V";
+        case MODE_SPI_FLASH:  return "SPI Flash";
+        case MODE_AVR_ISP:    return "AVR ISP";
+        case MODE_I2C_EEPROM: return "I2C EEPROM";
+        default:              return "?";
     }
 }
 

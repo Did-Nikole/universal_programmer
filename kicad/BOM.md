@@ -12,7 +12,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `U1` | 1 | `STM32F405RGT6` *(405rg)* / `STM32F407VGT6` *(407vg)* / `STM32F429VGT6` *(429vg)* | STMicroelectronics | `LQFP-64_10x10mm_P0.5mm` *(405rg)* / `LQFP-100_14x14mm_P0.5mm` *(407vg / 429vg)* | All 1 MB Flash; identical active port/pin mapping (`PA..PD`, `PH`) |
 | `U2` | 1 | `USBLC6-2SC6` | STMicroelectronics | `Package_TO_SOT_SMD:SOT-23-6` | USB 2.0 ESD protection |
 | `U3` | 1 | `AP2112K-3.3TRG1` | Diodes Inc. | `Package_TO_SOT_SMD:SOT-23-5` | 600 mA 3.3 V LDO |
-| `U5`–`U10` | 6 | `SN74LXC1T45DBVR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 1.1 V–5.5 V dual-supply level shifters (SWD/JTAG/UPDI, supports 1.2 V targets) |
+| `U5`–`U10`, `U14`, `U15` | 8 | `SN74LXC1T45DBVR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 1.1 V–5.5 V dual-supply level shifters (SWD/JTAG/UPDI/SPI/I²C + `U14`/`U15` switchable 4.7 kΩ I²C pull-up drivers via `PB9`) |
 | `U11` | 1 | `MT3608` | Aerosemi | `Package_TO_SOT_SMD:SOT-23-6` | 5 V → 12.06 V boost (`R22=191k`, `R23=10k`) |
 | `U12` | 1 | **`DG419DY-T1-E3`** | Vishay Siliconix | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 44 V rated SPDT HV switch with 3.3 V logic (`VL`) |
 | `U13` | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm` | 6-line microSD EMI filter + ESD + integrated pull-ups (replaces `R4`–`R8`); double-check footprint vs ST official CAD before fab |
@@ -36,5 +36,5 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `Y2` | 1 | `32.768 kHz` (12.5 pF) | Abracon / Epson | `Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm` | LSE crystal for battery-backed RTC |
 
 ## Passives (All Standard 0603 SMD, except `C21` 0805 25 V)
-- **Resistors (24× 0603)**: `R1,R2` (5.1k), `R3,R11–R14,R23,R24,R28,R29` (10k), `R9,R10` (4.7k), `R15` (330R), `R16–R18` (33R), `R19,R20,R25` (100k), `R21` (1k), `R22` (191k 1%), `R26` (22k 1%), `R27` (150R). *(SDIO pull-ups `R4`–`R8` replaced by `U13` `EMIF06-MSD02N16`.)*
+- **Resistors (27× 0603)**: `R1,R2` (5.1k), `R3,R11–R14,R23,R24,R28,R29,R32` (10k), `R9,R10,R30,R31` (4.7k), `R15` (330R), `R16–R18` (33R), `R19,R20,R25` (100k), `R21` (1k), `R22` (191k 1%), `R26` (22k 1%), `R27` (150R). *(SDIO pull-ups `R4`–`R8` replaced by `U13` `EMIF06-MSD02N16`; `R30`/`R31` are switchable I²C pull-ups via `U14`/`U15`.)*
 - **Capacitors (21× 0603, 1× 0805)**: `C1,C2,C20` (10 µF), `C21` (10 µF 25 V 0805), `C3,C4` (18 pF), `C5,C6` (12 pF), `C7,C8` (2.2 µF X7R `VCAP`), `C9–C13,C18,C19,C22` (100 nF), `C14–C17` (10 nF).

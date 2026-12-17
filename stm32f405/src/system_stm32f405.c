@@ -212,11 +212,13 @@ void board_init(void) {
     /* Enable GPIOA..GPIOD clocks */
     RCC->AHB1ENR |= (1UL << 0U) | (1UL << 1U) | (1UL << 2U) | (1UL << 3U);
 
-    /* Ensure 12V HV boost & pulse pins default LOW immediately! */
+    /* Ensure 12V HV boost, HV pulse, and switchable I2C pull-ups default LOW immediately! */
     gpio_clear(PIN_HV_BOOST_PORT, PIN_HV_BOOST_BIT);
     gpio_clear(PIN_HV_PULSE_PORT, PIN_HV_PULSE_BIT);
+    gpio_clear(PIN_I2C_PU_EN_PORT, PIN_I2C_PU_EN_BIT);
     gpio_mode(PIN_HV_BOOST_PORT, PIN_HV_BOOST_BIT, 1U);
     gpio_mode(PIN_HV_PULSE_PORT, PIN_HV_PULSE_BIT, 1U);
+    gpio_mode(PIN_I2C_PU_EN_PORT, PIN_I2C_PU_EN_BIT, 1U);
 
     /* WS2812B data output on PB12 */
     gpio_clear(PIN_WS2812_PORT, PIN_WS2812_BIT);

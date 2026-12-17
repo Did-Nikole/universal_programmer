@@ -3,7 +3,7 @@
 A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller programmer supporting **STM32 SWD**, **JTAG**, and **AVR UPDI (including 12 V high-voltage unlock)** across **1.1 V – 5.5 V** targets.
 
 ## Key Features
-- **Protocols**: STM32 SWD, JTAG, and AVR UPDI (single-wire 8E2 + isolated 12 V HV pulse via `MT3608` + `DG419DY` SPDT switch).
+- **Protocols**: STM32 SWD, JTAG, AVR UPDI (single-wire 8E2 + isolated 12 V HV pulse via `MT3608` + `DG419DY`), **SPI NOR Flash** (`25Qxx`), **AVR ISP**, and **I²C EEPROM** (`24Cxx`, open-drain emulated with switchable 1.1 V–5.5 V 4.7 kΩ pull-ups on `PB9`).
 - **Wide Target Voltage (`1.1 V – 5.5 V`)**: Direction-controlled `SN74LXC1T45DBVR` dual-supply level shifters with live `VREF` ADC safety interlock (supports 1.2 V through 5.0 V DUTs).
 - **Standalone Batch Programming**:
   - **microSD Storage** (4-bit SDIO protected by ST `EMIF06-MSD02N16`) using a flat root filesystem (`*.upkg`, `*_report.csv`, `*_serial.txt`).

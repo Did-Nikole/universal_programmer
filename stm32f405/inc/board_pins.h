@@ -42,7 +42,9 @@
 #define PIN_NRST_OUT_PORT   GPIOC
 #define PIN_NRST_OUT_BIT    5U  /* PC5: 2N7002 open-drain active-high */
 #define PIN_NRST_IN_PORT    GPIOB
-#define PIN_NRST_IN_BIT     13U /* PB13: SN74LVC1T45 sense */
+#define PIN_NRST_IN_BIT     13U /* PB13: SN74LXC1T45 sense */
+#define PIN_I2C_PU_EN_PORT  GPIOB
+#define PIN_I2C_PU_EN_BIT   9U  /* PB9: Switchable 4.7k I2C pull-ups (U14/U15 DIR) */
 
 /* User Interface: EC11 Select Encoder + Dedicated PROG Button + OLED + WS2812B + Buzzer */
 #define PIN_ENC_A_PORT      GPIOA

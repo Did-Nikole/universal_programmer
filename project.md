@@ -78,7 +78,7 @@ flowchart LR
 
 ### 2.3 Target Level Shifting (1.1 V – 5.5 V) & 12 V HV UPDI
 - **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (**1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`) instead of auto-direction translators, supporting 1.2 V through 5.0 V targets with clean edges on programming cables.
-- **SWD / JTAG Header**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS`, `SWCLK/TCK`, `TDI`, `TDO/SWO`, open-drain `nSRST`, `VREF`, and `GND`, with ESD protection and 33 Ω series damping resistors.
+- **SWD / JTAG / SPI / I²C Header**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and switchable 4.7 kΩ I²C pull-ups (`U14`/`U15` `SN74LXC1T45DBVR` controlled by `PB9`, Hi-Z when disabled for zero SWD/JTAG cross-talk).
 - **UPDI + 12 V HV Header**: Physically separate **6-pin 2.54 mm UPDI** header (`UPDI`, `GND`, `VREF`) to prevent accidentally applying 12 V to ARM SWD pins:
   - `TPS61040` 5 V → 12.0 V boost converter (`HV_BOOST_EN` with hardware pull-down).
   - High-side P-MOSFET (`AO3401A`) + N-MOSFET (`2N7002`) driver + 150 Ω current-limiting resistor.

@@ -21,7 +21,7 @@ void print_usage() {
         << "Pack options:\n"
         << "  --in <file>            Input firmware (.elf or .bin) [required]\n"
         << "  --out <file.upkg>      Output .upkg archive path [required]\n"
-        << "  --protocol <p>         Target protocol: swd | jtag | updi [required]\n"
+        << "  --protocol <p>         Target protocol: swd | jtag | updi | spi_flash | avr_isp | i2c_eeprom [required]\n"
         << "  --target <family>      Target MCU family (e.g. stm32g431, attiny1616) [required]\n"
         << "  --name <label>         Display name on OLED (defaults to output stem)\n"
         << "  --base <addr>          Override base flash address (hex or dec, e.g. 0x08000000)\n"
@@ -30,6 +30,9 @@ void print_usage() {
         << "  --vref-min <mv>        Minimum target VREF in mV (default: 1800)\n"
         << "  --vref-max <mv>        Maximum target VREF in mV (default: 5500)\n"
         << "  --hv-updi              Enable 12V high-voltage UPDI unlock pulse\n"
+        << "  --i2c-pullups          Enable onboard switchable 4.7k I2C pull-ups (PB9)\n"
+        << "  --i2c-addr <hex>       7-bit I2C EEPROM address (default: 0x50)\n"
+        << "  --page-size <bytes>    Page write size for SPI Flash / I2C EEPROM (default: 256)\n"
         << "  --no-erase             Disable mass erase before flashing\n"
         << "  --no-verify            Disable post-flash CRC32 verification\n"
         << "  --rdp                  Enable readout protection / lock after verify\n"
@@ -110,6 +113,18 @@ int cmd_pack(int argc, char* argv[]) {
             opts.vref_max_mv = *v;
         } else if (arg == "--hv-updi") {
             opts.hv_updi_unlock = true;
+        } else if (arg == "--i2c-pullups") {
+            opts.i2c_pullups = true;
+        } else if (arg == "--i2c-addr") {
+            if (!require_value(i, arg, val)) return 1;
+            auto v = up::parse_u32(val);
+            if (!v || *v > 0x7FU) { std::cerr << "Error: invalid --i2c-addr (7-bit 0x00..0x7F)\n"; return 1; }
+            opts.i2c_addr = *v;
+        } else if (arg == "--page-size") {
+            if (!require_value(i, arg, val)) return 1;
+            auto v = up::parse_u32(val);
+            if (!v || *v == 0U) { std::cerr << "Error: invalid --page-size\n"; return 1; }
+            opts.page_size = *v;
         } else if (arg == "--no-erase") {
             opts.mass_erase = false;
         } else if (arg == "--no-verify") {

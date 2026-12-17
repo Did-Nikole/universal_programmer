@@ -24,6 +24,9 @@ typedef enum {
     MODE_JTAG,
     MODE_UPDI,
     MODE_UPDI_HV12,
+    MODE_SPI_FLASH,
+    MODE_AVR_ISP,
+    MODE_I2C_EEPROM,
     MODE_COUNT
 } prog_mode_t;
 

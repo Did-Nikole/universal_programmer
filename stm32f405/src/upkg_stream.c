@@ -178,8 +178,10 @@ int upkg_parse_manifest_json(const char *json, size_t len, upkg_manifest_t *out)
     if (!json || len == 0U || !out) return -1;
     memset(out, 0, sizeof(*out));
     out->clock_hz = 4000000UL;
-    out->vref_min_mv = 1800UL;
+    out->vref_min_mv = 1100UL;
     out->vref_max_mv = 5500UL;
+    out->i2c_addr = 0x50UL;
+    out->page_size = 256UL;
     out->mass_erase = 1U;
     out->verify = 1U;
     out->reset_after = 1U;
@@ -203,6 +205,9 @@ int upkg_parse_manifest_json(const char *json, size_t len, upkg_manifest_t *out)
     if (strcmp(proto, "swd") == 0) out->protocol = UPKG_PROTO_SWD;
     else if (strcmp(proto, "jtag") == 0) out->protocol = UPKG_PROTO_JTAG;
     else if (strcmp(proto, "updi") == 0) out->protocol = UPKG_PROTO_UPDI;
+    else if (strcmp(proto, "spi_flash") == 0) out->protocol = UPKG_PROTO_SPI_FLASH;
+    else if (strcmp(proto, "avr_isp") == 0) out->protocol = UPKG_PROTO_AVR_ISP;
+    else if (strcmp(proto, "i2c_eeprom") == 0) out->protocol = UPKG_PROTO_I2C_EEPROM;
     else return -3;
 
     if (json_get_string(s, e, "target_family", out->target_family,
@@ -217,6 +222,9 @@ int upkg_parse_manifest_json(const char *json, size_t len, upkg_manifest_t *out)
     (void)json_get_u32(s, e, "vref_min_mv", &out->vref_min_mv);
     (void)json_get_u32(s, e, "vref_max_mv", &out->vref_max_mv);
     (void)json_get_bool(s, e, "hv_updi_unlock", &out->hv_updi_unlock);
+    (void)json_get_bool(s, e, "i2c_pullups", &out->i2c_pullups);
+    (void)json_get_u32(s, e, "i2c_addr", &out->i2c_addr);
+    (void)json_get_u32(s, e, "page_size", &out->page_size);
     (void)json_get_bool(s, e, "mass_erase", &out->mass_erase);
     (void)json_get_bool(s, e, "verify", &out->verify);
     (void)json_get_bool(s, e, "readout_protect", &out->readout_protect);

@@ -19,11 +19,12 @@
 | **PROG Button** | `PROG_BTN_N` | `PB1` | Dedicated 2 s hold-to-program switch (active-low) |
 | **WS2812B LED** | `WS2812_DIN` | `PB12` | Inline-ASM GPIO → `330 Ω` → `WS2812B` (3.3 V direct) |
 | **Piezo Buzzer** | `BUZZER_PWM` | `PB8` | `TIM4_CH3` → `2N7002` low-side driver |
-| **SWD / JTAG** | `TGT_SWCLK_TCK` / `_DIR` | `PA5` / `PC0` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
-| | `TGT_SWDIO_TMS` / `_DIR` | `PA4` / `PC1` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
-| | `TGT_TDI` / `_DIR` | `PC2` / `PC3` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
-| | `TGT_TDO_SWO` | `PC4` | `SN74LXC1T45` (fixed `VREF` → 3.3 V) |
-| | `TGT_NRST_OUT` / `_IN` | `PC5` / `PB13` | Open-drain `2N7002` out + `SN74LXC1T45` sense in |
+| **SWD / JTAG / SPI / I²C** | `TGT_SWCLK_TCK` / `_DIR` | `PA5` / `PC0` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI SCK` / `I2C SCL` |
+| | `TGT_SWDIO_TMS` / `_DIR` | `PA4` / `PC1` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI CS_N` / `I2C SDA` |
+| | `TGT_TDI` / `_DIR` | `PC2` / `PC3` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI MOSI` |
+| | `TGT_TDO_SWO` | `PC4` | `SN74LXC1T45` (fixed `VREF` → 3.3 V) — also `SPI MISO` |
+| | `TGT_NRST_OUT` / `_IN` | `PC5` / `PB13` | Open-drain `2N7002` out + `SN74LXC1T45` sense in (`AVR ISP RESET`) |
+| | `I2C_PU_EN` | `PB9` | Enables `U14`/`U15` (`SN74LXC1T45`) switchable 4.7 kΩ `SCL`/`SDA` pull-ups (`R32` 10 kΩ pull-down) |
 | **UPDI + 12 V HV** | `UPDI_TX` / `UPDI_RX` | `PA2` / `PA3` | `USART2_TX` / `USART2_RX` (1 kΩ echo loop) |
 | | `UPDI_DIR` | `PB14` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
 | | `HV_BOOST_EN` | `PB2` | `MT3608` 5 V → 12 V enable (10 kΩ pull-down) |

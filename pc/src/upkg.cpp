@@ -47,8 +47,12 @@ PackResult pack_upkg(const PackOptions& opts) {
         return res;
     }
 
+    const bool zero_based = (opts.protocol == Protocol::Updi ||
+                             opts.protocol == Protocol::SpiFlash ||
+                             opts.protocol == Protocol::AvrIsp ||
+                             opts.protocol == Protocol::I2cEeprom);
     const uint32_t default_base = opts.base_address_override.value_or(
-        opts.protocol == Protocol::Updi ? 0x00000000U : 0x08000000U);
+        zero_based ? 0x00000000U : 0x08000000U);
 
     auto img = load_firmware_file(opts.input_firmware, default_base);
     if (!img.ok) {
@@ -67,6 +71,9 @@ PackResult pack_upkg(const PackOptions& opts) {
     m.vref_min_mv = opts.vref_min_mv;
     m.vref_max_mv = opts.vref_max_mv;
     m.hv_updi_unlock = opts.hv_updi_unlock;
+    m.i2c_pullups = opts.i2c_pullups;
+    m.i2c_addr = opts.i2c_addr;
+    m.page_size = opts.page_size;
     m.mass_erase = opts.mass_erase;
     m.verify = opts.verify;
     m.readout_protect = opts.readout_protect;

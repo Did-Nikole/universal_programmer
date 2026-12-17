@@ -21,6 +21,9 @@ struct PackOptions {
     uint32_t vref_min_mv = 1800;
     uint32_t vref_max_mv = 5500;
     bool hv_updi_unlock = false;
+    bool i2c_pullups = false;
+    uint32_t i2c_addr = 0x50;
+    uint32_t page_size = 256;
     bool mass_erase = true;
     bool verify = true;
     bool readout_protect = false;

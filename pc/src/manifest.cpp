@@ -243,6 +243,9 @@ std::string protocol_to_string(Protocol p) {
         case Protocol::Swd: return "swd";
         case Protocol::Jtag: return "jtag";
         case Protocol::Updi: return "updi";
+        case Protocol::SpiFlash: return "spi_flash";
+        case Protocol::AvrIsp: return "avr_isp";
+        case Protocol::I2cEeprom: return "i2c_eeprom";
     }
     return "swd";
 }
@@ -254,6 +257,9 @@ std::optional<Protocol> protocol_from_string(const std::string& s) {
     if (lower == "swd") return Protocol::Swd;
     if (lower == "jtag") return Protocol::Jtag;
     if (lower == "updi") return Protocol::Updi;
+    if (lower == "spi_flash" || lower == "spi") return Protocol::SpiFlash;
+    if (lower == "avr_isp" || lower == "isp") return Protocol::AvrIsp;
+    if (lower == "i2c_eeprom" || lower == "i2c") return Protocol::I2cEeprom;
     return std::nullopt;
 }
 
@@ -287,6 +293,9 @@ std::string manifest_to_json(const Manifest& m) {
     os << "  \"vref_min_mv\": " << m.vref_min_mv << ",\n";
     os << "  \"vref_max_mv\": " << m.vref_max_mv << ",\n";
     os << "  \"hv_updi_unlock\": " << (m.hv_updi_unlock ? "true" : "false") << ",\n";
+    os << "  \"i2c_pullups\": " << (m.i2c_pullups ? "true" : "false") << ",\n";
+    os << "  \"i2c_addr\": \"" << format_hex32(m.i2c_addr) << "\",\n";
+    os << "  \"page_size\": " << m.page_size << ",\n";
     os << "  \"mass_erase\": " << (m.mass_erase ? "true" : "false") << ",\n";
     os << "  \"verify\": " << (m.verify ? "true" : "false") << ",\n";
     os << "  \"readout_protect\": " << (m.readout_protect ? "true" : "false") << ",\n";
@@ -360,6 +369,9 @@ ManifestParseResult manifest_from_json(const std::string& json) {
     get_u32_field(obj, "vref_min_mv", m.vref_min_mv);
     get_u32_field(obj, "vref_max_mv", m.vref_max_mv);
     get_bool_field(obj, "hv_updi_unlock", m.hv_updi_unlock);
+    get_bool_field(obj, "i2c_pullups", m.i2c_pullups);
+    get_u32_field(obj, "i2c_addr", m.i2c_addr);
+    get_u32_field(obj, "page_size", m.page_size);
     get_bool_field(obj, "mass_erase", m.mass_erase);
     get_bool_field(obj, "verify", m.verify);
     get_bool_field(obj, "readout_protect", m.readout_protect);

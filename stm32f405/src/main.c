@@ -3,6 +3,7 @@
 #include "oled_ssd1306.h"
 #include "report_log.h"
 #include "target_jtag.h"
+#include "target_spi_i2c.h"
 #include "target_swd.h"
 #include "target_updi.h"
 #include "upkg_stream.h"
@@ -104,6 +105,22 @@ static void execute_selected_action(void) {
             err = 6U; /* Error code 6: Target not detected */
         }
         jtag_tristate();
+    } else if (g_menu.mode == MODE_SPI_FLASH) {
+        if (spi_flash_read_jedec_id(&idcode) != 0) {
+            err = 6U;
+        }
+        target_spi_tristate();
+    } else if (g_menu.mode == MODE_AVR_ISP) {
+        if (avr_isp_read_signature(&idcode) != 0) {
+            err = 6U;
+        }
+        target_spi_tristate();
+    } else if (g_menu.mode == MODE_I2C_EEPROM) {
+        target_i2c_init(1U); /* Enable switchable 4.7k pull-ups on PB9 */
+        if (i2c_eeprom_probe(0x50U) != 0) {
+            err = 6U;
+        }
+        target_i2c_tristate();
     } else {
         if (swd_connect(&idcode) != 0) {
             err = 6U; /* Error code 6: Target not detected */
