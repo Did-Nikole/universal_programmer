@@ -34,7 +34,7 @@ universal_programmer/
 │   ├── stm32f407vg/            # STM32F407VGT6 (LQFP100, 1 MB Flash, 192 KB RAM)
 │   └── stm32f429vg/            # STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
-│   └── bootloader/             # Self-contained 64 KB SD-card firmware.upd auto-updater (0x08000000)
+│   └── bootloader/             # Git submodule: Did-Nikole/stm32_sdcard_bootloader (0x08000000)
 ```
 
 ## Build & Test
@@ -42,6 +42,9 @@ universal_programmer/
 Requires `g++` (C++20), `make`, `python3`, and `arm-none-eabi-gcc`:
 
 ```bash
+# Clone with the stm32_sdcard_bootloader submodule (or run `git submodule update --init --recursive`)
+git clone --recursive <repo-url>
+
 # Build PC CLI, 64 KB SD bootloader, 960 KB main app, and firmware.upd (default MCU=f405rg)
 make build -j $(nproc)
 
