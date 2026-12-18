@@ -23,6 +23,7 @@ universal_programmer/
 ├── docs/
 │   ├── programmable_dut_supply.md  # Future Rev 2 note (1.1V–5.0V buck-boost DUT supply)
 │   └── wifi_webui.md               # Optional J7 Wi-Fi companion header & browser Web UI spec
+├── html/                       # Zero-dependency embedded Web UI prototype + Bench Simulator
 ├── pc/                         # C++20 host CLI (.upkg packer/inspector & CSV report analyzer)
 ├── kicad/                      # KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints

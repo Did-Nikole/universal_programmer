@@ -16,6 +16,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `U11` | 1 | `MT3608` | Aerosemi | `Package_TO_SOT_SMD:SOT-23-6` | 5 V → 12.06 V boost (`R22=191k`, `R23=10k`) |
 | `U12` | 1 | **`DG419DY-T1-E3`** | Vishay Siliconix | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 44 V rated SPDT HV switch with 3.3 V logic (`VL`) |
 | `U13` | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm` | 6-line microSD EMI filter + ESD + integrated pull-ups (replaces `R4`–`R8`); double-check footprint vs ST official CAD before fab |
+| `U16` | 1 | `24LC16BT-I/SN` | Microchip | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 16 Kbit (2 KB) I²C EEPROM on `I2C1` (`PB6`/`PB7`, `0x50`–`0x57`) for `firmware.upd` SD bootflasher version & state tracking |
 | `Q1,Q2,Q4` | 3 | `2N7002` | onsemi / Nexperia | `Package_TO_SOT_SMD:SOT-23` | 60 V N-MOSFET (Buzzer, open-drain `nSRST`, HV gate drive) |
 | `Q3` | 1 | `AO3401A` | Alpha & Omega | `Package_TO_SOT_SMD:SOT-23` | -30 V P-MOSFET (12 V high-side switch) |
 | `D1` | 1 | `WS2812B` | Worldsemi | `LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm` | Powered directly from `+3V3`, driven from `PB12` via `R15` (330 Ω) — no level shifter needed |
@@ -38,4 +39,4 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 
 ## Passives (All Standard 0603 SMD, except `C21` 0805 25 V)
 - **Resistors (27× 0603)**: `R1,R2` (5.1k), `R3,R11–R14,R23,R24,R28,R29,R32` (10k), `R9,R10,R30,R31` (4.7k), `R15` (330R), `R16–R18` (33R), `R19,R20,R25` (100k), `R21` (1k), `R22` (191k 1%), `R26` (22k 1%), `R27` (150R). *(SDIO pull-ups `R4`–`R8` replaced by `U13` `EMIF06-MSD02N16`; `R30`/`R31` are switchable I²C pull-ups via `U14`/`U15`.)*
-- **Capacitors (21× 0603, 1× 0805)**: `C1,C2,C20` (10 µF), `C21` (10 µF 25 V 0805), `C3,C4` (18 pF), `C5,C6` (12 pF), `C7,C8` (2.2 µF X7R `VCAP`), `C9–C13,C18,C19,C22` (100 nF), `C14–C17` (10 nF).
+- **Capacitors (22× 0603, 1× 0805)**: `C1,C2,C20` (10 µF), `C21` (10 µF 25 V 0805), `C3,C4` (18 pF), `C5,C6` (12 pF), `C7,C8` (2.2 µF X7R `VCAP`), `C9–C13,C18,C19,C22,C23` (100 nF), `C14–C17` (10 nF).

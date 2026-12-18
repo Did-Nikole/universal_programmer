@@ -1,0 +1,7 @@
+1766017300 [info] BOOT fw=0.1.0 sd=mounted devices=8 rtc=ok
+1766017350 [info] IDENTIFY proto=SWD target=stm32g431 id=0x2BA01477 uid=003A0021-3132510A-20363851 vref=3302mV hv=0 dur=42ms
+1766017395 [success] PROGRAM pkg=motor_ctrl_v2.upkg proto=SWD target=stm32g431 serial=MC2-000001 batch=PROD-2026-W51(1/50) id=0x2BA01477 uid=003A0021-3132510A-20363851 vref=3302mV hv=0 err=0 dur=1420ms crc=0x9F2A11C4
+1766017403 [error] PROGRAM pkg=motor_ctrl_v2.upkg proto=SWD target=stm32g431 err=4 reason="VREF out of bounds" vref=1020mV hv=0 dur=45ms
+1766017412 [info] HV_UNLOCK proto=UPDI target=attiny1616 hv12=12040mV pulse=500us dur=18ms
+1766017420 [success] PROGRAM pkg=sensor_attiny1616.upkg proto=UPDI target=attiny1616 serial=SN16-00100 id=0x001E9421 vref=4980mV hv=1 err=0 dur=680ms crc=0x4A7C019E
+1766017445 [success] PROGRAM pkg=calib_at24c256.upkg proto=I2C_EEPROM target=at24c256 serial=CAL-000001 i2c_addr=0x50 i2c_pu=1 vref=3298mV err=0 dur=310ms crc=0xB8E10F22

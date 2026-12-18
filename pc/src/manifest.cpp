@@ -309,6 +309,9 @@ std::string manifest_to_json(const Manifest& m) {
     os << "    \"format\": \"" << json_escape(m.serial.format) << "\",\n";
     os << "    \"prefix\": \"" << json_escape(m.serial.prefix) << "\",\n";
     os << "    \"start\": " << m.serial.start << ",\n";
+    if (m.serial.end.has_value()) {
+        os << "    \"end\": " << *m.serial.end << ",\n";
+    }
     os << "    \"width\": " << m.serial.width << "\n";
     os << "  },\n";
     os << "  \"payload\": {\n";
@@ -385,6 +388,10 @@ ManifestParseResult manifest_from_json(const std::string& json) {
         get_string_field(s, "format", m.serial.format);
         get_string_field(s, "prefix", m.serial.prefix);
         get_u32_field(s, "start", m.serial.start);
+        uint32_t end_val = 0;
+        if (get_u32_field(s, "end", end_val)) {
+            m.serial.end = end_val;
+        }
         get_u32_field(s, "width", m.serial.width);
     }
 

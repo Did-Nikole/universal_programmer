@@ -237,6 +237,9 @@ int upkg_parse_manifest_json(const char *json, size_t len, upkg_manifest_t *out)
         (void)json_get_string(ser_s, ser_e, "format", out->serial.format, sizeof(out->serial.format));
         (void)json_get_string(ser_s, ser_e, "prefix", out->serial.prefix, sizeof(out->serial.prefix));
         (void)json_get_u32(ser_s, ser_e, "start", &out->serial.start);
+        if (json_get_u32(ser_s, ser_e, "end", &out->serial.end) == 0) {
+            out->serial.has_end = 1U;
+        }
         (void)json_get_u32(ser_s, ser_e, "width", &out->serial.width);
     }
 

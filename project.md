@@ -153,11 +153,24 @@ stateDiagram-v2
 
 ## 4. Custom Package Format (`.upkg`) & SD Reports
 
-### 4.1 `.upkg` Archive Format (Uncompressed `ustar` TAR)
-All files live directly in the **root directory (`/`)** of the microSD card (no nested folders) so packages, reports, and serial state are immediately visible when mounted via USB-MSC or a card reader:
-- `<name>.upkg` — Firmware package archive
-- `<name>_report.csv` — Append-only programming report
-- `<name>_serial.txt` — Persisted next serial number (when serial versioning is enabled)
+### 4.1 Flat Root (`/`) microSD Layout & `.upkg` / `.batch.json` Files
+All files live directly in the **root directory (`/`)** of the microSD card (no nested folders) so packages, batch configs, device definitions, and the unified audit log are immediately accessible via USB-MSC or the Web UI:
+- `devices.json` — Data-driven IC profile table (`protocol`, `hv_capable`, `idcode`, `flash_size`, `page_size`, `vref_min_mv`/`vref_max_mv`, `driver`) so new ICs can be added without reflashing firmware.
+- `<name>.upkg` — Firmware package archive (uncompressed POSIX `ustar` `.tar` containing `manifest.json` + `firmware.bin` + optional `flash_algo.bin`).
+- `<name>.batch.json` — Optional batch run configuration matching the `.upkg` stem, defining the serial range (`start_id`, `end_id`, `next_id`, `prefix`, `width`, `serial_addr`) so standalone or Web UI batch runs automatically track progress and stop once `next_id > end_id`:
+  ```json
+  {
+    "package": "motor_ctrl_v2.upkg",
+    "batch_name": "PROD-2026-W51",
+    "prefix": "MC2-",
+    "start_id": 1,
+    "end_id": 50,
+    "next_id": 1,
+    "width": 6,
+    "serial_addr": "0x0801F800"
+  }
+  ```
+- `programming.log` — Single unified Unix-timestamped audit log for **every** programming, verify, erase, identify, and HV unlock job (regardless of whether triggered via CLI, standalone OLED, or Web UI).
 
 Internally, a `.upkg` is a standard **uncompressed POSIX `ustar` `.tar` archive**, making it inspectable with standard OS tools (`tar -tf app.upkg`) and trivial to stream on the STM32 with zero decompression RAM (fixed 512-byte headers → direct sector-aligned SD streaming):
 
@@ -197,12 +210,12 @@ Internally, a `.upkg` is a standard **uncompressed POSIX `ustar` `.tar` archive*
   2. `firmware.bin` — Raw binary image extracted from `.elf` or copied from `.bin` by the host CLI.
   3. *(Optional)* `flash_algo.bin` — Position-independent CMSIS Flash Algorithm blob for arbitrary Cortex-M targets.
 
-### 4.2 Programming Report Written to microSD Root (`/<name>_report.csv`)
-Every standalone programming / erase / verify attempt appends a row to `<name>_report.csv` in the microSD root (flushed & synced immediately to prevent corruption on power loss), timestamped from the battery-backed RTC:
-```csv
-date,time,device_serial,status,action,package,protocol,target_family,chip_id,device_uid,vref_mv,hv_pulse,error_code,duration_ms,payload_crc32
-2026-12-17,13:25:10,MC2-000001,PASS,PROGRAM,motor_ctrl_v2.upkg,SWD,STM32G431,0x2BA01477,003A0021-3132510A-20363851,3295,0,0,1420,0x9F2A11C4
-2026-12-17,13:25:18,MC2-000002,PASS,PROGRAM,motor_ctrl_v2.upkg,SWD,STM32G431,0x2BA01477,003B0019-3132510A-20363851,3302,0,0,1395,0x9F2A11C4
+### 4.2 Unified Audit Log Written to microSD Root (`/programming.log`)
+Every operation across all workflows (CLI one-off, standalone MSC batch, Web UI one-off, Web UI batch) appends a single Unix-timestamped line (`<unix_ts> [success|error|info] <message> <key=value details>`) to `/programming.log` (flushed & synced immediately using the CR2032 battery-backed RTC) for automated auditing:
+```text
+1766017395 [success] PROGRAM pkg=motor_ctrl_v2.upkg proto=SWD target=stm32g431 serial=MC2-000001 batch=1/50 id=0x2BA01477 uid=003A0021-3132510A-20363851 vref=3295mV hv=0 err=0 dur=1420ms crc=0x9F2A11C4
+1766017403 [error] PROGRAM pkg=motor_ctrl_v2.upkg proto=SWD target=stm32g431 err=4 reason="VREF out of bounds" vref=1020mV dur=45ms
+1766017412 [info] IDENTIFY proto=UPDI target=attiny1616 id=0x001E9421 vref=3310mV hv=1 dur=80ms
 ```
 
 ---

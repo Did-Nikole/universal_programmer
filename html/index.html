@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal Programmer — Web UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span id="ws2812-led" class="led led-green" title="WS2812B Status LED"></span>
+      <div>
+        <h1>Universal Programmer</h1>
+        <span class="subtitle">SWD · JTAG · UPDI + 12V HV · SPI · ISP · I²C</span>
+      </div>
+    </div>
+    <div class="telemetry">
+      <div class="metric">
+        <span class="label">Link</span>
+        <span id="tel-link" class="badge badge-sim">SIMULATOR</span>
+      </div>
+      <div class="metric">
+        <span class="label">VREF</span>
+        <span id="tel-vref" class="value">3.30 V</span>
+      </div>
+      <div class="metric">
+        <span class="label">12V HV</span>
+        <span id="tel-hv" class="value">OFF (0.1 V)</span>
+      </div>
+      <div class="metric">
+        <span class="label">microSD</span>
+        <span id="tel-sd" class="value ok">MOUNTED</span>
+      </div>
+      <div class="metric">
+        <span class="label">Batch</span>
+        <span id="tel-yield" class="value">P:0 / F:0</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabbar" role="tablist">
+    <button class="tab active" data-tab="program" role="tab" aria-selected="true">1. Program</button>
+    <button class="tab" data-tab="advanced" role="tab" aria-selected="false">2. Advanced &amp; Batch</button>
+    <button class="tab" data-tab="reports" role="tab" aria-selected="false">3. Audit Log <span id="tab-rep-count" class="pill">0</span></button>
+    <button class="tab" data-tab="sdcard" role="tab" aria-selected="false">4. SD Card <span id="tab-sd-count" class="pill">0</span></button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: BASIC DRAG & PROGRAM -->
+    <section id="tab-program" class="tab-panel active">
+      <div class="card">
+        <h2>Quick Program</h2>
+        <div class="form-row two-col">
+          <div>
+            <label for="preset-select">Supported IC (from <code>devices.json</code>)</label>
+            <select id="preset-select"></select>
+          </div>
+          <div>
+            <label for="protocol-select">Protocol</label>
+            <select id="protocol-select">
+              <option value="swd">STM32 SWD</option>
+              <option value="jtag">JTAG</option>
+              <option value="updi">AVR UPDI</option>
+              <option value="updi_hv12">AVR UPDI + 12V HV</option>
+              <option value="spi_flash">SPI NOR Flash (25Qxx)</option>
+              <option value="avr_isp">AVR ISP (SPI + RST)</option>
+              <option value="i2c_eeprom">I²C EEPROM (24Cxx)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="dropzone" class="dropzone" tabindex="0">
+          <input id="file-input" type="file" accept=".bin,.elf,.upkg,.hex" hidden />
+          <div class="dz-icon">⬆</div>
+          <div class="dz-title">Drag &amp; drop <code>.bin</code>, <code>.elf</code>, or <code>.upkg</code> here</div>
+          <div class="dz-sub">Dropping a <code>.upkg</code> auto-configures target settings from <code>manifest.json</code></div>
+        </div>
+
+        <div id="file-info" class="file-info hidden">
+          <div><strong id="file-name">—</strong> <span id="file-size" class="muted"></span></div>
+          <div class="mono">CRC32: <span id="file-crc">—</span></div>
+          <div class="header-actions">
+            <button id="btn-save-sd" class="btn btn-ghost btn-sm" type="button">Save .upkg to SD</button>
+            <button id="btn-export-upkg" class="btn btn-ghost btn-sm" type="button">Download .upkg</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="btn-identify" class="btn btn-secondary" type="button">Identify Chip</button>
+          <button id="btn-program" class="btn btn-primary" type="button">Program</button>
+          <button id="btn-verify" class="btn btn-secondary" type="button">Verify</button>
+          <button id="btn-erase" class="btn btn-danger" type="button">Erase</button>
+          <button id="btn-hv-unlock" class="btn btn-warn" type="button">12V HV Unlock</button>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+          <span id="progress-text" class="muted">Idle — Ready</span>
+        </div>
+
+        <h3>Console Log</h3>
+        <pre id="console-log" class="console"></pre>
+      </div>
+    </section>
+
+    <!-- TAB 2: ADVANCED OPTIONS & BATCH RUN CONFIG -->
+    <section id="tab-advanced" class="tab-panel">
+      <div class="grid-two">
+        <div class="card">
+          <h2>Target Parameters</h2>
+          <div class="form-row two-col">
+            <div>
+              <label for="target-family">Target Family</label>
+              <input id="target-family" type="text" value="stm32g431" />
+            </div>
+            <div>
+              <label for="clock-hz">Clock (Hz)</label>
+              <input id="clock-hz" type="number" value="4000000" step="100000" />
+            </div>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="base-addr">Base Flash Address</label>
+              <input id="base-addr" type="text" value="0x08000000" />
+            </div>
+            <div>
+              <label for="expected-id">Expected IDCODE / Sig</label>
+              <input id="expected-id" type="text" value="0x2BA01477" />
+            </div>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="vref-min">VREF Min (mV, ≥1100)</label>
+              <input id="vref-min" type="number" value="1800" min="1100" max="5500" />
+            </div>
+            <div>
+              <label for="vref-max">VREF Max (mV, ≤5500)</label>
+              <input id="vref-max" type="number" value="5500" min="1100" max="5500" />
+            </div>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="i2c-addr">I²C 7-bit Address</label>
+              <input id="i2c-addr" type="text" value="0x50" />
+            </div>
+            <div>
+              <label for="page-size">Page Write Size (bytes)</label>
+              <input id="page-size" type="number" value="256" min="1" />
+            </div>
+          </div>
+
+          <h3>Programming Options</h3>
+          <div class="toggles">
+            <label class="check"><input id="opt-erase" type="checkbox" checked /> Mass Erase</label>
+            <label class="check"><input id="opt-verify" type="checkbox" checked /> Verify CRC32</label>
+            <label class="check"><input id="opt-reset" type="checkbox" checked /> Reset After</label>
+            <label class="check"><input id="opt-hv" type="checkbox" /> 12V HV UPDI Pulse</label>
+            <label class="check"><input id="opt-i2c-pu" type="checkbox" /> I²C 4.7k Pull-ups (PB9)</label>
+            <label class="check"><input id="opt-rdp" type="checkbox" /> Readout Lock (RDP)</label>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Batch Run (<code>&lt;pkg&gt;.batch.json</code>)</h2>
+          <div class="form-row two-col">
+            <label class="check"><input id="ser-en" type="checkbox" checked /> Enable Batch Serial Range</label>
+            <div>
+              <label for="batch-name">Batch Name</label>
+              <input id="batch-name" type="text" value="PROD-2026-W51" />
+            </div>
+          </div>
+
+          <div class="form-row three-col">
+            <div>
+              <label for="batch-start">Start ID</label>
+              <input id="batch-start" type="number" value="1" min="0" />
+            </div>
+            <div>
+              <label for="batch-end">End ID</label>
+              <input id="batch-end" type="number" value="50" min="1" />
+            </div>
+            <div>
+              <label for="ser-next">Next ID</label>
+              <input id="ser-next" type="number" value="1" min="0" />
+            </div>
+          </div>
+
+          <div class="form-row three-col">
+            <div>
+              <label for="ser-prefix">Prefix</label>
+              <input id="ser-prefix" type="text" value="MC2-" />
+            </div>
+            <div>
+              <label for="ser-width">Width</label>
+              <input id="ser-width" type="number" value="6" min="1" max="12" />
+            </div>
+            <div>
+              <label for="ser-format">Format</label>
+              <select id="ser-format">
+                <option value="ascii">ASCII</option>
+                <option value="uint32">uint32 LE</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="ser-addr">Serial Injection Address (Flash / USERROW / EEPROM)</label>
+            <input id="ser-addr" type="text" value="0x0801F800" />
+          </div>
+
+          <div class="actions">
+            <button id="btn-save-batch-sd" class="btn btn-primary btn-sm" type="button">Save .batch.json to SD</button>
+            <button id="btn-export-batch" class="btn btn-ghost btn-sm" type="button">Download .batch.json</button>
+            <button id="btn-preview-manifest" class="btn btn-secondary btn-sm" type="button">Preview manifest.json</button>
+          </div>
+
+          <h3>Custom <code>manifest.json</code> Attributes (Optional JSON)</h3>
+          <textarea id="custom-attrs" class="code-box" rows="3">{
+  "hw_rev": "1.0",
+  "operator": "bench-1"
+}</textarea>
+          <pre id="manifest-preview" class="console hidden"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: UNIFIED AUDIT LOG (programming.log) -->
+    <section id="tab-reports" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <h2>Unified Audit Log (<code>/programming.log</code>)</h2>
+          <div class="header-actions">
+            <select id="rep-filter" class="compact-select">
+              <option value="ALL">All Levels</option>
+              <option value="success">[success]</option>
+              <option value="error">[error]</option>
+              <option value="info">[info]</option>
+            </select>
+            <input id="rep-search" type="text" class="compact-input" placeholder="Search serial / target / msg..." />
+            <button id="btn-download-log" class="btn btn-primary btn-sm" type="button">Download programming.log</button>
+            <button id="btn-clear-log" class="btn btn-ghost btn-sm" type="button">Clear</button>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box"><span class="label">Total Entries</span><strong id="st-total">0</strong></div>
+          <div class="stat-box"><span class="label">[success]</span><strong id="st-pass" class="status-pass">0</strong></div>
+          <div class="stat-box"><span class="label">[error]</span><strong id="st-fail" class="status-fail">0</strong></div>
+          <div class="stat-box"><span class="label">[info]</span><strong id="st-info">0</strong></div>
+          <div class="stat-box"><span class="label">Batch Remaining</span><strong id="st-rem">50</strong></div>
+        </div>
+
+        <pre id="audit-log-view" class="console audit-console"></pre>
+      </div>
+    </section>
+
+    <!-- TAB 4: SD CARD MANAGER (ROOT FILESYSTEM) -->
+    <section id="tab-sdcard" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <h2>microSD Root Filesystem (<code>/</code>)</h2>
+          <div class="header-actions">
+            <input id="sd-upload-input" type="file" multiple hidden />
+            <button id="btn-sd-upload" class="btn btn-primary btn-sm" type="button">+ Add / Upload File</button>
+            <button id="btn-sd-msc" class="btn btn-warn btn-sm" type="button">Enter USB MSC</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table id="sd-table">
+            <thead>
+              <tr>
+                <th>Filename (Root <code>/</code>)</th>
+                <th>Type</th>
+                <th>Size</th>
+                <th>Modified</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="sd-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>openapptnz · Universal Programmer Web UI · Author: Nikole · Co-Author: Gemini · MIT-0</span>
+  </footer>
+
+  <!-- Safety Confirmation Modal ("Are you sure?" / Cat-Proofing) -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal">
+      <h2 id="confirm-title">Confirm Action</h2>
+      <div id="confirm-hv-warn" class="hv-banner hidden">
+        ⚠ HIGH VOLTAGE: 12.0 V pulse will be applied to the UPDI pin. Verify a 12 V-capable UPDI target is connected!
+      </div>
+      <p id="confirm-body" class="confirm-body"></p>
+      <div class="modal-actions">
+        <button id="confirm-cancel" class="btn btn-secondary" type="button">Cancel</button>
+        <button id="confirm-ok" class="btn btn-danger" type="button">Yes, Proceed</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

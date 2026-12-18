@@ -31,6 +31,16 @@ const char *report_csv_header_line(void);
  * Returns number of bytes written (excluding NUL), or -1 on buffer overflow. */
 int report_format_csv_line(const report_entry_t *entry, char *out_buf, size_t out_sz);
 
+/* Format a unified /programming.log line:
+ * "<unix_ts> [success|error|info] <action> pkg=... proto=... target=... serial=... ..." */
+int report_format_log_line(uint32_t unix_ts, const char *level,
+                           const report_entry_t *entry,
+                           char *out_buf, size_t out_sz);
+
+/* Convert calendar date/time (UTC) to 32-bit Unix epoch seconds */
+uint32_t report_datetime_to_unix(uint16_t year, uint8_t month, uint8_t day,
+                                 uint8_t hour, uint8_t minute, uint8_t second);
+
 /* Format a device serial string (e.g., prefix="MC2-", num=42, width=6 -> "MC2-000042"). */
 int report_format_serial(const char *prefix, uint32_t number, uint32_t width,
                          char *out_buf, size_t out_sz);

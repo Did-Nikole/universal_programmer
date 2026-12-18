@@ -9061,6 +9061,232 @@
     		)
     		(embedded_fonts no)
     	)
+  
+    (symbol "Memory_EEPROM:24LC16"
+    		(exclude_from_sim no)
+    		(in_bom yes)
+    		(on_board yes)
+    		(property "Reference" "U"
+    			(at -6.35 6.35 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Value" "24LC16"
+    			(at 1.27 6.35 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(justify left)
+    			)
+    		)
+    		(property "Footprint" ""
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21703d.pdf"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "Description" "I2C Serial EEPROM, 16Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "ki_keywords" "I2C Serial EEPROM"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(property "ki_fp_filters" "DIP*W7.62mm* SOIC*3.9x4.9mm* TSSOP*4.4x3mm*P0.65mm* DFN*3x2mm*P0.5mm*"
+    			(at 0 0 0)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    				(hide yes)
+    			)
+    		)
+    		(symbol "24LC16_1_1"
+    			(rectangle
+    				(start -7.62 5.08)
+    				(end 7.62 -5.08)
+    				(stroke
+    					(width 0.254)
+    					(type default)
+    				)
+    				(fill
+    					(type background)
+    				)
+    			)
+    			(pin input line
+    				(at -10.16 2.54 0)
+    				(length 2.54)
+    				(name "A0"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "1"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin input line
+    				(at -10.16 0 0)
+    				(length 2.54)
+    				(name "A1"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "2"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin input line
+    				(at -10.16 -2.54 0)
+    				(length 2.54)
+    				(name "A2"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "3"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin power_in line
+    				(at 0 7.62 270)
+    				(length 2.54)
+    				(name "VCC"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "8"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin power_in line
+    				(at 0 -7.62 90)
+    				(length 2.54)
+    				(name "GND"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "4"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin bidirectional line
+    				(at 10.16 2.54 180)
+    				(length 2.54)
+    				(name "SDA"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "5"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin input line
+    				(at 10.16 0 180)
+    				(length 2.54)
+    				(name "SCL"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "6"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    			(pin input line
+    				(at 10.16 -2.54 180)
+    				(length 2.54)
+    				(name "WP"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "7"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    		)
+    		(embedded_fonts no)
+    	)
   )
 	(junction
 		(at 50.8 38.1)
@@ -18949,6 +19175,44 @@
     )
   )
 
+  (symbol (lib_id "Memory_EEPROM:24LC16") (at 144.78 175.26 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "132b9f89-94f7-431f-b9cc-25ecea195d01")
+    (property "Reference" "U16" (at 144.78 171.45 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "24LC16BT-I/SN" (at 144.78 179.07 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 144.78 175.26 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 144.78 175.26 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "08d83ef2-c525-4abb-a813-f00cffe63b57"))
+    (pin "2" (uuid "a99721be-3aa8-4603-be58-080fb1ed9377"))
+    (pin "3" (uuid "e4f91c8f-c9d9-4b52-924d-c6098a2cef57"))
+    (pin "8" (uuid "3c833b89-67a4-498c-b2ad-8c43119efcc5"))
+    (pin "4" (uuid "4d1fa5ff-eb4d-402b-b8bd-b9ed034db43a"))
+    (pin "5" (uuid "d8d281de-0a64-4cb8-8f25-474635f55762"))
+    (pin "6" (uuid "bb62f5ad-80fc-4800-b601-e6a4fd11621d"))
+    (pin "7" (uuid "20766d63-a371-4997-8da0-ef35e358f9f4"))
+    (instances
+      (project "universal_programmer_stm32f429vg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "U16") (unit 1))
+      )
+    )
+  )
+
+  (symbol (lib_id "Device:C") (at 162.56 175.26 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2cac4765-2607-489a-ba21-71e9b4c96db3")
+    (property "Reference" "C23" (at 162.56 171.45 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "100nF" (at 162.56 179.07 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 162.56 175.26 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 162.56 175.26 0) (effects (font (size 1.27 1.27)) hide))
+    (pin "1" (uuid "8c8cbae8-9cc2-4b98-a2fc-931a94dcacee"))
+    (pin "2" (uuid "70988a22-3388-4d47-bfe5-dd34e9984e63"))
+    (instances
+      (project "universal_programmer_stm32f429vg"
+        (path "/11111111-2222-4333-8444-555555555555" (reference "C23") (unit 1))
+      )
+    )
+  )
+
   (sheet_instances
 		(path "/"
 			(page "1")
@@ -19202,5 +19466,56 @@
     (at 236.22 154.94 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "ac5d6530-fa7d-4062-9192-82f034eb6ba4")
+  )
+
+  (label "GND"
+    (at 134.62 172.72 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "2cee9e78-b2dd-4b60-b56d-5413f5370d78")
+  )
+  (label "GND"
+    (at 134.62 175.26 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "ba587a01-26a7-44e4-861b-ae85aed94cf8")
+  )
+  (label "GND"
+    (at 134.62 177.8 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "74e1e2b3-1673-4067-a51f-44d55b1da28a")
+  )
+  (label "+3V3"
+    (at 144.78 167.64 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "c820d533-f128-4519-b394-4b8982234324")
+  )
+  (label "GND"
+    (at 144.78 182.88 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "3f42d3e0-38fc-491f-8ccb-60964034118c")
+  )
+  (label "OLED_SDA"
+    (at 154.94 172.72 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "99b51517-b419-4ceb-a449-847247dad5c4")
+  )
+  (label "OLED_SCL"
+    (at 154.94 175.26 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "9f06b089-c178-4dc9-b111-65fe4cc3d01e")
+  )
+  (label "GND"
+    (at 154.94 177.8 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "0ea6902d-f53a-4020-9c0f-0a262102083c")
+  )
+  (label "+3V3"
+    (at 162.56 171.45 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "34b209e8-af27-48a5-9d2e-3daba2dce4cb")
+  )
+  (label "GND"
+    (at 162.56 179.07 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "b0e34c7a-826a-4ff2-b904-864d1aaddf51")
   )
 )

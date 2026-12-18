@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "devices": [
+    {
+      "id": "stm32g431",
+      "label": "STM32G431CB (SWD)",
+      "protocol": "swd",
+      "hv_capable": false,
+      "idcode": "0x2BA01477",
+      "base_address": "0x08000000",
+      "flash_size": 131072,
+      "page_size": 2048,
+      "vref_min_mv": 3000,
+      "vref_max_mv": 3600,
+      "clock_hz": 4000000,
+      "serial_addr": "0x0801F800",
+      "driver": "stm32g4"
+    },
+    {
+      "id": "attiny1616",
+      "label": "ATtiny1616 (UPDI + 12V HV)",
+      "protocol": "updi_hv12",
+      "hv_capable": true,
+      "idcode": "0x001E9421",
+      "base_address": "0x00000000",
+      "flash_size": 16384,
+      "page_size": 64,
+      "vref_min_mv": 1800,
+      "vref_max_mv": 5500,
+      "clock_hz": 115200,
+      "serial_addr": "0x00001300",
+      "driver": "updi_nvm_v0"
+    },
+    {
+      "id": "w25q64jv",
+      "label": "W25Q64JV (SPI NOR Flash)",
+      "protocol": "spi_flash",
+      "hv_capable": false,
+      "idcode": "0x00EF4017",
+      "base_address": "0x00000000",
+      "flash_size": 8388608,
+      "page_size": 256,
+      "vref_min_mv": 2700,
+      "vref_max_mv": 3600,
+      "clock_hz": 8000000,
+      "serial_addr": "0x007FF000",
+      "driver": "spi_nor_25q"
+    },
+    {
+      "id": "at24c256",
+      "label": "AT24C256 (I2C EEPROM + Pull-ups)",
+      "protocol": "i2c_eeprom",
+      "hv_capable": false,
+      "i2c_pullups": true,
+      "i2c_addr": "0x50",
+      "idcode": "0x00000050",
+      "base_address": "0x00000000",
+      "flash_size": 32768,
+      "page_size": 64,
+      "vref_min_mv": 1800,
+      "vref_max_mv": 5500,
+      "clock_hz": 100000,
+      "serial_addr": "0x00007F00",
+      "driver": "i2c_24c"
+    }
+  ]
+}

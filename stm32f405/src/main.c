@@ -154,7 +154,10 @@ static void execute_selected_action(void) {
     rep.hv_pulse = (g_menu.mode == MODE_UPDI_HV12) ? 1U : 0U;
     rep.error_code = err;
     rep.duration_ms = board_millis() - t_start;
-    (void)report_format_csv_line(&rep, g_last_report_line, sizeof(g_last_report_line));
+    uint32_t unix_ts = report_datetime_to_unix(dt.year, dt.month, dt.day,
+                                               dt.hour, dt.minute, dt.second);
+    (void)report_format_log_line(unix_ts, (err == 0U) ? "success" : "error",
+                                 &rep, g_last_report_line, sizeof(g_last_report_line));
 
     if (err == 0U) {
         g_led.state = LED_STATE_READY_GREEN;

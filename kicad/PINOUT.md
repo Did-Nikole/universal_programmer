@@ -13,7 +13,7 @@
 | **microSD (4-bit SDIO)** | `SD_D0` – `SD_D3` | `PC8`–`PC11` | `SDIO_D0`..`D3` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CK` / `SD_CMD` | `PC12` / `PD2` | `SDIO_CK` / `SDIO_CMD` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CD_N` | `PB15` | Card-detect switch (active-low, ESD via `U13`) |
-| **OLED (128×64 I²C)** | `OLED_SCL` / `OLED_SDA` | `PB6` / `PB7` | `I2C1_SCL` / `I2C1_SDA` (4.7 kΩ pull-ups) |
+| **OLED + Boot EEPROM (`I2C1`)** | `OLED_SCL` / `OLED_SDA` | `PB6` / `PB7` | `I2C1_SCL` / `I2C1_SDA` (4.7 kΩ pull-ups; OLED `0x3C` + `U16` `24LC16` EEPROM `0x50`–`0x57`) |
 | **EC11 Encoder** | `ENC_A` / `ENC_B` | `PA6` / `PA7` | `TIM3_CH1` / `TIM3_CH2` quadrature + RC debounce |
 | | `ENC_SW_N` | `PB0` | Menu select click (active-low + RC debounce) |
 | **PROG Button** | `PROG_BTN_N` | `PB1` | Dedicated 2 s hold-to-program switch (active-low) |

@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "name": "sensor_attiny1616",
+  "protocol": "updi",
+  "target_family": "attiny1616",
+  "expected_idcode": "0x001E9421",
+  "clock_hz": 115200,
+  "vref_min_mv": 1800,
+  "vref_max_mv": 5500,
+  "hv_updi_unlock": true,
+  "i2c_pullups": false,
+  "page_size": 64,
+  "mass_erase": true,
+  "verify": true,
+  "readout_protect": false,
+  "reset_after": true,
+  "serial": {
+    "enabled": true,
+    "address": "0x00001300",
+    "format": "ascii",
+    "prefix": "SN16-",
+    "start": 100,
+    "end": 199,
+    "width": 5
+  },
+  "payload": {
+    "file": "firmware.bin",
+    "base_address": "0x00000000",
+    "size": 7424,
+    "crc32": "0x4A7C019E"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "package": "motor_ctrl_v2.upkg",
+  "batch_name": "PROD-2026-W51",
+  "prefix": "MC2-",
+  "start_id": 1,
+  "end_id": 50,
+  "next_id": 1,
+  "width": 6,
+  "format": "ascii",
+  "serial_addr": "0x0801F800"
+}

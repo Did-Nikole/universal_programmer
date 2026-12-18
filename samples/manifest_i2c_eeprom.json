@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "name": "calib_at24c256",
+  "protocol": "i2c_eeprom",
+  "target_family": "at24c256",
+  "clock_hz": 100000,
+  "vref_min_mv": 1800,
+  "vref_max_mv": 5500,
+  "hv_updi_unlock": false,
+  "i2c_pullups": true,
+  "i2c_addr": "0x50",
+  "page_size": 64,
+  "mass_erase": false,
+  "verify": true,
+  "readout_protect": false,
+  "reset_after": false,
+  "serial": {
+    "enabled": true,
+    "address": "0x00007F00",
+    "format": "ascii",
+    "prefix": "CAL-",
+    "start": 1,
+    "end": 250,
+    "width": 6
+  },
+  "payload": {
+    "file": "firmware.bin",
+    "base_address": "0x00000000",
+    "size": 2048,
+    "crc32": "0xB8E10F22"
+  }
+}

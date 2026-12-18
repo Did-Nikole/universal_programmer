@@ -42,6 +42,7 @@ void print_usage() {
         << "  --serial-prefix <str>  Serial number prefix (e.g. MC2-)\n"
         << "  --serial-format <fmt>  Serial format: ascii | uint32 (default: ascii)\n"
         << "  --serial-start <n>     Starting serial number (default: 1)\n"
+        << "  --serial-end <n>       Optional inclusive stop serial (caps batch to end-start+1)\n"
         << "  --serial-width <n>     Zero-padded numeric width for ascii format (default: 6)\n";
 }
 
@@ -157,6 +158,11 @@ int cmd_pack(int argc, char* argv[]) {
             auto v = up::parse_u32(val);
             if (!v) { std::cerr << "Error: invalid --serial-start value\n"; return 1; }
             opts.serial.start = *v;
+        } else if (arg == "--serial-end") {
+            if (!require_value(i, arg, val)) return 1;
+            auto v = up::parse_u32(val);
+            if (!v) { std::cerr << "Error: invalid --serial-end value\n"; return 1; }
+            opts.serial.end = *v;
         } else if (arg == "--serial-width") {
             if (!require_value(i, arg, val)) return 1;
             auto v = up::parse_u32(val);

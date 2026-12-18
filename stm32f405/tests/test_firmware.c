@@ -101,6 +101,16 @@ static void test_report_log(void) {
     char last[256];
     CHECK(report_extract_last_line(csv, strlen(csv), last, sizeof(last)) == 0);
     CHECK(strncmp(last, "2026-12-17,13:45:09,MC2-000042,PASS,PROGRAM,", 44U) == 0);
+
+    /* Unified /programming.log Unix-timestamped line */
+    uint32_t ts = report_datetime_to_unix(2026, 12, 18, 0, 0, 0);
+    CHECK(ts > 1797000000UL);
+    char logline[256];
+    CHECK(report_format_log_line(ts, "success", &e, logline, sizeof(logline)) > 0);
+    CHECK(strstr(logline, "[success] PROGRAM pkg=motor_ctrl_v2.upkg") != NULL);
+    CHECK(strstr(logline, "serial=MC2-000042") != NULL);
+    CHECK(report_extract_last_line(logline, strlen(logline), last, sizeof(last)) == 0);
+    CHECK(strstr(last, "[success] PROGRAM") != NULL);
 }
 
 static void test_menu_fsm(void) {

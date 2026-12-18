@@ -18,6 +18,8 @@ typedef struct {
     char     format[8];  /* "ascii" or "uint32" */
     char     prefix[16];
     uint32_t start;
+    uint8_t  has_end;
+    uint32_t end;        /* optional inclusive stop serial */
     uint32_t width;
 } upkg_serial_cfg_t;
 

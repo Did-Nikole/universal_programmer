@@ -24,6 +24,7 @@ struct SerialConfig {
     std::string format = "ascii"; // "ascii" or "uint32"
     std::string prefix;
     uint32_t start = 1;
+    std::optional<uint32_t> end; // optional inclusive stop serial (max count = end - start + 1)
     uint32_t width = 6;
 };
 

@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "name": "motor_ctrl_v2",
+  "protocol": "swd",
+  "target_family": "stm32g431",
+  "expected_idcode": "0x2BA01477",
+  "clock_hz": 4000000,
+  "vref_min_mv": 3000,
+  "vref_max_mv": 3600,
+  "hv_updi_unlock": false,
+  "i2c_pullups": false,
+  "mass_erase": true,
+  "verify": true,
+  "readout_protect": false,
+  "reset_after": true,
+  "serial": {
+    "enabled": true,
+    "address": "0x0801F800",
+    "format": "ascii",
+    "prefix": "MC2-",
+    "start": 1,
+    "end": 50,
+    "width": 6
+  },
+  "custom": {
+    "hw_rev": "1.2",
+    "product_line": "motor-controller"
+  },
+  "payload": {
+    "file": "firmware.bin",
+    "base_address": "0x08000000",
+    "size": 48128,
+    "crc32": "0x9F2A11C4"
+  }
+}
