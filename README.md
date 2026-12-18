@@ -30,9 +30,8 @@ universal_programmer/
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints
 │   ├── PINOUT.md               # STM32 pin assignments
 │   ├── libs/                   # Project-local KiCad library (st_emif: EMIF06-MSD02N16)
-│   ├── stm32f405rg/            # STM32F405RGT6 (LQFP64, 1 MB Flash, 192 KB RAM)
-│   ├── stm32f407vg/            # STM32F407VGT6 (LQFP100, 1 MB Flash, 192 KB RAM)
-│   └── stm32f429vg/            # STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
+│   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
+│   └── archive/                # Archived STM32F405RG & STM32F407VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
 │   └── bootloader/             # Git submodule: Did-Nikole/stm32_sdcard_bootloader (0x08000000)
 ```
