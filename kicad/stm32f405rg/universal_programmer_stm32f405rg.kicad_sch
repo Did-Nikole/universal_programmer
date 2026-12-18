@@ -11,6 +11,90 @@
     (comment 1 "STM32F405RGT6 | 1.8V-5.5V Level Shifters | 12V HV UPDI | microSD | OLED | EC11 | WS2812B")
   )
   (lib_symbols
+  (symbol "st_emif:EMIF06-MSD02N16" (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 16.51 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "EMIF06-MSD02N16" (at 0 -16.51 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "EMIF06-MSD02N16_0_1"
+      (rectangle (start -7.62 15.24) (end 7.62 -15.24)
+        (stroke (width 0.254) (type default))
+        (fill (type background))
+      )
+    )
+    (symbol "EMIF06-MSD02N16_1_1"
+        (pin bidirectional line (at -10.16 12.7 0) (length 2.54)
+          (name "WP_CD" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -10.16 10.16 0) (length 2.54)
+          (name "DAT2_In" (effects (font (size 1.27 1.27))))
+          (number "3" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -10.16 7.62 0) (length 2.54)
+          (name "DAT3_In" (effects (font (size 1.27 1.27))))
+          (number "4" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -10.16 5.08 0) (length 2.54)
+          (name "CMD_In" (effects (font (size 1.27 1.27))))
+          (number "5" (effects (font (size 1.27 1.27))))
+        )
+        (pin input line (at -10.16 2.54 0) (length 2.54)
+          (name "CLK_In" (effects (font (size 1.27 1.27))))
+          (number "6" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -10.16 0.0 0) (length 2.54)
+          (name "DAT0_In" (effects (font (size 1.27 1.27))))
+          (number "7" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -10.16 -2.54 0) (length 2.54)
+          (name "DAT1_In" (effects (font (size 1.27 1.27))))
+          (number "8" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 12.7 180) (length 2.54)
+          (name "DAT2_Ex" (effects (font (size 1.27 1.27))))
+          (number "14" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 10.16 180) (length 2.54)
+          (name "DAT3_Ex" (effects (font (size 1.27 1.27))))
+          (number "13" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 7.62 180) (length 2.54)
+          (name "CMD_Ex" (effects (font (size 1.27 1.27))))
+          (number "12" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at 10.16 5.08 180) (length 2.54)
+          (name "CLK_Ex" (effects (font (size 1.27 1.27))))
+          (number "11" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 2.54 180) (length 2.54)
+          (name "DAT0_Ex" (effects (font (size 1.27 1.27))))
+          (number "10" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 0.0 180) (length 2.54)
+          (name "DAT1_Ex" (effects (font (size 1.27 1.27))))
+          (number "9" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 10.16 -2.54 180) (length 2.54)
+          (name "VCC" (effects (font (size 1.27 1.27))))
+          (number "15" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 10.16 -5.08 180) (length 2.54)
+          (name "RDATA_VCC" (effects (font (size 1.27 1.27))))
+          (number "16" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 10.16 -7.62 180) (length 2.54)
+          (name "RDAT3_GND" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 10.16 -10.16 180) (length 2.54)
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "17" (effects (font (size 1.27 1.27))))
+        )
+    )
+  )
+
+
     
     (symbol "MCU_ST_STM32F4:STM32F405RGTx"
     		(exclude_from_sim no)
@@ -8775,25 +8859,6 @@
     )
   )
 
-  (symbol (lib_id "Logic_LevelTranslator:SN74LVC1T45DBV") (at 137.16 236.22 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "99691705-948b-41e4-be73-c99f806a6b6f")
-    (property "Reference" "U4" (at 137.16 232.41 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "SN74LXC1T45DBVR" (at 137.16 240.03 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 137.16 236.22 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 137.16 236.22 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "3" (uuid "cf1eeb09-3dc9-4737-9b5c-905c86efd8b5"))
-    (pin "5" (uuid "8f93d7b6-c4d2-4aad-91a9-0d01f8194afc"))
-    (pin "1" (uuid "83ae966f-68cf-4888-9251-2f83dbd285e1"))
-    (pin "2" (uuid "71455dc6-66a5-4289-bf2c-2ac77fe3788a"))
-    (pin "6" (uuid "fffc5981-c621-422c-b588-71bc4f64d16d"))
-    (pin "4" (uuid "ea8eba18-1e80-43c6-9cd2-8efb68cd47a1"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "U4") (unit 1))
-      )
-    )
-  )
 
   (symbol (lib_id "Device:Buzzer") (at 198.12 236.22 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
@@ -9373,85 +9438,10 @@
     )
   )
 
-  (symbol (lib_id "Device:R") (at 30.48 226.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "df27d804-6f12-4e33-8798-682d3ff26414")
-    (property "Reference" "R4" (at 30.48 222.25 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "47k" (at 30.48 229.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 30.48 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 30.48 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid "0097be82-4f39-49c6-b5ce-642c85964614"))
-    (pin "2" (uuid "70c1942c-c625-4609-86e2-43fe98380025"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "R4") (unit 1))
-      )
-    )
-  )
 
-  (symbol (lib_id "Device:R") (at 38.1 226.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "e5a76a8e-0037-489c-8f4f-f00cd4aac42f")
-    (property "Reference" "R5" (at 38.1 222.25 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "47k" (at 38.1 229.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 38.1 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 38.1 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid "6d48452d-95ef-44f1-817b-67dd5239ee11"))
-    (pin "2" (uuid "69c34e57-4a8d-4b41-bbf0-db5dd768b25b"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "R5") (unit 1))
-      )
-    )
-  )
 
-  (symbol (lib_id "Device:R") (at 45.72 226.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "61b9462f-d050-4302-a5e5-33c8b246e5ca")
-    (property "Reference" "R6" (at 45.72 222.25 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "47k" (at 45.72 229.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 45.72 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 45.72 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid "479f1b80-82ad-4ef0-8f51-9c1de01de1ab"))
-    (pin "2" (uuid "9f886927-b516-4c88-985a-f8aad21eb58b"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "R6") (unit 1))
-      )
-    )
-  )
 
-  (symbol (lib_id "Device:R") (at 53.34 226.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "75b2ca3c-3201-4ef7-bc61-8530a7692e05")
-    (property "Reference" "R7" (at 53.34 222.25 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "47k" (at 53.34 229.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 53.34 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 53.34 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid "07049bc2-570f-4fdc-a8bc-4fcbee823f52"))
-    (pin "2" (uuid "173f76c9-db7b-4a71-9acc-ea9fb7a4bd55"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "R7") (unit 1))
-      )
-    )
-  )
 
-  (symbol (lib_id "Device:R") (at 60.96 226.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid "71ee5014-0945-4ff7-b60f-ed46c345c6f5")
-    (property "Reference" "R8" (at 60.96 222.25 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "47k" (at 60.96 229.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 60.96 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 60.96 226.06 0) (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid "ecb136a3-ea44-49c2-81c1-1b2881175d39"))
-    (pin "2" (uuid "72e48792-2563-4f89-a491-486103929cce"))
-    (instances
-      (project "universal_programmer"
-        (path "/11111111-2222-4333-8444-555555555555" (reference "R8") (unit 1))
-      )
-    )
-  )
 
   (symbol (lib_id "Device:R") (at 111.76 170.18 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
@@ -10208,11 +10198,7 @@
     )
   )
 
-  (sheet_instances
-    (path "/"
-      (page "1")
-    )
-  )
+
 
   (label "GND"
     (at 45.72 101.6 0)
@@ -10949,7 +10935,7 @@
 
 
 
-  (label \"HV_BOOST_EN\"
+  (label "HV_BOOST_EN"
     (at 231.14 147.32 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "58d763c6-5ab2-464e-81b4-a78b2b33f9e5")
@@ -11405,7 +11391,7 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "b77fe065-8b28-4475-b45f-ed178517b9bc")
   )
-  (label \"WS2812_DIN\"
+  (label "WS2812_DIN"
     (at 231.14 121.92 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "89f3fb82-def8-4553-961d-3352141f878b")
@@ -11985,5 +11971,10 @@
     (at 162.56 179.07 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "61ab1c78-c10f-42db-939b-e7bfd287f093")
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
   )
 )
