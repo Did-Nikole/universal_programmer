@@ -12558,7 +12558,7 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "abee2a38-04c9-49cd-aadd-16e6f359ca0f")
   )
-  (label "HV_BOOST_EN"
+  (label \"WS2812_DIN\"
     (at 236.22 99.06 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "1508bccf-99c0-46ba-ad91-0a7cb9544cb5")
@@ -12583,7 +12583,7 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "c5108334-92e0-4c8d-8199-0ca4558cd008")
   )
-  (label "WS2812_DIN"
+  (label \"HV_BOOST_EN\"
     (at 236.22 124.46 0)
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid "e5265270-e5e2-45db-a9f6-665c9f4f9cf3")

@@ -1,3 +1,4 @@
+#include "boot_state.h"
 #include "menu_fsm.h"
 #include "report_log.h"
 #include "upkg_stream.h"
@@ -173,11 +174,22 @@ static void test_ws2812_fsm(void) {
     CHECK(ws2812_fsm_eval(&led, 1300UL).r == 0U);/* in 1500 ms pause */
 }
 
+static void test_boot_abi(void) {
+    CHECK(sizeof(BootState_t) == 16U);
+    CHECK(sizeof(UpdateTrailer_t) == 12U);
+    CHECK(sizeof(AppHeader_t) == 16U);
+    CHECK(boot_pack_version(1U, 2U, 3U) == 0x00010203UL);
+    CHECK(APPLICATION_ADDRESS == 0x08010000UL);
+    CHECK(APP_HEADER_ADDRESS == 0x08010200UL);
+    CHECK(APPLICATION_MAX_SIZE == 0x000F0000UL);
+}
+
 int main(void) {
     test_upkg_stream();
     test_report_log();
     test_menu_fsm();
     test_ws2812_fsm();
+    test_boot_abi();
 
     if (g_failures == 0) {
         printf("All STM32F405 firmware unit tests PASSED.\n");

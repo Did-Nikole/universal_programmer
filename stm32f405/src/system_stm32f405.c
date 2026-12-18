@@ -220,7 +220,7 @@ void board_init(void) {
     gpio_mode(PIN_HV_PULSE_PORT, PIN_HV_PULSE_BIT, 1U);
     gpio_mode(PIN_I2C_PU_EN_PORT, PIN_I2C_PU_EN_BIT, 1U);
 
-    /* WS2812B data output on PB12 */
+    /* WS2812B data output on PB2 (BOOT1) */
     gpio_clear(PIN_WS2812_PORT, PIN_WS2812_BIT);
     gpio_mode(PIN_WS2812_PORT, PIN_WS2812_BIT, 1U);
     gpio_speed(PIN_WS2812_PORT, PIN_WS2812_BIT, 3U);
@@ -240,4 +240,13 @@ void board_init(void) {
     adc1_init();
     encoder_init();
     rtc_init_lse();
+}
+
+/* Shared bootloader clock helpers used by bootloader/src/i2c_eeprom.c in app builds. */
+uint32_t systick_get_ms(void) {
+    return board_millis();
+}
+
+void systick_delay_ms(uint32_t ms) {
+    board_delay_ms(ms);
 }

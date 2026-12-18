@@ -9722,7 +9722,7 @@
 		)
 		(uuid "08c1a9f1-6206-4307-9b9a-ae68190391de")
 	)
-	(label "HV_BOOST_EN"
+	(label \"WS2812_DIN\"
 		(at 236.22 99.06 0)
 		(effects
 			(font
@@ -9872,7 +9872,7 @@
 		)
 		(uuid "15fd76d9-1972-46dc-b2ee-e4b073057da3")
 	)
-	(label "WS2812_DIN"
+	(label \"HV_BOOST_EN\"
 		(at 236.22 124.46 0)
 		(effects
 			(font

@@ -17,7 +17,7 @@
 | **EC11 Encoder** | `ENC_A` / `ENC_B` | `PA6` / `PA7` | `TIM3_CH1` / `TIM3_CH2` quadrature + RC debounce |
 | | `ENC_SW_N` | `PB0` | Menu select click (active-low + RC debounce) |
 | **PROG Button** | `PROG_BTN_N` | `PB1` | Dedicated 2 s hold-to-program switch (active-low) |
-| **WS2812B LED** | `WS2812_DIN` | `PB12` | Inline-ASM GPIO → `330 Ω` → `WS2812B` (3.3 V direct) |
+| **WS2812B LED** | `WS2812_DIN` | `PB2` | `BOOT1` pin; inline-ASM GPIO → `330 Ω` → `WS2812B` (3.3 V direct, consistent with `stm32_som_v3.3`) |
 | **Piezo Buzzer** | `BUZZER_PWM` | `PB8` | `TIM4_CH3` → `2N7002` low-side driver |
 | **SWD / JTAG / SPI / I²C** | `TGT_SWCLK_TCK` / `_DIR` | `PA5` / `PC0` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI SCK` / `I2C SCL` |
 | | `TGT_SWDIO_TMS` / `_DIR` | `PA4` / `PC1` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI CS_N` / `I2C SDA` |
@@ -27,7 +27,7 @@
 | | `I2C_PU_EN` | `PB9` | Enables `U14`/`U15` (`SN74LXC1T45`) switchable 4.7 kΩ `SCL`/`SDA` pull-ups (`R32` 10 kΩ pull-down) |
 | **UPDI + 12 V HV** | `UPDI_TX` / `UPDI_RX` | `PA2` / `PA3` | `USART2_TX` / `USART2_RX` (1 kΩ echo loop) |
 | | `UPDI_DIR` | `PB14` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
-| | `HV_BOOST_EN` | `PB2` | `MT3608` 5 V → 12 V enable (10 kΩ pull-down) |
+| | `HV_BOOST_EN` | `PB12` | `MT3608` 5 V → 12 V enable (10 kΩ pull-down) |
 | | `HV_PULSE_EN` | `PB10` | `DG419LDY` SPDT + `AO3401A` 12 V inject (10 kΩ pull-down) |
 | **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
 | | `HV_12V_SENSE` | `PA1` | `ADC1_IN1` (100 kΩ / 22 kΩ divider from `+12V_HV`) |

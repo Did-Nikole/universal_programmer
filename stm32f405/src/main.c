@@ -1,4 +1,6 @@
 #include "board_pins.h"
+#include "boot_status.h"
+#include "i2c_eeprom.h"
 #include "menu_fsm.h"
 #include "oled_ssd1306.h"
 #include "report_log.h"
@@ -180,8 +182,13 @@ int main(void) {
     updi_tristate();
     menu_fsm_init(&g_menu);
 
+    /* Read and clear any SD-bootflasher diagnostic code from RTC->BKP0R. */
+    (void)check_bootloader_status();
+    eeprom_i2c_init();
+
     uint8_t st = run_self_test();
     if (st == 0U) {
+        (void)app_acknowledge_successful_boot();
         g_led.state = LED_STATE_READY_GREEN;
         g_led.error_code = 0U;
         board_buzzer_beep(2200UL, 60UL);

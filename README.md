@@ -11,6 +11,7 @@ A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller progr
   - **Production UI**: 128×64 I²C OLED, EC11 rotary encoder (menu navigate & select only), dedicated **`PROG`** tactile button (**2.0 s push-and-hold** to arm & execute), 3.3 V inline-ASM `WS2812B` RGB status LED (Green / Blue / Amber / Red `1–9` error blink codes), and piezo buzzer.
   - **Production Menu**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #`, `Batch / Auto-Show Last Report`, `Enter MSC Mode`, and `Self-Test`.
   - **Timestamped CSV Reports**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs `date,time,device_serial,status,...` to `<package>_report.csv` in the microSD root.
+- **SD-Card Auto-Updater Bootloader (`firmware.upd`)**: Self-contained 64 KB bootloader (`stm32f405/bootloader/`, Flash Sectors 0–3 @ `0x08000000`) checks the microSD root for `firmware.upd`, verifies `chip_id`, version, and STM32 hardware CRC32, tracks state/version in the onboard `U16` `24LC16BT-I/SN` I²C EEPROM (`0x50`–`0x57`), flashes the 960 KB main application (`0x08010000`), renames `FIRMWARE.UPD` → `FIRMWARE.BAK`, and jumps cleanly to the app.
 - **Optional Wi-Fi Web UI Header (`J7`)**: 8-pin 2.54 mm expansion header (`+5V`, `+3V3`, `GND`, `USART1` `PA9`/`PA10`, `EN`/`IO0`/`RTS`) for a drop-in ESP32-C3/S3 or STM Wi-Fi module hosting a drag-and-drop browser UI (see [docs/wifi_webui.md](docs/wifi_webui.md)).
 - **PC-Tethered Mode**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`).
 
@@ -32,16 +33,21 @@ universal_programmer/
 │   ├── stm32f405rg/            # STM32F405RGT6 (LQFP64, 1 MB Flash, 192 KB RAM)
 │   ├── stm32f407vg/            # STM32F407VGT6 (LQFP100, 1 MB Flash, 192 KB RAM)
 │   └── stm32f429vg/            # STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
-└── stm32f405/                  # Bare-metal STM32 firmware & host unit tests (pure Makefile)
+├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
+│   └── bootloader/             # Self-contained 64 KB SD-card firmware.upd auto-updater (0x08000000)
 ```
 
 ## Build & Test
 
-Requires `g++` (C++20), `make`, and `arm-none-eabi-gcc`:
+Requires `g++` (C++20), `make`, `python3`, and `arm-none-eabi-gcc`:
 
 ```bash
-# Build both PC CLI and STM32 firmware (.elf / .bin / .hex)
+# Build PC CLI, 64 KB SD bootloader, 960 KB main app, and firmware.upd (default MCU=f405rg)
 make build -j $(nproc)
+
+# Build STM32 firmware + firmware.upd for STM32F407VG or STM32F429VG
+make -C stm32f405 MCU=f407vg VERSION=1.0.0 build
+make -C stm32f405 MCU=f429vg VERSION=1.0.0 build
 
 # Run both PC and STM32 host-side unit test suites
 make test

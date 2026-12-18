@@ -20,7 +20,7 @@
 #define PIN_UPDI_DIR_PORT   GPIOB
 #define PIN_UPDI_DIR_BIT    14U /* PB14: SN74LVC1T45 DIR (1=TX, 0=RX) */
 #define PIN_HV_BOOST_PORT   GPIOB
-#define PIN_HV_BOOST_BIT    2U  /* PB2: MT3608 EN (10k pull-down) */
+#define PIN_HV_BOOST_BIT    12U /* PB12: MT3608 EN (10k pull-down) */
 #define PIN_HV_PULSE_PORT   GPIOB
 #define PIN_HV_PULSE_BIT    10U /* PB10: DG419DY IN + AO3401A gate (10k pull-down) */
 
@@ -62,7 +62,7 @@
 #define PIN_BUZZER_PORT     GPIOB
 #define PIN_BUZZER_BIT      8U  /* PB8: TIM4_CH3 (AF2) */
 #define PIN_WS2812_PORT     GPIOB
-#define PIN_WS2812_BIT      12U /* PB12: ASM bit-banged -> SN74LVC1T45 (5V) */
+#define PIN_WS2812_BIT      2U  /* PB2 (BOOT1): ASM bit-banged -> 330R -> WS2812B (3.3V) */
 #define PIN_SD_CD_PORT      GPIOB
 #define PIN_SD_CD_BIT       15U /* PB15: microSD card detect (active-low) */
 
