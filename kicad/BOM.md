@@ -16,7 +16,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `U11` | 1 | `MT3608` | Aerosemi | `Package_TO_SOT_SMD:SOT-23-6` | 5 V → 12.06 V boost (`R22=191k`, `R23=10k`) |
 | `U12` | 1 | **`DG419DY-T1-E3`** | Vishay Siliconix | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 44 V rated SPDT HV switch with 3.3 V logic (`VL`) |
 | `U13` | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm` | 6-line microSD EMI filter + ESD + integrated pull-ups (replaces `R4`–`R8`); double-check footprint vs ST official CAD before fab |
-| `U16` | 1 | `24LC16BT-I/SN` | Microchip | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 16 Kbit (2 KB) I²C EEPROM on `I2C1` (`PB6`/`PB7`, `0x50`–`0x57`) for `firmware.upd` SD bootflasher version & state tracking |
+| `U16` | 1 | `24LC16BT-I/OT` | Microchip | `Package_TO_SOT_SMD:SOT-23-5` | 16 Kbit (2 KB) SOT-23-5 I²C EEPROM on `I2C1` (`PB6`/`PB7`, `0x50`–`0x57`) for `firmware.upd` SD bootflasher version & state tracking |
 | `Q1,Q2,Q4` | 3 | `2N7002` | onsemi / Nexperia | `Package_TO_SOT_SMD:SOT-23` | 60 V N-MOSFET (Buzzer, open-drain `nSRST`, HV gate drive) |
 | `Q3` | 1 | `AO3401A` | Alpha & Omega | `Package_TO_SOT_SMD:SOT-23` | -30 V P-MOSFET (12 V high-side switch) |
 | `D1` | 1 | `WS2812B` | Worldsemi | `LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm` | Powered directly from `+3V3`, driven from `PB12` via `R15` (330 Ω) — no level shifter needed |

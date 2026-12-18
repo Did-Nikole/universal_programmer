@@ -1535,25 +1535,304 @@
     (pad "7" smd rect (at 3.81 -0.64) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 81 "WIFI_IO0") (uuid "86d0ae82-958a-467f-8dac-4825fbbfe791"))
     (pad "8" smd rect (at 3.81 -1.91) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 82 "WIFI_RTS") (uuid "083f9d3f-160a-4377-96c9-b48b2588ce48"))
   )
-  (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-    (layer "F.Cu")
-    (uuid "b231d9cc-5ea4-4bb2-885a-b9b9a2ce13f4")
-    (at 47.0 212.0 0)
-    (property "Reference" "U16" (at 0 -2.5 0) (layer "F.SilkS") (uuid "b15cc7dd-0927-4c45-90d3-3d3114c96d7c")
-      (effects (font (size 1 1) (thickness 0.15)))
-    )
-    (property "Value" "24LC16BT-I/SN" (at 0 2.5 0) (layer "F.Fab") (uuid "5debfffa-5249-477f-afc2-b591f83a558c")
-      (effects (font (size 1 1) (thickness 0.15)))
-    )
-    (pad "1" smd rect (at -3.81 -1.91) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "+12V_HV") (uuid "169e9495-bc9d-4d50-9609-1c2987d18c40"))
-    (pad "2" smd rect (at -3.81 -0.64) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "+12V_HV") (uuid "eb34b316-67a8-4370-9628-92b7c77817b9"))
-    (pad "3" smd rect (at -3.81 0.64) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "+12V_HV") (uuid "eb8f3029-9ca0-40f6-812d-e5f4b8566e73"))
-    (pad "8" smd rect (at -3.81 1.91) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 2 "+3V3") (uuid "a63360ab-d13d-476e-a631-89ebfff40561"))
-    (pad "4" smd rect (at 3.81 1.91) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "+12V_HV") (uuid "d020f518-1b85-4543-86ad-b5ee76c7963c"))
-    (pad "5" smd rect (at 3.81 0.64) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 28 "OLED_SDA") (uuid "be2b8c1d-acb6-4e28-8b52-d0bac185303d"))
-    (pad "6" smd rect (at 3.81 -0.64) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 27 "OLED_SCL") (uuid "d631604e-5100-49c8-b262-7a7c1a8d8372"))
-    (pad "7" smd rect (at 3.81 -1.91) (size 1.5 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "+12V_HV") (uuid "f71e5c32-d5f7-4958-87eb-c968e75ea313"))
-  )
+  (footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(layer "F.Cu")
+	(uuid "5be094ab-0186-4b0f-90dd-b50e2ca7b809")
+	(at 47.0 212.0 0)
+	(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
+	(tags "SOT TO_SOT_SMD")
+	(property "Reference" "U16"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "24LC16BT-I/OT"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 0 -1.56)
+		(end -0.8 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 -1.56)
+		(end 0.8 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 1.56)
+		(end -0.8 1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0 1.56)
+		(end 0.8 1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -1.3 -1.51)
+			(xy -1.54 -1.84)
+			(xy -1.06 -1.84)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.05 -1.5)
+		(end -1.05 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.05 1.5)
+		(end -2.05 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -1.05 -1.7)
+		(end 1.05 -1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -1.05 -1.5)
+		(end -1.05 -1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -1.05 1.5)
+		(end -2.05 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -1.05 1.7)
+		(end -1.05 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.05 -1.7)
+		(end 1.05 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.05 -1.5)
+		(end 2.05 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.05 1.5)
+		(end 1.05 1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 1.05 1.7)
+		(end -1.05 1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.05 -1.5)
+		(end 2.05 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.05 1.5)
+		(end 1.05 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -0.8 -1.05)
+		(end -0.4 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.8 1.45)
+		(end -0.8 -1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -0.4 -1.45)
+		(end 0.8 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 0.8 -1.45)
+		(end 0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start 0.8 1.45)
+		(end -0.8 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.1375 -0.95)
+		(size 1.325 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	
+		(net 27 "OLED_SCL")
+		(uuid "93090f74-9bd9-40fd-98d5-9f3be876c688")
+	)
+	(pad "2" smd roundrect
+		(at -1.1375 0)
+		(size 1.325 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	
+		(net 11 "GND")
+		(uuid "e70f5fab-4ced-4e0e-9945-e327d51a5a6c")
+	)
+	(pad "3" smd roundrect
+		(at -1.1375 0.95)
+		(size 1.325 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	
+		(net 28 "OLED_SDA")
+		(uuid "1ee8ddf9-3eef-4e82-9a83-f52a543be65e")
+	)
+	(pad "4" smd roundrect
+		(at 1.1375 0.95)
+		(size 1.325 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	
+		(net 2 "+3V3")
+		(uuid "95c140b3-eb52-4ebb-ac46-eca071fe0a45")
+	)
+	(pad "5" smd roundrect
+		(at 1.1375 -0.95)
+		(size 1.325 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+	
+		(net 11 "GND")
+		(uuid "cee44c99-5392-4e04-84ba-4657bcbe8045")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
+
   (footprint "Capacitor_SMD:C_0603_1608Metric"
     (layer "F.Cu")
     (uuid "aff370e4-cf13-469b-b327-3fb7c875850e")
