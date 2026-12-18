@@ -41,7 +41,7 @@ flowchart LR
 ## 2. Hardware Architecture (KiCad 9)
 
 ### 2.1 Probe MCU: `STM32F405RGT6` (LQFP64)
-- **Specs**: 168 MHz Cortex-M4F, **1 MB Flash**, **192 KB SRAM**, native **4-bit SDIO** peripheral for fast microSD reads/writes, USB-FS OTG (with 8 MHz HSE crystal), hardware **RTC with `VBAT` backup domain** (32.768 kHz LSE crystal on `PC14`/`PC15` + **CR2032** coin-cell battery holder for accurate offline timestamps), hardware quadrature encoder timer (`TIMx` for EC11), I²C for OLED, USART for UPDI, 12-bit ADC for VREF & 12 V rail sensing, and 64 pins with zero pin-mux conflicts.
+- **Specs**: 168 MHz Cortex-M4F, **1 MB Flash**, **192 KB SRAM**, native **4-bit SDIO** peripheral for fast microSD reads/writes, USB-FS OTG (with 16 MHz HSE `3225` crystal), hardware **RTC with `VBAT` backup domain** (32.768 kHz LSE crystal on `PC14`/`PC15` + **CR2032** coin-cell battery holder for accurate offline timestamps), hardware quadrature encoder timer (`TIMx` for EC11), I²C for OLED, USART for UPDI, 12-bit ADC for VREF & 12 V rail sensing, and 64 pins with zero pin-mux conflicts.
 - **Why STM32F405**: Ample Flash and SRAM headroom to run TinyUSB (`CMSIS-DAP v2` + `CDC` + `MSC`), FatFs, the 128×64 OLED UI, and standalone on-chip flashing engines for STM32, AVR UPDI, and JTAG simultaneously.
 
 ### 2.2 Standalone UI & Storage Peripherals

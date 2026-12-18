@@ -1,15 +1,15 @@
 # STM32F4 Bare-Metal Firmware, SD-Card Bootloader Submodule & Host Unit Tests
 # Supported MCU targets (all 1024 KB Flash: 64 KB Bootloader + 960 KB App):
-#   make MCU=f405rg build   (default: STM32F405RGT6, chip_id 0x00000413)
+#   make MCU=f429vg build   (default: STM32F429VGT6, chip_id 0x00000419)
 #   make MCU=f407vg build   (STM32F407VGT6,          chip_id 0x00000413)
-#   make MCU=f429vg build   (STM32F429VGT6,          chip_id 0x00000419)
+#   make MCU=f405rg build   (STM32F405RGT6,          chip_id 0x00000413)
 
 ARM_CC      := arm-none-eabi-gcc
 ARM_OBJCOPY := arm-none-eabi-objcopy
 ARM_SIZE    := arm-none-eabi-size
 HOST_CC     := gcc
 
-MCU         ?= f405rg
+MCU         ?= f429vg
 VERSION     ?= 1.0.0
 
 ifeq ($(MCU),f429vg)
@@ -37,7 +37,7 @@ BOOT_MAKE_ARGS := \
 	BUILD_NAME=$(BOOT_NAME) \
 	MCU=$(BOOT_MCU) \
 	CLK_SOURCE=hse \
-	HSE_HZ=8000000 \
+	HSE_HZ=16000000 \
 	LED_TYPE=ws2812b \
 	LED_PORT=B \
 	LED_PIN=2 \

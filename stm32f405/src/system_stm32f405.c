@@ -32,15 +32,15 @@ static void clock_init_168mhz(void) {
     RCC->APB1ENR |= (1UL << 28U);
     PWR->CR |= (1UL << 14U);
 
-    /* Enable HSE (8 MHz external crystal) */
+    /* Enable HSE (16 MHz external crystal) */
     RCC->CR |= (1UL << 16U);
     while ((RCC->CR & (1UL << 17U)) == 0U) {}
 
     /* Configure Flash: 5 wait states + prefetch + I/D cache */
     FLASH->ACR = (5UL << 0U) | (1UL << 8U) | (1UL << 9U) | (1UL << 10U);
 
-    /* PLL: HSE=8MHz / M=8 -> 1MHz * N=336 -> 336MHz / P=2 -> 168MHz SYSCLK, / Q=7 -> 48MHz USB */
-    RCC->PLLCFGR = (8UL << 0U) | (336UL << 6U) | (0UL << 16U) | (1UL << 22U) | (7UL << 24U);
+    /* PLL: HSE=16MHz / M=8 -> 2MHz * N=168 -> 336MHz / P=2 -> 168MHz SYSCLK, / Q=7 -> 48MHz USB */
+    RCC->PLLCFGR = (8UL << 0U) | (168UL << 6U) | (0UL << 16U) | (1UL << 22U) | (7UL << 24U);
     RCC->CR |= (1UL << 24U);
     while ((RCC->CR & (1UL << 25U)) == 0U) {}
 

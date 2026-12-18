@@ -4,7 +4,7 @@
 | :--- | :--- | :---: | :--- |
 | **Power & Clocks** | `VBAT` | Pin 1 | CR2032 coin-cell backup battery |
 | | `OSC32_IN` / `OSC32_OUT` | `PC14` / `PC15` | 32.768 kHz LSE crystal (RTC) |
-| | `OSC_IN` / `OSC_OUT` | `PH0` / `PH1` | 8 MHz HSE crystal (USB + 168 MHz PLL) |
+| | `OSC_IN` / `OSC_OUT` | `PH0` / `PH1` | 16 MHz HSE crystal (`3225` SMD; USB + 168 MHz PLL) |
 | | `NRST` | Pin 7 | 100 nF to GND |
 | | `BOOT0` | Pin 60 | 10 kΩ pull-down to GND (+ DFU pad) |
 | | `VCAP_1` / `VCAP_2` | Pin 31 / 47 | 2.2 µF X7R ceramic caps to GND |

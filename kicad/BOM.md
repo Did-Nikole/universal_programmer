@@ -34,7 +34,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button |
 | `BT1` | 1 | `3034` | Keystone Electronics | `Battery:BatteryHolder_Keystone_3034_1x20mm` | SMD CR2032 coin-cell holder (`VBAT` RTC) |
 | `BZ1` | 1 | 12×9.5 mm 3.3 V Piezo | Murata / PUI Audio | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | Batch PASS/FAIL audio buzzer |
-| `Y1` | 1 | `8.000 MHz` (18 pF) | Abracon / Kyocera | `Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm` | HSE crystal for 168 MHz PLL + USB |
+| `Y1` | 1 | `16.000 MHz` (18 pF) | Abracon / ECS | `Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm` | 16 MHz HSE crystal (hand-solderable 3225 SMD; all passives ≥0603) |
 | `Y2` | 1 | `32.768 kHz` (12.5 pF) | Abracon / Epson | `Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm` | LSE crystal for battery-backed RTC |
 
 ## Passives (All Standard 0603 SMD, except `C21` 0805 25 V)
