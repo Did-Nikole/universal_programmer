@@ -33,6 +33,7 @@ typedef struct {
     uint32_t        clock_hz;
     uint32_t        vref_min_mv;
     uint32_t        vref_max_mv;
+    uint32_t        dut_power_mv; /* 0 = OFF (external power), or 1200..5000 mV (optional DNP) */
     uint8_t         hv_updi_unlock;
     uint8_t         i2c_pullups;
     uint32_t        i2c_addr;

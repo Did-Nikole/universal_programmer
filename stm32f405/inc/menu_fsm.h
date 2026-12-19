@@ -9,6 +9,7 @@ typedef enum {
     MENU_SCREEN_SELECT_SOURCE,
     MENU_SCREEN_SELECT_MODE,
     MENU_SCREEN_SELECT_ACTION,
+    MENU_SCREEN_DUT_POWER,
     MENU_SCREEN_SERIAL_CFG,
     MENU_SCREEN_BATCH_PROD,
     MENU_SCREEN_LAST_REPORT,
@@ -39,9 +40,18 @@ typedef enum {
 } prog_action_t;
 
 typedef enum {
+    DUT_PWR_OFF = 0,
+    DUT_PWR_1V8,
+    DUT_PWR_3V3,
+    DUT_PWR_5V0,
+    DUT_PWR_COUNT
+} dut_power_preset_t;
+
+typedef enum {
     HOME_ITEM_SOURCE = 0,
     HOME_ITEM_MODE,
     HOME_ITEM_ACTION,
+    HOME_ITEM_DUT_POWER,
     HOME_ITEM_SERIAL,
     HOME_ITEM_BATCH,
     HOME_ITEM_LAST_REPORT,
@@ -53,8 +63,9 @@ typedef enum {
 typedef struct {
     menu_screen_t screen;
     uint8_t       cursor;
-    prog_mode_t   mode;
-    prog_action_t action;
+    prog_mode_t        mode;
+    prog_action_t      action;
+    dut_power_preset_t dut_power; /* Always defaults to DUT_PWR_OFF (0 mV) on boot */
 
     uint8_t       serial_enabled;
     uint32_t      next_serial;
@@ -94,4 +105,6 @@ void menu_fsm_on_action_complete(menu_fsm_t *fsm, uint8_t passed, uint8_t error_
 
 const char *menu_mode_name(prog_mode_t m);
 const char *menu_action_name(prog_action_t a);
+const char *menu_dut_power_name(dut_power_preset_t p);
+uint32_t    menu_dut_power_mv(dut_power_preset_t p);
 const char *menu_home_item_name(home_menu_item_t item);

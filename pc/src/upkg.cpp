@@ -47,6 +47,11 @@ PackResult pack_upkg(const PackOptions& opts) {
         return res;
     }
 
+    if (opts.dut_power_mv != 0 && (opts.dut_power_mv < 1200 || opts.dut_power_mv > 5000)) {
+        res.error = "Invalid --dut-power-mv (must be 0 for OFF or 1200..5000 mV)";
+        return res;
+    }
+
     const bool zero_based = (opts.protocol == Protocol::Updi ||
                              opts.protocol == Protocol::SpiFlash ||
                              opts.protocol == Protocol::AvrIsp ||
@@ -70,6 +75,7 @@ PackResult pack_upkg(const PackOptions& opts) {
     m.clock_hz = opts.clock_hz;
     m.vref_min_mv = opts.vref_min_mv;
     m.vref_max_mv = opts.vref_max_mv;
+    m.dut_power_mv = opts.dut_power_mv;
     m.hv_updi_unlock = opts.hv_updi_unlock;
     m.i2c_pullups = opts.i2c_pullups;
     m.i2c_addr = opts.i2c_addr;

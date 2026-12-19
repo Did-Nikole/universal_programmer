@@ -96,6 +96,9 @@ void menu_fsm_tick(menu_fsm_t *fsm,
                     case HOME_ITEM_ACTION:
                         fsm->screen = MENU_SCREEN_SELECT_ACTION;
                         break;
+                    case HOME_ITEM_DUT_POWER:
+                        fsm->screen = MENU_SCREEN_DUT_POWER;
+                        break;
                     case HOME_ITEM_SERIAL:
                         fsm->screen = MENU_SCREEN_SERIAL_CFG;
                         break;
@@ -131,6 +134,15 @@ void menu_fsm_tick(menu_fsm_t *fsm,
         case MENU_SCREEN_SELECT_ACTION:
             if (enc_delta != 0) {
                 fsm->action = (prog_action_t)wrap_cursor((uint8_t)fsm->action, enc_delta, ACTION_COUNT);
+            }
+            if (enc_click) {
+                fsm->screen = MENU_SCREEN_HOME;
+            }
+            break;
+
+        case MENU_SCREEN_DUT_POWER:
+            if (enc_delta != 0) {
+                fsm->dut_power = (dut_power_preset_t)wrap_cursor((uint8_t)fsm->dut_power, enc_delta, DUT_PWR_COUNT);
             }
             if (enc_click) {
                 fsm->screen = MENU_SCREEN_HOME;
@@ -211,11 +223,32 @@ const char *menu_action_name(prog_action_t a) {
     }
 }
 
+const char *menu_dut_power_name(dut_power_preset_t p) {
+    switch (p) {
+        case DUT_PWR_OFF: return "OFF (Ext)";
+        case DUT_PWR_1V8: return "1.8V (DNP)";
+        case DUT_PWR_3V3: return "3.3V (DNP)";
+        case DUT_PWR_5V0: return "5.0V (DNP)";
+        default:          return "OFF (Ext)";
+    }
+}
+
+uint32_t menu_dut_power_mv(dut_power_preset_t p) {
+    switch (p) {
+        case DUT_PWR_1V8: return 1800UL;
+        case DUT_PWR_3V3: return 3300UL;
+        case DUT_PWR_5V0: return 5000UL;
+        case DUT_PWR_OFF:
+        default:          return 0UL;
+    }
+}
+
 const char *menu_home_item_name(home_menu_item_t item) {
     switch (item) {
         case HOME_ITEM_SOURCE:      return "Source";
         case HOME_ITEM_MODE:        return "Mode";
         case HOME_ITEM_ACTION:      return "Action";
+        case HOME_ITEM_DUT_POWER:   return "DUT Power";
         case HOME_ITEM_SERIAL:      return "Serial #";
         case HOME_ITEM_BATCH:       return "Batch/AutoShow";
         case HOME_ITEM_LAST_REPORT: return "Last Report";

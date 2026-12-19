@@ -29,6 +29,7 @@ void print_usage() {
         << "  --clock <hz>           Target clock frequency in Hz (default: 4000000)\n"
         << "  --vref-min <mv>        Minimum target VREF in mV (default: 1800)\n"
         << "  --vref-max <mv>        Maximum target VREF in mV (default: 5500)\n"
+        << "  --dut-power-mv <mv>    Optional DNP DUT supply: 0 (OFF/ext) or 1200..5000 mV\n"
         << "  --hv-updi              Enable 12V high-voltage UPDI unlock pulse\n"
         << "  --i2c-pullups          Enable onboard switchable 4.7k I2C pull-ups (PB9)\n"
         << "  --i2c-addr <hex>       7-bit I2C EEPROM address (default: 0x50)\n"
@@ -112,6 +113,11 @@ int cmd_pack(int argc, char* argv[]) {
             auto v = up::parse_u32(val);
             if (!v) { std::cerr << "Error: invalid --vref-max value\n"; return 1; }
             opts.vref_max_mv = *v;
+        } else if (arg == "--dut-power-mv") {
+            if (!require_value(i, arg, val)) return 1;
+            auto v = up::parse_u32(val);
+            if (!v) { std::cerr << "Error: invalid --dut-power-mv value\n"; return 1; }
+            opts.dut_power_mv = *v;
         } else if (arg == "--hv-updi") {
             opts.hv_updi_unlock = true;
         } else if (arg == "--i2c-pullups") {

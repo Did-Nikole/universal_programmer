@@ -33,3 +33,6 @@
 | | `HV_12V_SENSE` | `PA1` | `ADC1_IN1` (100 kΩ / 22 kΩ divider from `+12V_HV`) |
 | **Wi-Fi Header (`J7`, Optional)** | `WIFI_TX` / `WIFI_RX` | `PA9` / `PA10` | `USART1_TX` / `USART1_RX` (921.6 kbps – 2 Mbps companion link) |
 | | `WIFI_EN` / `WIFI_IO0` / `WIFI_RTS` | `PC6` / `PC7` / `PA8` | Module enable/reset, boot/IRQ, and flow-control handshake |
+| **DUT Power (Optional DNP)** | `DUT_PWR_EN` | `PE0` | Active-high enable for `U17` (`TPS63000`) & `U19` (`AP2171W`), `R35` 10 kΩ pull-down |
+| | `DUT_PWR_FAULT_N` | `PE1` | Active-low overcurrent `/FLG` from `U19` (`AP2171W`), `R36` 10 kΩ pull-up |
+| | `MCP4018` (`0x2F`) | `PB6` / `PB7` | Shares `I2C1` (`OLED_SCL`/`OLED_SDA`) to adjust `U17` output `1.26 V – 5.05 V` |

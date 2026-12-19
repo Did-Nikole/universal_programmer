@@ -40,3 +40,16 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 ## Passives (All Standard 0603 SMD, except `C21` 0805 25 V)
 - **Resistors (27× 0603)**: `R1,R2` (5.1k), `R3,R11–R14,R23,R24,R28,R29,R32` (10k), `R9,R10,R30,R31` (4.7k), `R15` (330R), `R16–R18` (33R), `R19,R20,R25` (100k), `R21` (1k), `R22` (191k 1%), `R26` (22k 1%), `R27` (150R). *(SDIO pull-ups `R4`–`R8` replaced by `U13` `EMIF06-MSD02N16`; `R30`/`R31` are switchable I²C pull-ups via `U14`/`U15`.)*
 - **Capacitors (22× 0603, 1× 0805)**: `C1,C2,C20` (10 µF), `C21` (10 µF 25 V 0805), `C3,C4` (18 pF), `C5,C6` (12 pF), `C7,C8` (2.2 µF X7R `VCAP`), `C9–C13,C18,C19,C22,C23` (100 nF), `C14–C17` (10 nF).
+
+## Optional DNP Programmable DUT Power Supply (1.26 V – 5.05 V, Excluded from BOM by Default)
+
+| Ref | Qty | MPN / Value | Manufacturer | KiCad 9 Footprint | Role (`DNP`) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `U17` | 1 | `TPS63000DRCR` | Texas Instruments | `Package_SON:Texas_DRC0010J_ThermalVias` | 1.8–5.5 V → 1.2–5.5 V synchronous buck-boost (`DNP`) |
+| `U18` | 1 | `MCP4018T-503E/LT` | Microchip | `Package_TO_SOT_SMD:SOT-363_SC-70-6` | 50 kΩ 128-step I²C rheostat (`0x2F` on `I2C1`, `DNP`) |
+| `U19` | 1 | `AP2171WG-7` | Diodes Inc. | `Package_TO_SOT_SMD:SOT-23-5` | Active-high current-limited load switch + `/FLG` (`DNP`) |
+| `U20` | 1 | `LM66100DCKR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-363_SC-70-6` | Ideal diode blocking external `TGT_VREF` back-power (`DNP`) |
+| `L2` | 1 | `2.2 µH` | Wurth / TDK | `Inductor_SMD:L_1210_3225Metric` | Buck-boost inductor (`DNP`) |
+| `C24,C25` | 2 | `10 µF` (0805) | Murata / Samsung | `Capacitor_SMD:C_0805_2012Metric` | Buck-boost input/output bulk capacitors (`DNP`) |
+| `C26` | 1 | `100 nF` (0603) | Murata / Samsung | `Capacitor_SMD:C_0603_1608Metric` | `U18` `+3V3` decoupling (`DNP`) |
+| `R33–R36` | 4 | `91k`, `10k`×3 (0603) | Yageo / Vishay | `Resistor_SMD:R_0603_1608Metric` | Feedback divider + `DUT_PWR_EN` pull-down + `/FLG` pull-up (`DNP`) |

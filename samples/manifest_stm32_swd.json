@@ -7,6 +7,7 @@
   "clock_hz": 4000000,
   "vref_min_mv": 3000,
   "vref_max_mv": 3600,
+  "dut_power_mv": 0,
   "hv_updi_unlock": false,
   "i2c_pullups": false,
   "mass_erase": true,

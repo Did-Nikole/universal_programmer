@@ -7,6 +7,7 @@
   "clock_hz": 115200,
   "vref_min_mv": 1800,
   "vref_max_mv": 5500,
+  "dut_power_mv": 0,
   "hv_updi_unlock": true,
   "i2c_pullups": false,
   "page_size": 64,

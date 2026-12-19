@@ -221,6 +221,7 @@ int upkg_parse_manifest_json(const char *json, size_t len, upkg_manifest_t *out)
     (void)json_get_u32(s, e, "clock_hz", &out->clock_hz);
     (void)json_get_u32(s, e, "vref_min_mv", &out->vref_min_mv);
     (void)json_get_u32(s, e, "vref_max_mv", &out->vref_max_mv);
+    (void)json_get_u32(s, e, "dut_power_mv", &out->dut_power_mv);
     (void)json_get_bool(s, e, "hv_updi_unlock", &out->hv_updi_unlock);
     (void)json_get_bool(s, e, "i2c_pullups", &out->i2c_pullups);
     (void)json_get_u32(s, e, "i2c_addr", &out->i2c_addr);

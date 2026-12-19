@@ -74,6 +74,11 @@ static void render_oled(uint32_t vref_mv) {
             oled_draw_text(0U, 30U, g_last_report_line);
             break;
 
+        case MENU_SCREEN_DUT_POWER:
+            oled_draw_text(0U, 16U, "DUT POWER (OPT):");
+            oled_draw_text(0U, 32U, menu_dut_power_name(g_menu.dut_power));
+            break;
+
         default:
             oled_draw_text(0U, 24U, menu_action_name(g_menu.action));
             break;
@@ -93,8 +98,10 @@ static void execute_selected_action(void) {
     ws2812_fsm_update(&g_led, t_start);
     render_oled(vref_mv);
 
-    /* Safety interlock: VREF must be within 1.10V..5.55V (SN74LXC1T45DBVR) */
-    if (vref_mv < 1100UL || vref_mv > 5550UL) {
+    /* Safety interlock: if optional DNP DUT power is requested, refuse if external VREF > 300 mV */
+    if (menu_dut_power_mv(g_menu.dut_power) > 0UL && vref_mv > 300UL) {
+        err = 4U; /* Error code 4: External DUT power detected — refuse back-powering */
+    } else if (vref_mv < 1100UL || vref_mv > 5550UL) {
         err = 4U; /* Error code 4: Target VREF out of bounds */
     } else if (g_menu.mode == MODE_UPDI_HV12) {
         if (updi_hv_unlock_pulse(500U) != 0) {

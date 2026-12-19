@@ -78,6 +78,12 @@
 #define PIN_WIFI_RTS_PORT   GPIOA
 #define PIN_WIFI_RTS_BIT    8U  /* PA8:  Wi-Fi flow-control / busy */
 
+/* Optional DNP Programmable DUT Power Supply (U17 TPS63000 + U18 MCP4018 + U19 AP2171W + U20 LM66100) */
+#define PIN_DUT_PWR_EN_PORT    GPIOE
+#define PIN_DUT_PWR_EN_BIT     0U  /* PE0: Active-high enable (R35 10k pull-down -> OFF at boot) */
+#define PIN_DUT_PWR_FAULT_PORT GPIOE
+#define PIN_DUT_PWR_FAULT_BIT  1U  /* PE1: Active-low overcurrent /FLG from AP2171W (R36 10k pull-up) */
+
 /* System time & ADC helpers implemented in system_stm32f405.c */
 #include <stdint.h>
 

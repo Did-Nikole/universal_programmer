@@ -252,6 +252,7 @@
       clock_hz: Number($("clock-hz").value) || 4000000,
       vref_min_mv: Number($("vref-min").value) || 1100,
       vref_max_mv: Number($("vref-max").value) || 5500,
+      dut_power_mv: Number($("dut-power-mv").value) || 0,
       hv_updi_unlock: $("opt-hv").checked || $("protocol-select").value === "updi_hv12",
       i2c_pullups: $("opt-i2c-pu").checked,
       i2c_addr: $("i2c-addr").value.trim(),
@@ -345,6 +346,7 @@
     if (m.clock_hz) $("clock-hz").value = m.clock_hz;
     if (m.vref_min_mv) $("vref-min").value = m.vref_min_mv;
     if (m.vref_max_mv) $("vref-max").value = m.vref_max_mv;
+    if (typeof m.dut_power_mv === "number") $("dut-power-mv").value = String(m.dut_power_mv);
     if (m.i2c_addr) $("i2c-addr").value = m.i2c_addr;
     if (m.page_size) $("page-size").value = m.page_size;
     if (typeof m.hv_updi_unlock === "boolean") $("opt-hv").checked = m.hv_updi_unlock;

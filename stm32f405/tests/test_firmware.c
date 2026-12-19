@@ -154,6 +154,17 @@ static void test_menu_fsm(void) {
     CHECK(m.batch_fail == 1UL);
     CHECK(m.next_serial == 101UL);
     CHECK(m.last_error_code == 4U);
+
+    /* Optional DNP DUT Power menu defaults OFF (0 mV) and cycles 1.8V -> 3.3V -> 5.0V */
+    CHECK(m.dut_power == DUT_PWR_OFF);
+    CHECK(menu_dut_power_mv(m.dut_power) == 0UL);
+    menu_fsm_init(&m);
+    menu_fsm_tick(&m, 3, 1U, 0U, 100UL); /* cursor -> HOME_ITEM_DUT_POWER, click */
+    CHECK(m.screen == MENU_SCREEN_DUT_POWER);
+    menu_fsm_tick(&m, 2, 1U, 0U, 150UL); /* OFF -> 1.8V -> 3.3V, click to save */
+    CHECK(m.dut_power == DUT_PWR_3V3);
+    CHECK(menu_dut_power_mv(m.dut_power) == 3300UL);
+    CHECK(m.screen == MENU_SCREEN_HOME);
 }
 
 static void test_ws2812_fsm(void) {

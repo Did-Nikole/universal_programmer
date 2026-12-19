@@ -20,6 +20,7 @@ struct PackOptions {
     uint32_t clock_hz = 4000000;
     uint32_t vref_min_mv = 1800;
     uint32_t vref_max_mv = 5500;
+    uint32_t dut_power_mv = 0; // 0 = OFF (external), or 1200..5000 mV
     bool hv_updi_unlock = false;
     bool i2c_pullups = false;
     uint32_t i2c_addr = 0x50;

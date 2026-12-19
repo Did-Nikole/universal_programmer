@@ -292,6 +292,7 @@ std::string manifest_to_json(const Manifest& m) {
     os << "  \"clock_hz\": " << m.clock_hz << ",\n";
     os << "  \"vref_min_mv\": " << m.vref_min_mv << ",\n";
     os << "  \"vref_max_mv\": " << m.vref_max_mv << ",\n";
+    os << "  \"dut_power_mv\": " << m.dut_power_mv << ",\n";
     os << "  \"hv_updi_unlock\": " << (m.hv_updi_unlock ? "true" : "false") << ",\n";
     os << "  \"i2c_pullups\": " << (m.i2c_pullups ? "true" : "false") << ",\n";
     os << "  \"i2c_addr\": \"" << format_hex32(m.i2c_addr) << "\",\n";
@@ -371,6 +372,7 @@ ManifestParseResult manifest_from_json(const std::string& json) {
     get_u32_field(obj, "clock_hz", m.clock_hz);
     get_u32_field(obj, "vref_min_mv", m.vref_min_mv);
     get_u32_field(obj, "vref_max_mv", m.vref_max_mv);
+    get_u32_field(obj, "dut_power_mv", m.dut_power_mv);
     get_bool_field(obj, "hv_updi_unlock", m.hv_updi_unlock);
     get_bool_field(obj, "i2c_pullups", m.i2c_pullups);
     get_u32_field(obj, "i2c_addr", m.i2c_addr);
