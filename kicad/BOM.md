@@ -24,7 +24,7 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `L1` | 1 | `22uH` (≥1 A, shielded) | TDK / Murata / Coilcraft | `Inductor_SMD:L_1210_3225Metric` | Boost inductor for `MT3608` |
 | `F1` | 1 | `500mA` PTC Polyfuse | Littelfuse / Bourns | `Fuse:Fuse_1206_3216Metric` | USB VBUS overcurrent protection |
 | `J1` | 1 | `USB4105-GF-A` | GCT | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | 16-pin USB-C 2.0 receptacle |
-| `J2` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | Probe internal SWD flash header |
+| `J2` | 1 | `1x5_STM32_SWD_P2.54mm` (1×5 2.54 mm) | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical` | Probe internal SWD flash header (Nucleo CN4: `+3V3`, `SWCLK`, `GND`, `SWDIO`, `NRST`) |
 | `J3` | 1 | `DM3AT-SF-PEJM5` | Hirose | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | Push-push microSD slot with card-detect |
 | `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 2.42" 128×64 I²C OLED header (Break-Away Front Panel) |
 | `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG/SPI/I²C |
