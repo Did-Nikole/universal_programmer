@@ -26,12 +26,14 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `J1` | 1 | `USB4105-GF-A` | GCT | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | 16-pin USB-C 2.0 receptacle |
 | `J2` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | Probe internal SWD flash header |
 | `J3` | 1 | `DM3AT-SF-PEJM5` | Hirose | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | Push-push microSD slot with card-detect |
-| `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 0.96"/1.3" 128×64 I²C OLED module header |
-| `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG |
+| `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 2.42" 128×64 I²C OLED header (Break-Away Front Panel) |
+| `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG/SPI/I²C |
 | `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
 | `J7` | 1 | 1×8 2.54 mm Header *(Optional)* | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical` | Optional ESP32 / STM Wi-Fi daughterboard header (`+5V`, `+3V3`, `GND`, `USART1`, `EN`, `IO0`, `RTS`) |
-| `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (menu navigate & select only) |
-| `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button |
+| `J8`, `J9` | 2 | `TE 1-84952-0` (10-pin 1.0 mm FFC) | TE Connectivity | `Connector_FFC-FPC:TE_1-84952-0_1x10-1MP_P1.0mm_Horizontal` | 10-pin 1.0 mm FFC interconnect between Mainboard (`J8`) and Break-Away Front Panel (`J9`, pure `+3V3`) |
+| `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (Front Panel, menu navigate & select only) |
+| `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button (Front Panel) |
+| `SW3`, `SW4` | 2 | `RS-282G05A3` (SMD) | C&K | `Button_Switch_SMD:SW_SPST_CK_RS282G05A3` | On-board `RST` (`MCU_NRST`) and `BOOT0` (`MCU_BOOT0`) buttons (Mainboard) |
 | `BT1` | 1 | `3034` | Keystone Electronics | `Battery:BatteryHolder_Keystone_3034_1x20mm` | SMD CR2032 coin-cell holder (`VBAT` RTC) |
 | `BZ1` | 1 | 12×9.5 mm 3.3 V Piezo | Murata / PUI Audio | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | Batch PASS/FAIL audio buzzer |
 | `Y1` | 1 | `16.000 MHz` (18 pF) | Abracon / ECS | `Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm` | 16 MHz HSE crystal (hand-solderable 3225 SMD; all passives ≥0603) |
