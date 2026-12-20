@@ -29,8 +29,9 @@ universal_programmer/
 ├── kicad/                      # KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints
 │   ├── PINOUT.md               # STM32 pin assignments
-│   ├── libs/                   # Project-local KiCad library (st_emif: EMIF06-MSD02N16)
-│   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
+│   ├── libs/                   # Project-local KiCad libraries (st_emif, issi_sram)
+│   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet)
+│   ├── stm32f429zi/            # Active board: STM32F429ZIT6 (LQFP144, 2 MB Flash) + 512 KB FMC SRAM (7-sheet)
 │   ├── parallel_zif_adapter/   # Plug-in SPI-to-Parallel 40-pin ZIF sub-PCB (3x MCP23S17)
 │   └── archive/                # Archived STM32F405RG & STM32F407VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
@@ -48,9 +49,10 @@ git clone --recursive <repo-url>
 # Build PC CLI, 64 KB SD bootloader, 960 KB main app, and firmware.upd (default MCU=f405rg)
 make build -j $(nproc)
 
-# Build STM32 firmware + firmware.upd for STM32F407VG or STM32F429VG
+# Build STM32 firmware + firmware.upd for STM32F407VG, STM32F429VG, or STM32F429ZI
 make -C stm32f405 MCU=f407vg VERSION=1.0.0 build
 make -C stm32f405 MCU=f429vg VERSION=1.0.0 build
+make -C stm32f405 MCU=f429zi VERSION=1.0.0 build
 
 # Run both PC and STM32 host-side unit test suites
 make test

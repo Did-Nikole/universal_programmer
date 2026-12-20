@@ -1,5 +1,6 @@
 # STM32F4 Bare-Metal Firmware, SD-Card Bootloader Submodule & Host Unit Tests
 # Supported MCU targets (all 1024 KB Flash: 64 KB Bootloader + 960 KB App):
+#   make MCU=f429zi build   (STM32F429ZIT6 LQFP144 + 512KB FMC SRAM, chip_id 0x00000419)
 #   make MCU=f429vg build   (default: STM32F429VGT6, chip_id 0x00000419)
 #   make MCU=f407vg build   (STM32F407VGT6,          chip_id 0x00000413)
 #   make MCU=f405rg build   (STM32F405RGT6,          chip_id 0x00000413)
@@ -12,7 +13,10 @@ HOST_CC     := gcc
 MCU         ?= f429vg
 VERSION     ?= 1.0.0
 
-ifeq ($(MCU),f429vg)
+ifeq ($(MCU),f429zi)
+  MCU_DEFINE := -DTARGET_F429ZI -DBOARD_HAS_FMC_SRAM=1
+  BOOT_MCU   := stm32f429zit6
+else ifeq ($(MCU),f429vg)
   MCU_DEFINE := -DTARGET_F429VG
   BOOT_MCU   := stm32f429zgt6
 else ifeq ($(MCU),f407vg)
@@ -22,7 +26,7 @@ else ifeq ($(MCU),f405rg)
   MCU_DEFINE := -DTARGET_F405RG
   BOOT_MCU   := stm32f405rgt6
 else
-  $(error Unsupported MCU '$(MCU)'. Use MCU=f405rg, MCU=f407vg, or MCU=f429vg)
+  $(error Unsupported MCU '$(MCU)'. Use MCU=f405rg, MCU=f407vg, MCU=f429vg, or MCU=f429zi)
 endif
 
 BUILD_DIR    := build
