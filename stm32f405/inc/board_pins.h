@@ -84,6 +84,16 @@
 #define PIN_DUT_PWR_FAULT_PORT GPIOE
 #define PIN_DUT_PWR_FAULT_BIT  1U  /* PE1: Active-low overcurrent /FLG from AP2171W (R36 10k pull-up) */
 
+/* Optional DNP 8 MB SPI PSRAM (U21 ESP-PSRAM64H / Adafruit 4677 on SPI4, SOIC-8) */
+#define PIN_PSRAM_SCK_PORT     GPIOE
+#define PIN_PSRAM_SCK_BIT      2U  /* PE2: SPI4_SCK  (AF5) */
+#define PIN_PSRAM_CS_PORT      GPIOE
+#define PIN_PSRAM_CS_BIT       4U  /* PE4: SPI4_CS_N (R37 10k pull-up) */
+#define PIN_PSRAM_MISO_PORT    GPIOE
+#define PIN_PSRAM_MISO_BIT     5U  /* PE5: SPI4_MISO (AF5) */
+#define PIN_PSRAM_MOSI_PORT    GPIOE
+#define PIN_PSRAM_MOSI_BIT     6U  /* PE6: SPI4_MOSI (AF5) */
+
 /* System time & ADC helpers implemented in system_stm32f405.c */
 #include <stdint.h>
 

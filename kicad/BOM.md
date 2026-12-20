@@ -53,3 +53,11 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `C24,C25` | 2 | `10 µF` (0805) | Murata / Samsung | `Capacitor_SMD:C_0805_2012Metric` | Buck-boost input/output bulk capacitors (`DNP`) |
 | `C26` | 1 | `100 nF` (0603) | Murata / Samsung | `Capacitor_SMD:C_0603_1608Metric` | `U18` `+3V3` decoupling (`DNP`) |
 | `R33–R36` | 4 | `91k`, `10k`×3 (0603) | Yageo / Vishay | `Resistor_SMD:R_0603_1608Metric` | Feedback divider + `DUT_PWR_EN` pull-down + `/FLG` pull-up (`DNP`) |
+
+## Optional DNP 8 MB SPI PSRAM Scratch Buffer (`SPI4`, Excluded from BOM by Default)
+
+| Ref | Qty | MPN / Value | Manufacturer | KiCad 9 Footprint | Role (`DNP`) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `U21` | 1 | `ESP-PSRAM64H` (Adafruit 4677) | Espressif | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 64 Mbit (8 MB) 3.3 V SPI PSRAM on `SPI4` (`PE2`/`PE4`/`PE5`/`PE6`, `DNP`; pin-compatible with `APS6404L`/`23LC1024`/`IS62WVS5128`) |
+| `C27` | 1 | `100 nF` (0603) | Murata / Samsung | `Capacitor_SMD:C_0603_1608Metric` | `U21` `+3V3` decoupling capacitor (`DNP`) |
+| `R37–R39` | 3 | `10 kΩ` (0603) | Yageo / Vishay | `Resistor_SMD:R_0603_1608Metric` | Pull-ups on `PSRAM_CS_N`, `SIO2`, `SIO3` (`DNP`) |

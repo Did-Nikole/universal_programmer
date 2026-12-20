@@ -36,3 +36,5 @@
 | **DUT Power (Optional DNP)** | `DUT_PWR_EN` | `PE0` | Active-high enable for `U17` (`TPS63000`) & `U19` (`AP2171W`), `R35` 10 kΩ pull-down |
 | | `DUT_PWR_FAULT_N` | `PE1` | Active-low overcurrent `/FLG` from `U19` (`AP2171W`), `R36` 10 kΩ pull-up |
 | | `MCP4018` (`0x2F`) | `PB6` / `PB7` | Shares `I2C1` (`OLED_SCL`/`OLED_SDA`) to adjust `U17` output `1.26 V – 5.05 V` |
+| **SPI PSRAM (Optional DNP)** | `PSRAM_SCK` / `PSRAM_CS_N` | `PE2` / `PE4` | `SPI4_SCK` (AF5) / `~CE` (`R37` 10 kΩ pull-up) for `U21` `ESP-PSRAM64H` (8 MB SOIC-8) |
+| | `PSRAM_MISO` / `PSRAM_MOSI` | `PE5` / `PE6` | `SPI4_MISO` / `SPI4_MOSI` (AF5; `SIO2`/`SIO3` pulled up via `R38`/`R39`) |

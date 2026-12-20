@@ -18,6 +18,234 @@
 		(comment 7 "WS2812B")
 	)
 	(lib_symbols
+		(symbol "Memory_RAM:ESP-PSRAM32"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 3.81 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP-PSRAM32"
+			(at -1.27 -11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 0 -15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp-psram32_datasheet_en.pdf"
+			(at -10.16 12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "32 Mbit serial pseudo SRAM device organized as 4Mx8 bits, 1.8 VCC, SOIC8 (SOP8)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "32 Mbit serial pseudo SRAM MEMORY"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm?P1.27mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "ESP-PSRAM32_0_1"
+			(rectangle
+				(start -7.62 10.16)
+				(end 7.62 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "ESP-PSRAM32_1_1"
+			(pin power_in line
+				(at -2.54 12.7 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -12.7 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 7.62 180)
+				(length 2.54)
+				(name "~{CE}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "SCLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "SIO3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "SIO2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "SI/SIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 -5.08 180)
+				(length 2.54)
+				(name "SO/SIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+
 		(symbol "Regulator_Switching:TPS63000"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11175,10 +11403,6 @@
 		(uuid "2125fb45-54d3-45aa-a01d-e4d226bb437c")
 	)
 	(no_connect
-		(at 185.42 78.74)
-		(uuid "21777d7f-0d25-4f2c-ba8b-2711cef2953b")
-	)
-	(no_connect
 		(at 185.42 132.08)
 		(uuid "25d2bd28-9caf-4db0-9bc7-33dac66f75f2")
 	)
@@ -11229,10 +11453,6 @@
 	(no_connect
 		(at 185.42 104.14)
 		(uuid "7674b170-e7a2-4983-9c87-a69c2752db10")
-	)
-	(no_connect
-		(at 185.42 86.36)
-		(uuid "88480bc3-b944-4e3e-b820-93c065d53a00")
 	)
 	(no_connect
 		(at 185.42 147.32)
@@ -11295,10 +11515,6 @@
 		(uuid "d3ec2a9e-b268-4844-83e7-d85a6f90729d")
 	)
 	(no_connect
-		(at 185.42 83.82)
-		(uuid "d7d6dd2d-f5ce-4ab7-ac16-a6fb6d56ede8")
-	)
-	(no_connect
 		(at 185.42 96.52)
 		(uuid "e3140048-5cb0-4fac-91aa-7db3f1454cf8")
 	)
@@ -11317,10 +11533,6 @@
 	(no_connect
 		(at 236.22 76.2)
 		(uuid "eb238348-912e-4a1f-a773-17ab6f830927")
-	)
-	(no_connect
-		(at 185.42 88.9)
-		(uuid "ed91d178-9c16-4efd-88a4-7bc836e5b1a4")
 	)
 	(no_connect
 		(at 185.42 149.86)
@@ -27405,6 +27617,227 @@
 		(uuid "1a5f31ef-631d-47b8-8463-8543a324bdef")
 	)
 	(no_connect (at 393.7 226.06) (uuid "91915ffc-4d17-4880-a76a-26e089b676e6"))
+	(label "PSRAM_SCK"
+		(at 185.42 78.74 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6de24a24-8ac8-465e-ad99-0196d9bc152d")
+	)
+	(label "PSRAM_CS_N"
+		(at 185.42 83.82 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5f1e85bf-cae5-41af-ac44-c899ed241634")
+	)
+	(label "PSRAM_MISO"
+		(at 185.42 86.36 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7939976c-e19e-44f0-8ccd-2c423af4821c")
+	)
+	(label "PSRAM_MOSI"
+		(at 185.42 88.9 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7f3b35c8-19c4-4cb4-9e3c-94d83bd1ab8f")
+	)
+	(text "OPTIONAL 8MB SPI PSRAM (SPI4, ALL DNP)"
+		(exclude_from_sim no)
+		(at 368.3 248.92 0)
+		(effects (font (size 2.0 2.0) (bold yes)) (justify left bottom))
+		(uuid "41c9d543-83f2-42ed-83a8-2af3d0635bea")
+	)
+	(symbol
+		(lib_id "Memory_RAM:ESP-PSRAM32")
+		(at 381 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "47f87168-d231-4eca-8fd1-ac95546d8b3f")
+		(property "Reference" "U21" (at 381 262.89 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "ESP-PSRAM64H" (at 381 270.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 381 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 381 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "88b2a324-c8ae-4cdf-b1b4-03a1798107ca"))
+		(pin "2" (uuid "666e2155-a5e6-400c-a9f5-5c17d610b93f"))
+		(pin "3" (uuid "200f67f7-385a-4a80-bbc2-12db99313a42"))
+		(pin "4" (uuid "cded4a30-1049-4a82-a34b-22cb0be0023b"))
+		(pin "5" (uuid "49c21d99-4fab-4f4a-8695-ac918e504860"))
+		(pin "6" (uuid "b7327485-c7c7-44fa-b9e6-4022841456a3"))
+		(pin "7" (uuid "6a7b43e7-2adf-456d-970a-8754d5cc9724"))
+		(pin "8" (uuid "a0530cd0-ecb1-43a0-8514-f8bf2b57bfe3"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "U21") (unit 1))))
+	)
+	(label "+3V3"
+		(at 378.46 254 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "fbd4e3c7-354b-432b-81fd-6b959e058ba7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 378.46 279.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7ed462e-6bcf-4fea-8698-2f184f520e02")
+		(property "Reference" "#PWR91" (at 378.46 285.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 378.46 284.48 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 378.46 279.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 378.46 279.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ab6bbb78-45bd-43a7-9071-830563d85cc1"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "#PWR91") (unit 1))))
+	)
+	(label "PSRAM_CS_N"
+		(at 391.16 259.08 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "64ecf076-0af9-4b50-b3b8-273a0cf00e4b")
+	)
+	(label "PSRAM_SCK"
+		(at 391.16 261.62 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e61ca939-0dfb-4918-be3c-7450057acd20")
+	)
+	(label "PSRAM_SIO3"
+		(at 391.16 264.16 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c0317474-7d84-46d9-93bf-4ff298aad834")
+	)
+	(label "PSRAM_SIO2"
+		(at 391.16 266.7 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6345a391-0a7c-4ab2-92c6-56f59359f28d")
+	)
+	(label "PSRAM_MOSI"
+		(at 391.16 269.24 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4810f820-1ffa-468c-ba9d-f8ba4fad248a")
+	)
+	(label "PSRAM_MISO"
+		(at 391.16 271.78 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "16b2cc1c-a2d0-431e-8758-09031c7d1b00")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 368.3 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "24fd3dbc-ad2f-474c-acfb-b0aa52f41a5b")
+		(property "Reference" "C27" (at 368.3 262.89 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100nF" (at 368.3 270.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 368.3 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 368.3 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "d1384765-556a-43d6-8fbc-e59e19ab69b6"))
+		(pin "2" (uuid "12466446-0b1a-4162-9ba4-bf5575264631"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "C27") (unit 1))))
+	)
+	(label "+3V3"
+		(at 368.3 262.89 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6f759b2e-fa8e-4d34-b5f5-86a26f1e37b4")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 270.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3a8ccb7-20f5-47ff-bfe4-a59910be2e5d")
+		(property "Reference" "#PWR92" (at 368.3 276.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 368.3 275.59 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 368.3 270.51 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 368.3 270.51 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "b3c2a098-8d39-4840-ad5b-3390aae3d3d5"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "#PWR92") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 401.32 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "8ba0d71b-b2c0-4669-a072-af66893b0f0a")
+		(property "Reference" "R37" (at 401.32 262.89 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10k" (at 401.32 270.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 401.32 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 401.32 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "2803aaae-3c3e-4a6c-8026-2eeae6bca0e6"))
+		(pin "2" (uuid "6e1ba269-494f-462b-8ef3-474ae260770d"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "R37") (unit 1))))
+	)
+	(label "+3V3"
+		(at 401.32 262.89 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0a9b1365-22d2-4958-81f6-d50f7222be41")
+	)
+	(label "PSRAM_CS_N"
+		(at 401.32 270.51 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b10d64b1-303e-438b-821e-8cd93530386b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 406.4 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "43b87195-d639-4788-ba5c-31b92cbf08c7")
+		(property "Reference" "R38" (at 406.4 262.89 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10k" (at 406.4 270.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 406.4 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 406.4 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "065a122f-1954-4633-a3f8-e242502db2af"))
+		(pin "2" (uuid "26c63dca-9017-4fba-bb60-47bf71d9fd63"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "R38") (unit 1))))
+	)
+	(label "+3V3"
+		(at 406.4 262.89 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4d3a940b-752f-4666-876b-93bb5af62435")
+	)
+	(label "PSRAM_SIO2"
+		(at 406.4 270.51 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "103c341b-053c-43e0-a78b-54831136980e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 411.48 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "32dc38c0-eb0f-4437-b18e-02567f7456d7")
+		(property "Reference" "R39" (at 411.48 262.89 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10k" (at 411.48 270.51 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 411.48 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 411.48 266.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ae5f7af1-8057-4067-8757-94693c180463"))
+		(pin "2" (uuid "71eea8dd-6b0c-44ba-a748-d48233be3208"))
+		(instances (project "" (path "/11111111-2222-4333-8444-555555555555" (reference "R39") (unit 1))))
+	)
+	(label "+3V3"
+		(at 411.48 262.89 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "9f568264-8704-4448-974e-e1272a969a27")
+	)
+	(label "PSRAM_SIO3"
+		(at 411.48 270.51 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4574fbd0-2646-4b05-9d43-ceb892beaa6e")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
