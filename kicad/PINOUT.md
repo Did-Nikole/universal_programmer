@@ -24,7 +24,7 @@
 | | `TGT_TDI` / `_DIR` | `PC2` / `PC3` | `SN74LXC1T45` (3.3 V ↔ `VREF`) — also `SPI MOSI` |
 | | `TGT_TDO_SWO` | `PC4` | `SN74LXC1T45` (fixed `VREF` → 3.3 V) — also `SPI MISO` |
 | | `TGT_NRST_OUT` / `_IN` | `PC5` / `PB13` | Open-drain `2N7002` out + `SN74LXC1T45` sense in (`AVR ISP RESET`) |
-| | `I2C_PU_EN` | `PB9` | Enables `U14`/`U15` (`SN74LXC1T45`) switchable 4.7 kΩ `SCL`/`SDA` pull-ups (`R32` 10 kΩ pull-down) |
+| | `I2C_PU_EN` | `PB9` | Enables `Q5` (`2N7002`) + `Q6`/`Q7` (`AO3401A`) switchable 4.7 kΩ `SCL`/`SDA` pull-ups (`R32` 10 kΩ pull-down, `R40` 100 kΩ gate pull-up) |
 | **UPDI + 12 V HV** | `UPDI_TX` / `UPDI_RX` | `PA2` / `PA3` | `USART2_TX` / `USART2_RX` (1 kΩ echo loop) |
 | | `UPDI_DIR` | `PB14` | `SN74LXC1T45` (3.3 V ↔ `VREF`) |
 | | `HV_BOOST_EN` | `PB12` | `MT3608` 5 V → 12 V enable (10 kΩ pull-down) |
