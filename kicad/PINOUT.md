@@ -9,7 +9,7 @@
 | | `BOOT0` | Pin 60 | 10 kΩ pull-down to GND (+ DFU pad) |
 | | `VCAP_1` / `VCAP_2` | Pin 31 / 47 | 2.2 µF X7R ceramic caps to GND |
 | **Probe Debug** | `PROBE_SWDIO` / `PROBE_SWCLK` / `NRST` | `PA13` / `PA14` / `NRST` | 5-pin 2.54 mm Nucleo CN4 SWD header (`J2`, `stm32_swd:1x5_STM32_SWD_P2.54mm`) |
-| **USB-FS OTG** | `USB_DM` / `USB_DP` | `PA11` / `PA12` | `OTG_FS_DM` / `OTG_FS_DP` via `USBLC6-2SC6` |
+| **USB-FS OTG** | `USB_D-` / `USB_D+` | `PA11` / `PA12` | `OTG_FS_DM` / `OTG_FS_DP` via `USBLC6-2P6` (`USB_CON_D-` / `USB_CON_D+`) |
 | **microSD (4-bit SDIO)** | `SD_D0` – `SD_D3` | `PC8`–`PC11` | `SDIO_D0`..`D3` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CK` / `SD_CMD` | `PC12` / `PD2` | `SDIO_CK` / `SDIO_CMD` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CD_N` | `PB15` | Card-detect switch (active-low, ESD via `U13`) |
