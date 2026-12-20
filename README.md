@@ -31,6 +31,7 @@ universal_programmer/
 │   ├── PINOUT.md               # STM32 pin assignments
 │   ├── libs/                   # Project-local KiCad library (st_emif: EMIF06-MSD02N16)
 │   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM)
+│   ├── parallel_zif_adapter/   # Plug-in SPI-to-Parallel 40-pin ZIF sub-PCB (3x MCP23S17)
 │   └── archive/                # Archived STM32F405RG & STM32F407VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
 │   └── bootloader/             # Git submodule: Did-Nikole/stm32_sdcard_bootloader (0x08000000)
