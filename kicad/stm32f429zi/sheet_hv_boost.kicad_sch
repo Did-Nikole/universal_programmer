@@ -2876,43 +2876,82 @@
 		)
 	)
 	(rectangle
+		(start 30.48 167.64)
+		(end 335.28 228.6)
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1f80354e-f0c8-4bac-94d0-c4cec82b95d4)
+	)
+	(rectangle
 		(start 43.18 40.64)
 		(end 215.9 129.54)
-		(stroke (width 0.254) (type dash) (color 0 90 190 1))
-		(fill (type none))
-		(uuid "80fa4888-19e1-45a2-9152-5ddd1c6fa676")
-	)
-	(text "12V HV BOOST CONVERTER (MT3608)"
-		(exclude_from_sim no)
-		(at 45.72 39.37 0)
-		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "cb371a06-ded4-408b-b4d7-4e5ba5882e71")
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 80fa4888-19e1-45a2-9152-5ddd1c6fa676)
 	)
 	(rectangle
 		(start 246.38 38.1)
 		(end 391.16 129.54)
-		(stroke (width 0.254) (type dash) (color 0 90 190 1))
-		(fill (type none))
-		(uuid "89fc8ff8-0e76-4a7b-9e0b-03c838e677d6")
-	)
-	(text "12V HIGH-SIDE GATE & SENSE"
-		(exclude_from_sim no)
-		(at 248.92 36.83 0)
-		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "ce102319-b65c-4aa6-a9bf-5eea02e5928f")
-	)
-	(rectangle
-		(start 30.48 167.64)
-		(end 335.28 228.6)
-		(stroke (width 0.254) (type dash) (color 0 90 190 1))
-		(fill (type none))
-		(uuid "1f80354e-f0c8-4bac-94d0-c4cec82b95d4")
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 89fc8ff8-0e76-4a7b-9e0b-03c838e677d6)
 	)
 	(text "UPDI 12V HV PULSE SWITCH (DG419DY)"
 		(exclude_from_sim no)
 		(at 33.02 166.37 0)
-		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
 		(uuid "2311bf27-4035-4f2f-9c85-2b806543ebc7")
+	)
+	(text "12V HV BOOST CONVERTER (MT3608)"
+		(exclude_from_sim no)
+		(at 45.72 39.37 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb371a06-ded4-408b-b4d7-4e5ba5882e71")
+	)
+	(text "12V HIGH-SIDE GATE & SENSE"
+		(exclude_from_sim no)
+		(at 248.92 36.83 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce102319-b65c-4aa6-a9bf-5eea02e5928f")
 	)
 	(no_connect
 		(at 68.58 60.96)
@@ -3342,7 +3381,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100k"
@@ -3350,7 +3390,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3414,7 +3455,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100nF"
@@ -3422,7 +3464,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3626,7 +3669,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
@@ -3634,7 +3678,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3698,7 +3743,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100nF"
@@ -3706,7 +3752,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3840,7 +3887,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "MT3608"
@@ -3848,7 +3896,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
@@ -3924,7 +3973,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10uF"
@@ -3932,7 +3982,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3996,7 +4047,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100k"
@@ -4004,7 +4056,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4068,7 +4121,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
@@ -4076,7 +4130,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4140,7 +4195,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "DG419DY-T1-E3"
@@ -4148,7 +4204,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -4170,7 +4227,7 @@
 			)
 		)
 		(property "Description" "Single SPDT 3V Logic Compatible CMOS Analog Switch, 35Ohm Ron, with Vlogic, SOIC-8"
-			(at 43.18 178.308 0)
+			(at 104.648 176.022 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5093,7 +5150,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "22uH"
@@ -5101,7 +5159,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
@@ -5235,7 +5294,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100k"
@@ -5243,7 +5303,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5587,7 +5648,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
@@ -5595,7 +5657,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5659,7 +5722,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "22k"
@@ -5667,7 +5731,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5731,7 +5796,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "AO3401A"
@@ -5739,7 +5805,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -5876,7 +5943,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "150R"
@@ -5884,7 +5952,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5948,7 +6017,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "191k"
@@ -5956,7 +6026,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -6090,7 +6161,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "2N7002"
@@ -6098,7 +6170,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -6235,7 +6308,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
@@ -6243,7 +6317,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -6657,7 +6732,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10uF_25V"
@@ -6665,7 +6741,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"

@@ -1223,28 +1223,54 @@
 	(rectangle
 		(start 81.28 60.96)
 		(end 172.72 152.4)
-		(stroke (width 0.254) (type dash) (color 0 90 190 1))
-		(fill (type none))
-		(uuid "e7a2199a-a55b-4efb-a8bc-8169ec41f816")
-	)
-	(text "512KB PARALLEL FMC SRAM (IS61WV5128FBLL-10BLI)"
-		(exclude_from_sim no)
-		(at 83.82 59.69 0)
-		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "367e7bb2-f567-438b-a9e8-210e8c589b63")
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid e7a2199a-a55b-4efb-a8bc-8169ec41f816)
 	)
 	(rectangle
 		(start 187.96 68.58)
 		(end 256.54 109.22)
-		(stroke (width 0.254) (type dash) (color 0 90 190 1))
-		(fill (type none))
-		(uuid "ed86ec86-7f13-4437-8c10-1f5e00b6e876")
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid ed86ec86-7f13-4437-8c10-1f5e00b6e876)
 	)
 	(text "CHIP-ENABLE PULL-UP & DECOUPLING"
 		(exclude_from_sim no)
 		(at 190.5 67.31 0)
-		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
 		(uuid "33a70943-9629-462f-a3f0-760d2ed54036")
+	)
+	(text "512KB PARALLEL FMC SRAM (IS61WV5128FBLL-10BLI)"
+		(exclude_from_sim no)
+		(at 83.82 59.69 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "367e7bb2-f567-438b-a9e8-210e8c589b63")
 	)
 	(wire
 		(pts
@@ -2452,7 +2478,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "IS61WV5128BLL-10BLI"
@@ -2460,7 +2487,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_BGA:Alliance_TFBGA-36_6x8mm_Layout6x8_P0.75mm"
@@ -2684,7 +2712,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100nF"
@@ -2692,7 +2721,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -2942,7 +2972,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
@@ -2950,7 +2981,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3008,7 +3040,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "100nF"
@@ -3016,7 +3049,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
