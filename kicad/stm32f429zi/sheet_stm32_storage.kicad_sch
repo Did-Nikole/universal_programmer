@@ -7413,6 +7413,110 @@
 		(embedded_fonts no)
 	)
 	)
+	(rectangle
+		(start 86.36 96.52)
+		(end 218.44 322.58)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "d9b2fe1a-edc6-468c-9609-d2622856b35b")
+	)
+	(text "STM32F429ZIT6 MCU CORE & POWER"
+		(exclude_from_sim no)
+		(at 88.9 95.25 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "74c2a2af-b8d4-4305-b1e1-1c8b04255839")
+	)
+	(rectangle
+		(start 281.94 43.18)
+		(end 327.66 248.92)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "4baec90e-7e28-4d44-b9b2-d4406eaf483c")
+	)
+	(text "CLOCKS (16MHz HSE / 32.768kHz LSE), RTC & VCAP"
+		(exclude_from_sim no)
+		(at 284.48 41.91 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "e30f715e-d659-4c76-b687-9deb8e3b71ba")
+	)
+	(rectangle
+		(start 281.94 264.16)
+		(end 327.66 353.06)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "2a74a5ff-a0f0-47e2-9d81-4e3f5e878e59")
+	)
+	(text "RESET & BOOT0 STRAPPING"
+		(exclude_from_sim no)
+		(at 284.48 262.89 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "9f53d4a5-beee-434c-b7cc-57816819ed9b")
+	)
+	(rectangle
+		(start 363.22 60.96)
+		(end 480.06 104.14)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "f75adddd-0e65-4ee8-bad3-9ca7730a50d9")
+	)
+	(text "microSD & ESD PROTECTION (EMIF06)"
+		(exclude_from_sim no)
+		(at 365.76 59.69 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "2c0e5124-0f0f-47cb-9afc-27ccc0bc64f5")
+	)
+	(rectangle
+		(start 383.54 142.24)
+		(end 454.66 220.98)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "e2164669-13b7-4e9d-a27e-1972dc457927")
+	)
+	(text "BOOTLOADER EEPROM (24LC16BT)"
+		(exclude_from_sim no)
+		(at 386.08 140.97 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "634b24bc-153f-4b0d-8589-3c3a2104c079")
+	)
+	(rectangle
+		(start 373.38 241.3)
+		(end 477.52 314.96)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "71455e26-defa-4bd5-abb2-7d50a74a1e40")
+	)
+	(text "MCU DECOUPLING CAPACITORS"
+		(exclude_from_sim no)
+		(at 375.92 240.03 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "3a3f300c-a7f0-4754-8fff-4abbe7f07a40")
+	)
+	(rectangle
+		(start 497.84 45.72)
+		(end 541.02 243.84)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "fbc2df70-e376-4f2f-9156-06a97d02af35")
+	)
+	(text "DEBUG SWD, WI-FI EXPANSION & FRONT-PANEL FFC"
+		(exclude_from_sim no)
+		(at 500.38 44.45 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "22a24470-2e5a-42a6-87af-040b23ea3eff")
+	)
+	(rectangle
+		(start 373.38 335.28)
+		(end 464.82 363.22)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "3bcf1824-ebce-4c1b-ae48-16ce285a42c5")
+	)
+	(text "MAIN PCB CASE MOUNTING HOLES (4x M3)"
+		(exclude_from_sim no)
+		(at 375.92 334.01 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "d98be5c9-7995-4a6d-ae9b-61bfa1bf6f27")
+	)
 	(no_connect
 		(at 185.42 264.16)
 		(uuid "0eb4ba35-a0af-49f2-97ad-e8985cf0de13")
@@ -10743,12 +10847,12 @@
 	)
 	(global_label "OLED_SDA"
 		(shape bidirectional)
-		(at 421.64 162.56 180)
+		(at 421.64 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "44aced96-7bf4-4fa6-a5d1-ebd5ea64fd97")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -10963,12 +11067,12 @@
 	)
 	(global_label "OLED_SCL"
 		(shape bidirectional)
-		(at 421.64 165.1 180)
+		(at 421.64 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "615a897c-e37f-4b73-8140-dcc95868b055")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -19906,7 +20010,6 @@
 			)
 		)
 	)
-
 	(symbol (lib_id "Mechanical:MountingHole_Pad") (at 381 345.44 0) (unit 1)
 		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp no)
 		(uuid "1f450412-adcc-40a2-a21a-b0ffa82ba514")

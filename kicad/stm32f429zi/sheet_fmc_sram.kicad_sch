@@ -1220,6 +1220,32 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 81.28 60.96)
+		(end 172.72 152.4)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "a39a4185-933f-429e-a1e9-2181a026a582")
+	)
+	(text "512KB PARALLEL FMC SRAM (IS61WV5128FBLL-10BLI)"
+		(exclude_from_sim no)
+		(at 83.82 59.69 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "fc9a2859-3993-4d69-9b23-23e42b746553")
+	)
+	(rectangle
+		(start 187.96 68.58)
+		(end 256.54 109.22)
+		(stroke (width 0.254) (type dash) (color 0 90 190 1))
+		(fill (type none))
+		(uuid "f71292fd-e6d6-401b-9132-5723874b3d64")
+	)
+	(text "CHIP-ENABLE PULL-UP & DECOUPLING"
+		(exclude_from_sim no)
+		(at 190.5 67.31 0)
+		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+		(uuid "2f9c651e-3877-4bc5-be35-0e1edee1fa67")
+	)
 	(wire
 		(pts
 			(xy 139.7 104.14) (xy 149.86 104.14)
