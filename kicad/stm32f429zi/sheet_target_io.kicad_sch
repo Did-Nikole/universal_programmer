@@ -2852,7 +2852,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "063a1319-c226-4160-84bc-cbd9ecfeb2a3")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0162"
 			(at 187.96 74.93 0)
 			(effects
 				(font
@@ -2907,7 +2907,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0160")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -2922,7 +2922,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0cbe522d-f33f-4450-88d2-353486556568")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR0166"
 			(at 177.8 113.03 0)
 			(effects
 				(font
@@ -2977,7 +2977,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0164")
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -3148,7 +3148,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1aa5e4cc-5f24-43c3-8c55-17ae2f7a67e4")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR0169"
 			(at 292.1 118.11 0)
 			(effects
 				(font
@@ -3203,7 +3203,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0167")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -3470,7 +3470,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2f84a868-225b-49db-bf1d-ce8633a9f47e")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR0163"
 			(at 248.92 74.93 0)
 			(effects
 				(font
@@ -3525,7 +3525,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0161")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -3612,7 +3612,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "375f9021-a9e6-4c3a-abf3-3dcfab791322")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR0167"
 			(at 177.8 115.57 0)
 			(effects
 				(font
@@ -3667,7 +3667,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0165")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -3682,7 +3682,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "38330dd8-f122-4923-899e-381c1166b83e")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0157"
 			(at 312.42 43.18 0)
 			(effects
 				(font
@@ -3737,7 +3737,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0155")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -3899,7 +3899,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4793c20e-51bc-4d36-8d86-9b30d44753d2")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR0168"
 			(at 241.3 118.11 0)
 			(effects
 				(font
@@ -3954,7 +3954,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0166")
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -4044,7 +4044,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5e09750a-b344-4660-aca1-c5d74cec7eae")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0155"
 			(at 185.42 43.18 0)
 			(effects
 				(font
@@ -4099,7 +4099,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0153")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -4114,7 +4114,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "673318f1-142a-446c-a0a5-e0e6beb047bb")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0164"
 			(at 314.96 74.93 0)
 			(effects
 				(font
@@ -4169,7 +4169,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0162")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -4256,7 +4256,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "79829092-c101-4c5f-a922-7de3f4108164")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0165"
 			(at 58.42 96.52 0)
 			(effects
 				(font
@@ -4311,7 +4311,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0163")
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -4326,7 +4326,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7e92cd3c-2970-461c-9186-9bfb5f29f34d")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0158"
 			(at 238.76 69.85 0)
 			(effects
 				(font
@@ -4381,7 +4381,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0156")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -4468,7 +4468,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8053d720-1c0f-4ebb-bd35-e6c74de58875")
-		(property "Reference" "#PWR0171"
+		(property "Reference" "#PWR0173"
 			(at 124.46 138.43 0)
 			(effects
 				(font
@@ -4523,7 +4523,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0171")
+					(reference "#PWR0173")
 					(unit 1)
 				)
 			)
@@ -4538,7 +4538,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "879ba912-aca5-4c0d-9b1f-53afd4a47a37")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR0171"
 			(at 60.96 128.27 0)
 			(effects
 				(font
@@ -4593,7 +4593,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0169")
+					(reference "#PWR0171")
 					(unit 1)
 				)
 			)
@@ -4680,7 +4680,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8e1df0bf-ee93-4778-982c-9dc72f0d3d30")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR0161"
 			(at 121.92 74.93 0)
 			(effects
 				(font
@@ -4735,7 +4735,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0159")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -4750,7 +4750,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "912ab4c1-da4f-442d-aaa5-bd5f27b3413e")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR0170"
 			(at 177.8 120.65 0)
 			(effects
 				(font
@@ -4805,7 +4805,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0168")
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -4820,7 +4820,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9308a1a7-c5b9-40d8-93f6-d181262f3057")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0160"
 			(at 60.96 74.93 0)
 			(effects
 				(font
@@ -4875,7 +4875,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0158")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -5184,7 +5184,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bf3374c2-cae8-4621-b2a5-d7ca6f7329ab")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0159"
 			(at 304.8 69.85 0)
 			(effects
 				(font
@@ -5239,7 +5239,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0157")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -5254,7 +5254,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cc1d334a-e220-4909-8002-6552bd9664f9")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR0174"
 			(at 106.68 223.52 0)
 			(effects
 				(font
@@ -5309,7 +5309,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0172")
+					(reference "#PWR0174")
 					(unit 1)
 				)
 			)
@@ -5408,7 +5408,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ddae701e-82e7-48d9-8cb7-8f9f153be3b9")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0154"
 			(at 119.38 43.18 0)
 			(effects
 				(font
@@ -5463,7 +5463,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0152")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -5478,7 +5478,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ddd5f4ff-567f-42ab-862e-50db438572a9")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0156"
 			(at 246.38 43.18 0)
 			(effects
 				(font
@@ -5533,7 +5533,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0154")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -5632,7 +5632,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f14dc6dd-f972-4ffd-b075-f31fd072e6bd")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR0172"
 			(at 121.92 138.43 0)
 			(effects
 				(font
@@ -5687,7 +5687,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0170")
+					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -5702,7 +5702,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f2c064b8-39f5-4007-be60-3a9977c1f2b9")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR0153"
 			(at 58.42 43.18 0)
 			(effects
 				(font
@@ -5757,7 +5757,7 @@
 			)
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
-					(reference "#PWR0151")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -5788,7 +5788,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
 			(at 124.46 116.84 0)
 			(effects
 				(font
