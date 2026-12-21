@@ -7467,7 +7467,7 @@
 	)
 	(rectangle
 		(start 383.54 142.24)
-		(end 454.66 220.98)
+		(end 454.66 233.68)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
 		(uuid "e28b0b6b-25dc-4e24-aa04-6f4b912ad88d")
@@ -10845,26 +10845,6 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
-		(shape bidirectional)
-		(at 421.64 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "44aced96-7bf4-4fa6-a5d1-ebd5ea64fd97")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 421.64 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "TGT_NRST_OUT"
 		(shape bidirectional)
 		(at 195.58 226.06 0)
@@ -11057,26 +11037,6 @@
 		(uuid "5f5da699-c48a-46f1-8803-5fe142a47c00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 513.08 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "OLED_SCL"
-		(shape bidirectional)
-		(at 421.64 165.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "615a897c-e37f-4b73-8140-dcc95868b055")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 421.64 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12076,70 +12036,6 @@
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a"
 					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 416.56 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "12f80ce0-ac78-4ff6-97cb-df13824fa797")
-		(property "Reference" "#PWR072"
-			(at 416.56 163.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 416.56 167.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 416.56 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 416.56 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 416.56 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed56e974-27db-4e9f-b651-c3cc75319995")
-		)
-		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a"
-					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -15450,19 +15346,19 @@
 		(dnp no)
 		(uuid "9021ffc4-90c1-436c-a825-02251f7ec75b")
 		(property "Reference" "U8"
-			(at 411.48 156.21 0)
+			(at 416.56 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				) (justify right)
 			)
 		)
 		(property "Value" "24LC16BT-I/OT"
-			(at 411.48 158.75 0)
+			(at 416.56 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (justify left)
+				) (justify right)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
@@ -20094,4 +19990,20 @@
 		(pin "1" (uuid "32052e2b-6da8-439d-9a19-ef468392d20b"))
 		(instances (project "universal_programmer_stm32f429zi" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a" (reference "#PWR0910") (unit 1))))
 	)
+	(wire (pts (xy 429.26 162.56) (xy 434.34 162.56)) (stroke (width 0) (type default)) (uuid "4e6c8957-4a97-4374-ac52-5b7259027acf"))
+	(global_label "OLED_SDA" (shape bidirectional) (at 434.34 162.56 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "afc308bb-dade-44e5-ba79-b856ad687fea"))
+	(wire (pts (xy 429.26 165.1) (xy 434.34 165.1)) (stroke (width 0) (type default)) (uuid "63299863-5a3e-4673-9db2-d098d64f86c5"))
+	(global_label "OLED_SCL" (shape bidirectional) (at 434.34 165.1 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f8cd7d5e-ee0a-4c4c-9bf4-009c2b2fa1e1"))
+	(wire (pts (xy 408.94 165.1) (xy 406.4 165.1)) (stroke (width 0) (type default)) (uuid "4c77b2a8-52d3-4ed4-ae1e-c6a0bdfd71ea"))
+	(wire (pts (xy 406.4 165.1) (xy 406.4 170.18)) (stroke (width 0) (type default)) (uuid "e4f1bc10-52cf-4f88-a508-e62b6c9f2c97"))
+	(symbol (lib_id "power:GND") (at 406.4 170.18 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "36049be6-7bd6-44ee-b8f2-6c58923fdc5d")
+	(property "Reference" "#PWR0981" (at 406.4 168.18 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Value" "GND" (at 406.4 172.18 0) (effects (font (size 1.27 1.27))))
+	(property "Footprint" "" (at 406.4 170.18 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "" (at 406.4 170.18 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "3c705a34-1a98-46bc-98d0-e29913783d18"))
+	(instances (project "universal_programmer_stm32f429zi" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a" (reference "#PWR0981") (unit 1))))
+)
 )

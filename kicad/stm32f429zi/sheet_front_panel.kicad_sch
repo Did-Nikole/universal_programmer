@@ -7432,19 +7432,19 @@
 		(dnp no)
 		(uuid "1575d0db-e8ea-4b80-89d5-c0ebf49d1a78")
 		(property "Reference" "H1"
-			(at 132.08 196.85 0)
+			(at 127 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "OLED_2.42in_SSD1309_Bezel"
-			(at 132.08 204.47 0)
+			(at 127 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "oled_242:OLED_2.42in_SSD1309_Bezel_Mount"
