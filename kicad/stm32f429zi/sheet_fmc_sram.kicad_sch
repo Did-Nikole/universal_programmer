@@ -1225,26 +1225,26 @@
 		(end 172.72 152.4)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "a39a4185-933f-429e-a1e9-2181a026a582")
+		(uuid "e7a2199a-a55b-4efb-a8bc-8169ec41f816")
 	)
 	(text "512KB PARALLEL FMC SRAM (IS61WV5128FBLL-10BLI)"
 		(exclude_from_sim no)
 		(at 83.82 59.69 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "fc9a2859-3993-4d69-9b23-23e42b746553")
+		(uuid "367e7bb2-f567-438b-a9e8-210e8c589b63")
 	)
 	(rectangle
 		(start 187.96 68.58)
 		(end 256.54 109.22)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "f71292fd-e6d6-401b-9132-5723874b3d64")
+		(uuid "ed86ec86-7f13-4437-8c10-1f5e00b6e876")
 	)
 	(text "CHIP-ENABLE PULL-UP & DECOUPLING"
 		(exclude_from_sim no)
 		(at 190.5 67.31 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "2f9c651e-3877-4bc5-be35-0e1edee1fa67")
+		(uuid "33a70943-9629-462f-a3f0-760d2ed54036")
 	)
 	(wire
 		(pts
@@ -1728,12 +1728,12 @@
 	)
 	(global_label "FMC_NE1"
 		(shape input)
-		(at 198.12 97.79 0)
+		(at 198.12 97.79 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2c781fd2-f48e-4b07-a2ff-9196bd2f373c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2448,19 +2448,19 @@
 		(dnp no)
 		(uuid "8f8c3e48-b41b-4415-86fe-ca91b6c62a75")
 		(property "Reference" "U12"
-			(at 127 102.87 0)
+			(at 116.84 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "IS61WV5128BLL-10BLI"
-			(at 127 110.49 0)
+			(at 116.84 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_BGA:Alliance_TFBGA-36_6x8mm_Layout6x8_P0.75mm"
@@ -2680,19 +2680,19 @@
 		(dnp no)
 		(uuid "9a829eea-9142-48cf-a61d-81d410ad7419")
 		(property "Reference" "C28"
-			(at 226.06 85.09 0)
+			(at 229.87 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 226.06 92.71 0)
+			(at 229.87 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -2938,19 +2938,19 @@
 		(dnp no)
 		(uuid "c3c7fbae-842e-4abb-8f67-f16534703841")
 		(property "Reference" "R20"
-			(at 198.12 85.09 0)
+			(at 201.93 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 198.12 92.71 0)
+			(at 201.93 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3004,19 +3004,19 @@
 		(dnp no)
 		(uuid "cc3e483b-619b-4867-bbcc-95619ec85c34")
 		(property "Reference" "C29"
-			(at 246.38 85.09 0)
+			(at 250.19 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 246.38 92.71 0)
+			(at 250.19 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"

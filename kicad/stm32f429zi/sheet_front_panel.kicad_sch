@@ -5591,78 +5591,78 @@
 		(end 76.2 96.52)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "ec2d70a5-9c89-4055-9cef-df8c5346ef1a")
+		(uuid "52835009-e5d4-450c-a856-73ff281c9b86")
 	)
 	(text "10-PIN FFC INTERCONNECT (REVERSED 1<->10)"
 		(exclude_from_sim no)
 		(at 38.1 34.29 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "d37ee9a8-4bd8-4194-a9e0-a021836803fc")
+		(uuid "f6a9a072-11da-4cf9-85ed-e97d4edbfcfc")
 	)
 	(rectangle
 		(start 106.68 30.48)
 		(end 210.82 147.32)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "12ae7207-78e7-4797-988e-b83894b1223e")
+		(uuid "27d588b4-2743-45c6-aec3-27037be3d95a")
 	)
 	(text "ROTARY ENCODER & PROG BUTTON"
 		(exclude_from_sim no)
 		(at 109.22 29.21 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "6ba99e5e-d570-464f-a563-a579a5c5dd37")
+		(uuid "f9a720ff-e110-43d9-b660-dce5d15a54ea")
 	)
 	(rectangle
-		(start 248.92 30.48)
+		(start 248.92 27.94)
 		(end 381 116.84)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "db8085ea-4a61-47c7-a93f-2f556ca3fbcf")
+		(uuid "e3bed9fe-730b-43ac-ac70-e4013d1b5369")
 	)
 	(text "STATUS LED (WS2812B) & PIEZO BUZZER"
 		(exclude_from_sim no)
-		(at 251.46 29.21 0)
+		(at 251.46 26.67 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "58d6b405-c525-41e9-8a7e-e0b9b7b5221a")
+		(uuid "f086434f-829b-4606-9785-06b6716bc2a6")
 	)
 	(rectangle
 		(start 251.46 121.92)
 		(end 381 152.4)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "7afcfc77-763c-4760-a748-b5c4cb8a5c80")
+		(uuid "571448cc-6a55-4043-ab80-f447973a127c")
 	)
 	(text "FRONT PANEL MOUNTING HOLES (6x M2.5)"
 		(exclude_from_sim no)
 		(at 254 120.65 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "08562520-c740-4eac-8d61-5eb1d2f6e620")
+		(uuid "90e099da-946d-40b9-a153-3f495610267c")
 	)
 	(rectangle
-		(start 40.64 185.42)
+		(start 33.02 185.42)
 		(end 231.14 279.4)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "58b2b9e6-3ffd-4bfc-b197-4d5de7bb14ed")
+		(uuid "66e53a79-c42f-4d62-9b83-24d1791aad0b")
 	)
 	(text "2.42in OLED BEZEL & 24-PIN FPC (I2C 0x3C)"
 		(exclude_from_sim no)
-		(at 43.18 184.15 0)
+		(at 35.56 184.15 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "651528c4-7d9f-4101-9d8a-b1ff1c047ca9")
+		(uuid "2b17afae-a103-4f10-a4be-7c60a8896a75")
 	)
 	(rectangle
-		(start 248.92 185.42)
-		(end 365.76 266.7)
+		(start 248.92 175.26)
+		(end 365.76 274.32)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "6a7a708d-9a24-44eb-9a26-c3f85dcda7a8")
+		(uuid "f2ab92e4-8574-4f21-88d9-420867cbdb59")
 	)
 	(text "OLED 12.6V BOOST CONVERTER (MT3608)"
 		(exclude_from_sim no)
-		(at 251.46 184.15 0)
+		(at 251.46 173.99 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "6fadd19d-3c43-4d9e-ad06-644ddd219275")
+		(uuid "557ee2a9-a283-4417-9888-91b77edefd60")
 	)
 	(no_connect
 		(at 276.86 53.34)
@@ -6247,7 +6247,7 @@
 		(uuid "f8bd82cf-aa9d-4971-86cb-902ffe874ed2")
 	)
 	(label "OLED_VCC_12V6"
-		(at 322.58 196.85 0)
+		(at 322.58 196.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6257,12 +6257,12 @@
 		(uuid "10f76e01-6ef8-4dd0-8ee8-daa8049b49fa")
 	)
 	(label "OLED_BST_FB"
-		(at 322.58 214.63 0)
+		(at 322.58 214.63 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "20ddb024-9fd2-4e2f-9021-f8e5ec2e2414")
 	)
@@ -6287,17 +6287,17 @@
 		(uuid "61419fa7-efac-4c3d-b7d1-c262e507c9f7")
 	)
 	(label "OLED_BST_SW"
-		(at 259.08 255.27 0)
+		(at 259.08 255.27 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6cae7609-38e0-4b03-8895-2c604f8bc04e")
 	)
 	(label "OLED_VCOMH"
-		(at 139.7 237.49 0)
+		(at 139.7 237.49 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6307,7 +6307,7 @@
 		(uuid "726d699e-df5b-450f-b268-cfb444cdc0c1")
 	)
 	(label "OLED_IREF"
-		(at 114.3 237.49 0)
+		(at 114.3 237.49 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6337,7 +6337,7 @@
 		(uuid "894d623d-4ac8-4ffe-9e94-851801d5f843")
 	)
 	(label "OLED_BST_FB"
-		(at 322.58 237.49 0)
+		(at 322.58 237.49 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6367,12 +6367,12 @@
 		(uuid "ae36a1e4-3074-4d45-996f-106b8a817bda")
 	)
 	(label "OLED_RES_N"
-		(at 190.5 255.27 0)
+		(at 190.5 255.27 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "b604aaa1-a3c9-416f-a533-dee5b44ed1ae")
 	)
@@ -6387,7 +6387,7 @@
 		(uuid "c6fde558-000b-4041-bb67-2a4165ef2a83")
 	)
 	(label "OLED_RES_N"
-		(at 215.9 237.49 0)
+		(at 215.9 237.49 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6407,7 +6407,7 @@
 		(uuid "ce46b089-a97e-4d5d-80f4-15a062c5f7b9")
 	)
 	(label "OLED_VCC_12V6"
-		(at 355.6 237.49 0)
+		(at 355.6 237.49 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6417,7 +6417,7 @@
 		(uuid "d434d743-c38a-42a7-aeba-ded73d9ad1b5")
 	)
 	(label "FP_BUZZER_N"
-		(at 368.3 48.26 0)
+		(at 368.3 48.26 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6458,12 +6458,12 @@
 	)
 	(global_label "ENC_A"
 		(shape bidirectional)
-		(at 116.84 92.71 0)
+		(at 116.84 92.71 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "229d9f12-7e64-40ef-9dd3-5d395a35fa5c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6478,12 +6478,12 @@
 	)
 	(global_label "WS2812_DIN"
 		(shape bidirectional)
-		(at 53.34 53.34 180)
+		(at 53.34 53.34 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "297dbbe9-a3ed-4226-b629-54e91372d428")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6518,7 +6518,7 @@
 	)
 	(global_label "PROG_BTN_N"
 		(shape bidirectional)
-		(at 200.66 123.19 0)
+		(at 200.66 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6558,12 +6558,12 @@
 	)
 	(global_label "BUZZER_PWM"
 		(shape bidirectional)
-		(at 53.34 50.8 180)
+		(at 53.34 50.8 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "597b2ad5-1765-4e59-92cb-f262473d2357")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6598,12 +6598,12 @@
 	)
 	(global_label "ENC_SW_N"
 		(shape bidirectional)
-		(at 172.72 92.71 0)
+		(at 172.72 92.71 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7313a758-3b85-4c94-b1be-464cfe9bedc4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6618,7 +6618,7 @@
 	)
 	(global_label "ENC_SW_N"
 		(shape bidirectional)
-		(at 172.72 123.19 0)
+		(at 172.72 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6658,7 +6658,7 @@
 	)
 	(global_label "ENC_A"
 		(shape bidirectional)
-		(at 116.84 123.19 0)
+		(at 116.84 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6718,7 +6718,7 @@
 	)
 	(global_label "ENC_B"
 		(shape bidirectional)
-		(at 144.78 123.19 0)
+		(at 144.78 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6798,12 +6798,12 @@
 	)
 	(global_label "PROG_BTN_N"
 		(shape bidirectional)
-		(at 200.66 92.71 0)
+		(at 200.66 92.71 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c81fee95-c3f5-4e4e-9e48-fa34c1086a9a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6818,12 +6818,12 @@
 	)
 	(global_label "ENC_B"
 		(shape bidirectional)
-		(at 144.78 92.71 0)
+		(at 144.78 92.71 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c978fb74-aa87-46de-ac88-b01e2b3c501a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -6898,7 +6898,7 @@
 	)
 	(global_label "OLED_SCL"
 		(shape bidirectional)
-		(at 53.34 68.58 180)
+		(at 53.34 68.58 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7504,19 +7504,19 @@
 		(dnp no)
 		(uuid "15da26a7-5a75-4f9f-8dbd-0b590bd4c21d")
 		(property "Reference" "R30"
-			(at 144.78 80.09 0)
+			(at 148.59 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 144.78 97.71 0)
+			(at 148.59 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -8094,19 +8094,19 @@
 		(dnp no)
 		(uuid "3005900b-d68e-4725-b7d0-e6ca8d4421e6")
 		(property "Reference" "R36"
-			(at 322.58 242.57 0)
+			(at 326.39 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k_1%"
-			(at 322.58 250.19 0)
+			(at 326.39 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -8160,19 +8160,19 @@
 		(dnp no)
 		(uuid "3098933d-52b7-4e36-936c-d319cf597dee")
 		(property "Reference" "C31"
-			(at 144.78 118.19 0)
+			(at 148.59 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10nF"
-			(at 144.78 135.81 0)
+			(at 148.59 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -8296,19 +8296,19 @@
 		(dnp no)
 		(uuid "342cfb19-6069-4980-83db-e6c6a650b2cb")
 		(property "Reference" "C34"
-			(at 269.24 87.71 0)
+			(at 273.05 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 269.24 105.33 0)
+			(at 273.05 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -8432,19 +8432,19 @@
 		(dnp no)
 		(uuid "370f40d9-f6f8-4bbf-80da-e8a6604146d7")
 		(property "Reference" "C38"
-			(at 215.9 242.57 0)
+			(at 219.71 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "1uF"
-			(at 215.9 250.19 0)
+			(at 219.71 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -8638,19 +8638,19 @@
 		(dnp no)
 		(uuid "42fb2cc4-e597-4fa1-92b1-5fcec53cbb8b")
 		(property "Reference" "R31"
-			(at 172.72 80.09 0)
+			(at 176.53 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 172.72 97.71 0)
+			(at 176.53 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -8710,19 +8710,19 @@
 		(dnp no)
 		(uuid "44aa174a-239e-4b88-b7af-202247ac1fe2")
 		(property "Reference" "C32"
-			(at 172.72 118.19 0)
+			(at 176.53 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10nF"
-			(at 172.72 135.81 0)
+			(at 176.53 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -9128,19 +9128,19 @@
 		(dnp no)
 		(uuid "5fe1d14f-577e-4e40-a851-2aa92cf7ab52")
 		(property "Reference" "C39"
-			(at 355.6 242.57 0)
+			(at 359.41 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10uF_25V"
-			(at 355.6 250.19 0)
+			(at 359.41 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -9398,19 +9398,19 @@
 		(dnp no)
 		(uuid "6b5a20e0-8932-4325-a1be-2cb236c6e87b")
 		(property "Reference" "R29"
-			(at 116.84 80.09 0)
+			(at 120.65 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 116.84 97.71 0)
+			(at 120.65 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -9470,19 +9470,19 @@
 		(dnp no)
 		(uuid "6bf4ad8a-60f3-4f42-ae6e-aec6531c38a1")
 		(property "Reference" "C30"
-			(at 116.84 118.19 0)
+			(at 120.65 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10nF"
-			(at 116.84 135.81 0)
+			(at 120.65 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -9542,19 +9542,19 @@
 		(dnp no)
 		(uuid "6c4e8e9e-48a5-4a68-aa16-a1316881645b")
 		(property "Reference" "U19"
-			(at 281.94 201.93 0)
+			(at 276.86 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "MT3608"
-			(at 281.94 209.55 0)
+			(at 276.86 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
@@ -9882,19 +9882,19 @@
 		(dnp no)
 		(uuid "7bb8190a-fa92-4b89-b278-c5848f21de47")
 		(property "Reference" "C37"
-			(at 165.1 242.57 0)
+			(at 168.91 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 165.1 250.19 0)
+			(at 168.91 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -10140,19 +10140,19 @@
 		(dnp no)
 		(uuid "8b14c718-52a3-47a6-93f4-f55ee5d8f580")
 		(property "Reference" "R33"
-			(at 322.58 201.93 0)
+			(at 326.39 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "200k_1%"
-			(at 322.58 209.55 0)
+			(at 326.39 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -10489,19 +10489,19 @@
 		(dnp no)
 		(uuid "939b9dcf-b202-472e-a979-1a41d0b6e308")
 		(property "Reference" "Q7"
-			(at 365.76 44.45 0)
+			(at 370.713 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "2N7002"
-			(at 365.76 62.23 0)
+			(at 370.713 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -10564,19 +10564,19 @@
 		(dnp no)
 		(uuid "99c5b6ea-4f0e-48e5-9fc9-e5d3e0932c8b")
 		(property "Reference" "R34"
-			(at 114.3 242.57 0)
+			(at 118.11 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "910k"
-			(at 114.3 250.19 0)
+			(at 118.11 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -10892,19 +10892,19 @@
 		(dnp no)
 		(uuid "a5330133-633a-42fa-8fa6-2f8b81be918e")
 		(property "Reference" "C33"
-			(at 200.66 118.19 0)
+			(at 204.47 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10nF"
-			(at 200.66 135.81 0)
+			(at 204.47 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -11092,19 +11092,19 @@
 		(dnp no)
 		(uuid "a953e750-318d-44cc-b821-9924eb4ba732")
 		(property "Reference" "L3"
-			(at 259.08 242.57 0)
+			(at 262.89 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "22uH"
-			(at 259.08 250.19 0)
+			(at 262.89 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
@@ -11158,19 +11158,19 @@
 		(dnp no)
 		(uuid "b13bf900-7939-4d70-937e-983947f2cfc8")
 		(property "Reference" "R35"
-			(at 190.5 242.57 0)
+			(at 194.31 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 190.5 250.19 0)
+			(at 194.31 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -11843,19 +11843,19 @@
 		(dnp no)
 		(uuid "c725ad29-07fd-4510-a858-ee587de01bad")
 		(property "Reference" "C36"
-			(at 139.7 242.57 0)
+			(at 143.51 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "4.7uF_25V"
-			(at 139.7 250.19 0)
+			(at 143.51 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
@@ -12177,19 +12177,19 @@
 		(dnp no)
 		(uuid "db98a48e-e95b-4da4-988e-7108f795d20a")
 		(property "Reference" "C35"
-			(at 355.6 201.93 0)
+			(at 359.41 204.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10uF"
-			(at 355.6 209.55 0)
+			(at 359.41 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -12635,19 +12635,19 @@
 		(dnp no)
 		(uuid "f6e13ff3-abe2-499a-9ea3-4ce597356c06")
 		(property "Reference" "R32"
-			(at 200.66 80.09 0)
+			(at 204.47 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 200.66 97.71 0)
+			(at 204.47 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"

@@ -2880,46 +2880,46 @@
 		(end 215.9 129.54)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "37b4721c-365e-4cf9-8186-36cf1e7e7b81")
+		(uuid "80fa4888-19e1-45a2-9152-5ddd1c6fa676")
 	)
 	(text "12V HV BOOST CONVERTER (MT3608)"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "9606842b-2e92-4d4e-9a94-34f1c4f7cc7f")
+		(uuid "cb371a06-ded4-408b-b4d7-4e5ba5882e71")
 	)
 	(rectangle
-		(start 248.92 40.64)
+		(start 246.38 38.1)
 		(end 391.16 129.54)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "c2834bea-d5a2-4b81-856c-7ff8de5f77f5")
+		(uuid "89fc8ff8-0e76-4a7b-9e0b-03c838e677d6")
 	)
 	(text "12V HIGH-SIDE GATE & SENSE"
 		(exclude_from_sim no)
-		(at 251.46 39.37 0)
+		(at 248.92 36.83 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "2cbbfd1e-6517-4518-a816-7c0e1923c90d")
+		(uuid "ce102319-b65c-4aa6-a9bf-5eea02e5928f")
 	)
 	(rectangle
 		(start 30.48 167.64)
-		(end 335.28 226.06)
+		(end 335.28 228.6)
 		(stroke (width 0.254) (type dash) (color 0 90 190 1))
 		(fill (type none))
-		(uuid "ce27eefa-67a5-4740-9168-d6f90f4034a8")
+		(uuid "1f80354e-f0c8-4bac-94d0-c4cec82b95d4")
 	)
 	(text "UPDI 12V HV PULSE SWITCH (DG419DY)"
 		(exclude_from_sim no)
 		(at 33.02 166.37 0)
 		(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
-		(uuid "c2930c76-619f-4976-a0e6-53eaace237a2")
+		(uuid "2311bf27-4035-4f2f-9c85-2b806543ebc7")
 	)
 	(no_connect
 		(at 68.58 60.96)
 		(uuid "bbb443ed-b285-4b19-80fc-b5df56e5a630")
 	)
 	(label "HV_SW_OUT"
-		(at 271.78 55.88 0)
+		(at 271.78 55.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2959,42 +2959,42 @@
 		(uuid "1ef37b30-b714-4305-9b48-f84ad25a4701")
 	)
 	(label "BOOST_SW"
-		(at 124.46 64.77 0)
+		(at 124.46 64.77 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 		(uuid "63b5a1ac-47ff-4b3f-b930-a58d23204637")
 	)
 	(label "BOOST_FB"
-		(at 99.06 105.41 0)
+		(at 99.06 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "678f5384-1f8a-4a6a-8ab2-dfb13fe22b2e")
 	)
 	(label "HV_PMOS_G"
-		(at 284.48 201.93 0)
+		(at 284.48 201.93 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 		(uuid "6f873ee0-254a-402e-bae6-e78d12f002e2")
 	)
 	(label "HV_PULSE_LIMITED"
-		(at 208.28 201.93 0)
+		(at 208.28 201.93 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 		(uuid "78805b57-6b95-49f4-9eb7-079d2c3d5d4d")
 	)
@@ -3019,7 +3019,7 @@
 		(uuid "a9eb0555-4710-435b-9929-cb434f7c8f84")
 	)
 	(label "HV_PMOS_G"
-		(at 325.12 55.88 0)
+		(at 325.12 55.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3029,28 +3029,28 @@
 		(uuid "c71407e9-c8f7-4572-ae06-18d0be909d34")
 	)
 	(label "BOOST_FB"
-		(at 63.5 113.03 0)
+		(at 63.5 113.03 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 		(uuid "c722ad57-bfee-4e69-92f9-3c63131d5b72")
 	)
 	(label "HV_SW_OUT"
-		(at 208.28 194.31 0)
+		(at 208.28 194.31 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "cbe4fbe3-577f-4415-8ce6-7eb2b217849a")
 	)
 	(global_label "HV_12V_SENSE"
 		(shape bidirectional)
-		(at 350.52 105.41 0)
+		(at 350.52 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3070,12 +3070,12 @@
 	)
 	(global_label "VREF_SENSE"
 		(shape bidirectional)
-		(at 259.08 113.03 0)
+		(at 259.08 113.03 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2f0502a6-57f4-4bc3-98fa-2ed483376c96")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3110,7 +3110,7 @@
 	)
 	(global_label "TGT_VREF"
 		(shape bidirectional)
-		(at 259.08 105.41 0)
+		(at 259.08 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3130,12 +3130,12 @@
 	)
 	(global_label "HV_PULSE_EN"
 		(shape bidirectional)
-		(at 76.2 205.74 0)
+		(at 76.2 205.74 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6bc39b8e-4007-4204-aa64-13dafc190cd6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3170,7 +3170,7 @@
 	)
 	(global_label "HV_BOOST_EN"
 		(shape bidirectional)
-		(at 134.62 105.41 0)
+		(at 134.62 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3210,7 +3210,7 @@
 	)
 	(global_label "VREF_SENSE"
 		(shape bidirectional)
-		(at 289.56 105.41 0)
+		(at 289.56 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3230,7 +3230,7 @@
 	)
 	(global_label "HV_PULSE_EN"
 		(shape bidirectional)
-		(at 246.38 194.31 0)
+		(at 246.38 194.31 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3250,7 +3250,7 @@
 	)
 	(global_label "VREF_SENSE"
 		(shape bidirectional)
-		(at 381 105.41 0)
+		(at 381 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3270,12 +3270,12 @@
 	)
 	(global_label "HV_12V_SENSE"
 		(shape bidirectional)
-		(at 320.04 113.03 0)
+		(at 320.04 113.03 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c18d3b6d-22b1-43db-819c-faed9c4ed139")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -3310,7 +3310,7 @@
 	)
 	(global_label "HV_12V_SENSE"
 		(shape bidirectional)
-		(at 322.58 194.31 0)
+		(at 322.58 194.31 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3338,19 +3338,19 @@
 		(dnp no)
 		(uuid "00f217d2-a652-4ba1-9e68-deba6485628d")
 		(property "Reference" "R11"
-			(at 289.56 100.41 0)
+			(at 293.37 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100k"
-			(at 289.56 118.03 0)
+			(at 293.37 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3410,19 +3410,19 @@
 		(dnp no)
 		(uuid "019fce38-e181-4c13-86c8-efe406a2d61b")
 		(property "Reference" "C27"
-			(at 322.58 189.31 0)
+			(at 326.39 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 322.58 206.93 0)
+			(at 326.39 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3622,19 +3622,19 @@
 		(dnp no)
 		(uuid "10fed031-0c73-4db5-b2c2-005d9d3f8c5a")
 		(property "Reference" "R13"
-			(at 99.06 100.41 0)
+			(at 102.87 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 99.06 118.03 0)
+			(at 102.87 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3694,19 +3694,19 @@
 		(dnp no)
 		(uuid "12b389a8-206a-4434-b6b2-3926e6e8c79a")
 		(property "Reference" "C24"
-			(at 381 100.41 0)
+			(at 384.81 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 381 118.03 0)
+			(at 384.81 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3836,19 +3836,19 @@
 		(dnp no)
 		(uuid "28250e5a-ce24-4e3a-b3ae-809cc2e2013a")
 		(property "Reference" "U10"
-			(at 63.5 50.84 0)
+			(at 58.42 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "MT3608"
-			(at 63.5 71.08 0)
+			(at 58.42 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
@@ -3920,19 +3920,19 @@
 		(dnp no)
 		(uuid "2f78dd44-b810-4ed4-bdf1-5ae9efb45513")
 		(property "Reference" "C25"
-			(at 170.18 100.41 0)
+			(at 173.99 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10uF"
-			(at 170.18 118.03 0)
+			(at 173.99 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3992,19 +3992,19 @@
 		(dnp no)
 		(uuid "381fe26a-c559-40f1-9d42-9dbb013026c6")
 		(property "Reference" "R15"
-			(at 320.04 100.41 0)
+			(at 323.85 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100k"
-			(at 320.04 118.03 0)
+			(at 323.85 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4064,19 +4064,19 @@
 		(dnp no)
 		(uuid "425310a5-b9e8-4137-8ce6-a88055d435d1")
 		(property "Reference" "R18"
-			(at 246.38 189.31 0)
+			(at 250.19 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 246.38 206.93 0)
+			(at 250.19 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4136,19 +4136,19 @@
 		(dnp no)
 		(uuid "44a98609-d503-4c2c-84a7-9ed799d3b883")
 		(property "Reference" "U11"
-			(at 76.2 181.61 0)
+			(at 71.12 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "DG419DY-T1-E3"
-			(at 76.2 214.63 0)
+			(at 71.12 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -4368,7 +4368,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b6e3f76-953a-494b-bc16-c560e63f3d46")
 		(property "Reference" "U11"
-			(at 149.86 196.85 0)
+			(at 137.16 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4377,7 +4377,7 @@
 			)
 		)
 		(property "Value" "DG419DY-T1-E3"
-			(at 149.86 199.39 0)
+			(at 137.16 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5089,19 +5089,19 @@
 		(dnp no)
 		(uuid "8da78c9c-a2a4-469e-87ac-99e848bf72dd")
 		(property "Reference" "L2"
-			(at 124.46 52.15 0)
+			(at 128.27 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "22uH"
-			(at 124.46 69.77 0)
+			(at 128.27 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
@@ -5231,19 +5231,19 @@
 		(dnp no)
 		(uuid "9bbb7cea-4894-4410-a248-15b826947d3a")
 		(property "Reference" "R10"
-			(at 259.08 100.41 0)
+			(at 262.89 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "100k"
-			(at 259.08 118.03 0)
+			(at 262.89 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5583,19 +5583,19 @@
 		(dnp no)
 		(uuid "b6accb57-67c4-4d51-a064-c03f70f47c3c")
 		(property "Reference" "R14"
-			(at 134.62 100.41 0)
+			(at 138.43 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 134.62 118.03 0)
+			(at 138.43 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5655,19 +5655,19 @@
 		(dnp no)
 		(uuid "bc808da0-e7f1-46d1-a58a-66bec2dc865b")
 		(property "Reference" "R16"
-			(at 350.52 100.41 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "22k"
-			(at 350.52 118.03 0)
+			(at 354.33 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5727,19 +5727,19 @@
 		(dnp no)
 		(uuid "be6f09cd-0986-46bc-b1c2-feef44456768")
 		(property "Reference" "Q1"
-			(at 269.24 52.07 0)
+			(at 274.193 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 269.24 69.85 0)
+			(at 274.193 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -5872,19 +5872,19 @@
 		(dnp no)
 		(uuid "bfc0f8f4-5ea2-446a-891d-eaee2ac41506")
 		(property "Reference" "R17"
-			(at 208.28 189.31 0)
+			(at 212.09 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "150R"
-			(at 208.28 206.93 0)
+			(at 212.09 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5944,19 +5944,19 @@
 		(dnp no)
 		(uuid "c240fbb0-23ab-4227-8038-bf35c8004a1d")
 		(property "Reference" "R12"
-			(at 63.5 100.41 0)
+			(at 67.31 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "191k"
-			(at 63.5 118.03 0)
+			(at 67.31 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -6086,19 +6086,19 @@
 		(dnp no)
 		(uuid "d114b21d-e468-4e6d-b3cb-31a4d7296583")
 		(property "Reference" "Q2"
-			(at 322.58 52.07 0)
+			(at 327.533 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "2N7002"
-			(at 322.58 69.85 0)
+			(at 327.533 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -6231,19 +6231,19 @@
 		(dnp no)
 		(uuid "e1346df4-06c5-4eaa-82ed-9c582bf69c23")
 		(property "Reference" "R19"
-			(at 284.48 189.31 0)
+			(at 288.29 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 284.48 206.93 0)
+			(at 288.29 199.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -6653,19 +6653,19 @@
 		(dnp no)
 		(uuid "fe11c4db-1004-47e0-9ad4-21c05783908d")
 		(property "Reference" "C26"
-			(at 203.2 100.41 0)
+			(at 207.01 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Value" "10uF_25V"
-			(at 203.2 118.03 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
+				) (justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
