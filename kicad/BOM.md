@@ -1,15 +1,15 @@
 # Universal Programmer — Verified Bill of Materials (BOM)
 
-All three processor-named KiCad 9 projects pass ERC with **0 errors** and use official KiCad 9 manufacturer footprints (0 missing footprints; PCBs left **unrouted** for component review & manual routing):
-- [universal_programmer_stm32f405rg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f405rg/universal_programmer_stm32f405rg.kicad_sch) — `STM32F405RGT6` (LQFP64, 1 MB Flash, 192 KB RAM)
-- [universal_programmer_stm32f407vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f407vg/universal_programmer_stm32f407vg.kicad_sch) — `STM32F407VGT6` (LQFP100, 1 MB Flash, 192 KB RAM)
-- [universal_programmer_stm32f429vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429vg/universal_programmer_stm32f429vg.kicad_sch) — `STM32F429VGT6` (LQFP100, 1 MB Flash, 256 KB RAM)
+Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverage**, and use genuine KiCad 9 manufacturer footprints (PCBs left **unrouted** for manual layout):
+- [universal_programmer_stm32f429zi.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429zi/universal_programmer_stm32f429zi.kicad_sch) — `STM32F429ZIT6` (LQFP144, 2 MB Flash, 256 KB internal RAM) + **`IS61WV5128FBLL-10BLI`** (512 KB parallel FMC SRAM, 7-sheet hierarchy)
+- [universal_programmer_stm32f429vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429vg/universal_programmer_stm32f429vg.kicad_sch) — `STM32F429VGT6` (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet hierarchy)
 
 ## Key ICs, Connectors & Electromechanical Parts
 
 | Ref | Qty | Value / MPN | Manufacturer | KiCad 9 Footprint | Notes / Verification |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `U1` | 1 | `STM32F405RGT6` *(405rg)* / `STM32F407VGT6` *(407vg)* / `STM32F429VGT6` *(429vg)* | STMicroelectronics | `LQFP-64_10x10mm_P0.5mm` *(405rg)* / `LQFP-100_14x14mm_P0.5mm` *(407vg / 429vg)* | All 1 MB Flash; identical active port/pin mapping (`PA..PD`, `PH`) |
+| `U1` | 1 | `STM32F429ZIT6` *(429zi)* / `STM32F429VGT6` *(429vg)* | STMicroelectronics | `LQFP-144_20x20mm_P0.5mm` *(429zi)* / `LQFP-100_14x14mm_P0.5mm` *(429vg)* | Identical active peripheral pinout; `429zi` adds 30-pin FMC parallel SRAM bus (`PF0..5, PF12..15, PG0..5, PD0..1, PD4..5, PD7, PD11..15, PE7..10`) |
+| `U12` *(429zi)* | 1 | `IS61WV5128FBLL-10BLI` | ISSI | `Package_BGA:Alliance_TFBGA-36_6x8mm_Layout6x8_P0.75mm` | 512K×8 (512 KB) 10 ns 3.3 V parallel async SRAM on FMC Bank 1 (`0x60000000`, 36-ball mini-BGA 6×8 mm, 0.75 mm pitch) |
 | `U2` | 1 | `USBLC6-2SC6` | STMicroelectronics | `Package_TO_SOT_SMD:SOT-23-6` | USB 2.0 ESD protection |
 | `U3` | 1 | `AP2112K-3.3TRG1` | Diodes Inc. | `Package_TO_SOT_SMD:SOT-23-5` | 600 mA 3.3 V LDO |
 | `U5`–`U10` | 6 | `SN74LXC1T45DBVR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 1.1 V–5.5 V dual-supply level shifters (SWD/JTAG/UPDI/SPI/I²C) |
@@ -25,12 +25,12 @@ All three processor-named KiCad 9 projects pass ERC with **0 errors** and use of
 | `F1` | 1 | `500mA` PTC Polyfuse | Littelfuse / Bourns | `Fuse:Fuse_1206_3216Metric` | USB VBUS overcurrent protection |
 | `J1` | 1 | `USB4105-GF-A` | GCT | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | 16-pin USB-C 2.0 receptacle |
 | `J2` | 1 | `1x5_STM32_SWD_P2.54mm` (1×5 2.54 mm) | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical` | Probe internal SWD flash header (Nucleo CN4: `+3V3`, `SWCLK`, `GND`, `SWDIO`, `NRST`) |
-| `J3` | 1 | `DM3AT-SF-PEJM5` | Hirose | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | Push-push microSD slot with card-detect |
-| `J4` | 1 | 1×4 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | 2.42" 128×64 I²C OLED header (Break-Away Front Panel) |
+| `J3` | 1 | `104031-0811` | Molex | `Connector_Card:microSD_HC_Molex_104031-0811` | Push-pull microSD slot with card-detect (`11.95 × 11.40 × 1.42 mm`) |
+| `J8` *(429zi)* / `H1` | 1 | `TE 2-1734839-4` (24-pin 0.5 mm FPC) + `OLED_2.42in_SSD1309_Bezel_Mount` | TE Connectivity / Generic | `Connector_FFC-FPC:TE_2-1734839-4_1x24-1MP_P0.5mm_Horizontal` (`B.Cu`) + `oled_242:OLED_2.42in_SSD1309_Bezel_Mount` (`F.Cu`) | Bare 2.42" `GME12864-103` SSD1309 OLED (I²C `0x3C`) mounted directly on break-away front panel with 4× twist-lock slots, `20.0 × 2.5 mm` `Edge.Cuts` ribbon slot, and rear `U19` (`MT3608` + `L3` 22 µH + `D3` `SS14`, 12.6 V panel boost) + RC `RES#` |
 | `J5` | 1 | 2×5 1.27 mm ARM Header | Samtec / Amphenol | `Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD` | Standard 10-pin ARM Cortex SWD/JTAG/SPI/I²C |
 | `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
 | `J7` | 1 | 1×8 2.54 mm Header *(Optional)* | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical` | Optional ESP32 / STM Wi-Fi daughterboard header (`+5V`, `+3V3`, `GND`, `USART1`, `EN`, `IO0`, `RTS`) |
-| `J8`, `J9` | 2 | `TE 1-84952-0` (10-pin 1.0 mm FFC) | TE Connectivity | `Connector_FFC-FPC:TE_1-84952-0_1x10-1MP_P1.0mm_Horizontal` | 10-pin 1.0 mm FFC interconnect between Mainboard (`J8`) and Break-Away Front Panel (`J9`, pure `+3V3`) |
+| `J5`, `J9` *(429zi)* / `J8`, `J9` *(429vg)* | 2 | `TE 1-84952-0` (10-pin 1.0 mm FFC) | TE Connectivity | `Connector_FFC-FPC:TE_1-84952-0_1x10-1MP_P1.0mm_Horizontal` | 10-pin 1.0 mm FFC interconnect between Mainboard and Break-Away Front Panel (`J9` reversed `1 ↔ 10` for straight V-score traces & Type-A FFC cable) |
 | `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (Front Panel, menu navigate & select only) |
 | `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button (Front Panel) |
 | `SW3`, `SW4` | 2 | `RS-282G05A3` (SMD) | C&K | `Button_Switch_SMD:SW_SPST_CK_RS282G05A3` | On-board `RST` (`MCU_NRST`) and `BOOT0` (`MCU_BOOT0`) buttons (Mainboard) |

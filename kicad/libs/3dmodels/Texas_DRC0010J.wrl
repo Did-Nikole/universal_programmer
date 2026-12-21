@@ -1,0 +1,35 @@
+#VRML V2.0 utf8
+# Generated for Universal Programmer (OpenApptNZ)
+Transform {
+  translation 0.0000 0.0000 0.1772
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          ambientIntensity 0.25
+          diffuseColor 0.140 0.140 0.150
+          specularColor 0.180 0.180 0.180
+          shininess 0.30
+        }
+      }
+      geometry Box { size 1.1811 1.1811 0.3543 }
+    }
+  ]
+}
+Transform {
+  translation -0.3937 0.3937 0.3583
+  rotation 1 0 0 1.5708
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          ambientIntensity 0.35
+          diffuseColor 0.900 0.900 0.880
+          specularColor 0.200 0.200 0.200
+          shininess 0.50
+        }
+      }
+      geometry Cylinder { radius 0.0866 height 0.0157 }
+    }
+  ]
+}

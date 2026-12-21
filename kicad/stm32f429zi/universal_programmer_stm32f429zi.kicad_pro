@@ -437,7 +437,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "unit_value_mismatch": "error",
@@ -450,7 +450,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "universal_programmer_stm32f429vg.kicad_pro",
+    "filename": "universal_programmer_stm32f429zi.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -610,28 +610,32 @@
   },
   "sheets": [
     [
-      "11111111-2222-4333-8444-555555555555",
+      "c1cb2af8-57a8-4e9b-85b5-063dde51ece6",
       "Root"
     ],
     [
-      "33333333-1111-4000-8000-000000000001",
-      "Power & USB (incl. DNP DUT Supply)"
+      "7fa74a8d-6bab-4862-99ef-b461145fabd6",
+      "Power & USB-C"
     ],
     [
-      "33333333-1111-4000-8000-000000000002",
-      "12V HV UPDI Boost & ADC Sense"
+      "db506edc-7e27-4394-a04c-2023507e0b7a",
+      "STM32F429ZI & Storage"
     ],
     [
-      "33333333-1111-4000-8000-000000000003",
-      "STM32F429VG, Storage, Wi-Fi & FFC"
+      "13bbe08d-5fc3-48c3-8c0b-fd49456418a0",
+      "HV Boost & DUT Supply"
     ],
     [
-      "33333333-1111-4000-8000-000000000004",
-      "Target Level Shifters & Headers"
+      "73b4036a-988c-4284-a88b-c44c7a8bdf47",
+      "FMC 512KB Parallel SRAM"
     ],
     [
-      "33333333-1111-4000-8000-000000000005",
-      "Break-Away Front Panel (10p FFC)"
+      "2500c8a3-31f5-4f28-9831-938cad2f83fd",
+      "Target I/O & Headers"
+    ],
+    [
+      "90f630c4-8332-4965-ab22-d375f31d16a8",
+      "Break-Away Front Panel"
     ]
   ],
   "text_variables": {}
