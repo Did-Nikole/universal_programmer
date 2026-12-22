@@ -3261,6 +3261,379 @@
 			)
 			(embedded_fonts no)
 		)
+	
+(symbol "Connector:Barrel_Jack_Switch"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Barrel_Jack_Switch"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 1.27 -1.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 1.27 -1.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "DC Barrel Jack with an internal switch"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "DC power barrel jack connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "BarrelJack*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_0_1"
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -2.54) (xy -2.54 -2.54) (xy -1.27 -1.27) (xy 0 -2.54) (xy 2.54 -2.54) (xy 5.08 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.302 1.905)
+				(mid -3.9343 2.54)
+				(end -3.302 3.175)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -2.286) (xy 1.905 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.683 3.175)
+				(end -3.302 1.905)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 1.27 0) (xy 1.27 -2.286) (xy 0.635 -1.651)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Barrel_Jack_Switch_1_1"
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(rectangle
 		(start 40.64 152.4)
@@ -4517,70 +4890,6 @@
 			(project ""
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 152.4 90.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "243587a0-12c5-47ef-a23d-98f1839e5c96")
-		(property "Reference" "#PWR020"
-			(at 152.4 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 152.4 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4fff28d-c3ab-4532-9246-d9cb557e3e8d")
-		)
-		(instances
-			(project ""
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -7722,4 +8031,116 @@
 			)
 		)
 	)
+	(label "VBUS_FUSED" (at 152.4 90.17 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c36bff47-c7eb-49cb-b901-6d72e7d02b22"))
+	(symbol (lib_id "Connector:Barrel_Jack_Switch") (at 228.6 124.46 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "7e50415b-5ae6-4802-b8da-a067d57a4918")
+	(property "Reference" "J10" (at 223.52 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Value" "DC_IN_5V_3A" (at 223.52 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal" (at 228.6 124.46 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "~" (at 228.6 124.46 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "f485fb6b-7a2f-4d43-9293-4d08933c5a5b"))
+	(pin "2" (uuid "73db0381-a2e9-4bf7-bfbf-5dcc8864152f"))
+	(pin "3" (uuid "bab33081-3dfc-42cb-a4d7-370c5ed572c6"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "J10") (unit 1))))
+)
+	(symbol (lib_id "Device:C") (at 254 132.08 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "23273e03-4596-47c3-9297-b8704d079540")
+	(property "Reference" "C40" (at 257.81 130.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Value" "10uF" (at 257.81 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 254 132.08 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "~" (at 254 132.08 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "0d45273f-6068-4847-be8a-4a958973bc20"))
+	(pin "2" (uuid "5cf2ca08-174c-4c7d-bb12-2d8e5478dab1"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "C40") (unit 1))))
+)
+	(symbol (lib_id "Device:D_Schottky") (at 276.86 121.92 180) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "f3a200a8-9ece-4914-afac-5f250c9090ff")
+	(property "Reference" "D4" (at 273.05 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Value" "SS34" (at 273.05 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Footprint" "Diode_SMD:D_SMB" (at 276.86 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "~" (at 276.86 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "91f12bc0-ed85-4820-9193-db6c6f18f873"))
+	(pin "2" (uuid "09b3850f-a02c-4608-a711-7e51e4b57fed"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "D4") (unit 1))))
+)
+	(wire (pts (xy 236.22 121.92) (xy 254 121.92)) (stroke (width 0) (type default)) (uuid "a46fd055-7d20-4724-9f51-cadf8a1c6831"))
+	(wire (pts (xy 254 121.92) (xy 273.05 121.92)) (stroke (width 0) (type default)) (uuid "539f9087-fe1c-4405-845f-1ead270312f7"))
+	(label "DC_IN_5V" (at 238.76 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "de471e14-2329-496b-81c8-11538cea39ec"))
+	(junction (at 254 121.92) (diameter 0) (color 0 0 0 0) (uuid "4f16b3db-ae5f-4905-b33b-fd907996cc4f"))
+	(wire (pts (xy 254 121.92) (xy 254 128.27)) (stroke (width 0) (type default)) (uuid "2d4475d3-b6f7-40ee-8afb-267a226d4e93"))
+	(wire (pts (xy 254 135.89) (xy 254 138.43)) (stroke (width 0) (type default)) (uuid "03bc170b-2424-413a-b111-4f2191b9f43d"))
+	(symbol (lib_id "power:GND") (at 254 138.43 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "b3e60b65-3241-4f10-9c1c-015d2bc26ffc")
+	(property "Reference" "#PWR0951" (at 254 136.43 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Value" "GND" (at 254 140.43 0) (effects (font (size 1.27 1.27))))
+	(property "Footprint" "" (at 254 138.43 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "" (at 254 138.43 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "431e07bd-cc89-4853-a0c3-f715e62ebb43"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR0951") (unit 1))))
+)
+	(wire (pts (xy 236.22 127) (xy 241.3 127)) (stroke (width 0) (type default)) (uuid "fc5317df-a7c1-40ba-ba03-22fe9fbd9c96"))
+	(wire (pts (xy 241.3 127) (xy 241.3 132.08)) (stroke (width 0) (type default)) (uuid "8c6d5774-6587-4267-9708-2c61136ec506"))
+	(symbol (lib_id "power:GND") (at 241.3 132.08 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "6a1193de-f529-4cca-99a5-f0a24cf8a830")
+	(property "Reference" "#PWR0952" (at 241.3 130.08 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Value" "GND" (at 241.3 134.08 0) (effects (font (size 1.27 1.27))))
+	(property "Footprint" "" (at 241.3 132.08 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "" (at 241.3 132.08 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "936b6024-d516-4701-85ef-f35114468cf6"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR0952") (unit 1))))
+)
+	(no_connect (at 236.22 124.46) (uuid "668d0a71-7a7f-4d3a-b316-e8bd5aa53e7f"))
+	(wire (pts (xy 280.67 121.92) (xy 287.02 121.92)) (stroke (width 0) (type default)) (uuid "92eb0340-b680-46e8-8623-f9de6d6b9210"))
+	(symbol (lib_id "power:+5V") (at 287.02 121.92 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "5e4e8359-22b8-4c9a-9f8f-1ff7cdb1e6eb")
+	(property "Reference" "#PWR0953" (at 287.02 119.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Value" "+5V" (at 287.02 123.92 0) (effects (font (size 1.27 1.27))))
+	(property "Footprint" "" (at 287.02 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "" (at 287.02 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "48435720-e2d5-43b6-8b06-9c7a70b004b7"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR0953") (unit 1))))
+)
+	(symbol (lib_id "Device:D_Schottky") (at 332.74 121.92 180) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "2d15b6ae-d1d3-4653-a61b-55e32f261528")
+	(property "Reference" "D5" (at 328.93 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Value" "SS34" (at 328.93 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+	(property "Footprint" "Diode_SMD:D_SMB" (at 332.74 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "~" (at 332.74 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "8a1e281f-fa2b-40ff-a07f-9cad1db04d3a"))
+	(pin "2" (uuid "766b81fc-e179-4176-9cd7-bb7b4f83aa40"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "D5") (unit 1))))
+)
+	(wire (pts (xy 328.93 121.92) (xy 322.58 121.92)) (stroke (width 0) (type default)) (uuid "678678cc-8d42-42d4-aadf-14224286d2b1"))
+	(label "VBUS_FUSED" (at 322.58 121.92 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7e5c3eb8-ea5d-496a-a29b-630cc365c0ce"))
+	(wire (pts (xy 336.55 121.92) (xy 342.9 121.92)) (stroke (width 0) (type default)) (uuid "d43b9cba-ccb0-497b-ad08-45005295abf0"))
+	(symbol (lib_id "power:+5V") (at 342.9 121.92 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+	(uuid "7304285d-16d1-45b2-ad12-4ace091a6abe")
+	(property "Reference" "#PWR0954" (at 342.9 119.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Value" "+5V" (at 342.9 123.92 0) (effects (font (size 1.27 1.27))))
+	(property "Footprint" "" (at 342.9 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(property "Datasheet" "" (at 342.9 121.92 0) (effects (font (size 1.27 1.27)) hide))
+	(pin "1" (uuid "69927a89-3c51-4b4c-b267-c470a8be7cb5"))
+	(instances (project "" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR0954") (unit 1))))
+)
+	(rectangle
+	(start 213.36 106.68)
+	(end 355.6 144.78)
+	(stroke (width 0.254) (type dash) (color 0 90 190 1))
+	(fill (type none))
+	(uuid "9dfd04bf-d8e3-4ac5-9e5b-fa94efb3e77c")
+)
+	(text "5V 3A BARREL JACK (5.5x2.1mm) & POWER OR-ING"
+	(exclude_from_sim no)
+	(at 215.9 105.41 0)
+	(effects (font (size 2.0 2.0) bold (color 0 90 190 1)) (justify left bottom))
+	(uuid "7214094f-806e-4954-8372-87c4dd527ae4")
+)
 )

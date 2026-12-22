@@ -21,6 +21,7 @@ Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverag
 | `Q3,Q6,Q7` | 3 | `AO3401A` | Alpha & Omega | `Package_TO_SOT_SMD:SOT-23` | -30 V P-MOSFET (12 V high-side switch + `Q6`/`Q7` switchable I²C `SCL`/`SDA` pull-up FETs) |
 | `D1` | 1 | `WS2812B` | Worldsemi | `LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm` | Powered directly from `+3V3`, driven from `PB12` via `R15` (330 Ω) — no level shifter needed |
 | `D2` | 1 | `SS14` | onsemi / Vishay | `Diode_SMD:D_SMA` | 40 V 1 A Schottky boost rectifier |
+| `D4,D5` *(429zi)* | 2 | `SS34` | onsemi / Vishay | `Diode_SMD:D_SMB` | 40 V 3 A Schottky OR-ing diodes (prevent USB-C ↔ 5 V barrel jack back-feed + reverse-polarity protection) |
 | `L1` | 1 | `22uH` (≥1 A, shielded) | TDK / Murata / Coilcraft | `Inductor_SMD:L_1210_3225Metric` | Boost inductor for `MT3608` |
 | `F1` | 1 | `500mA` PTC Polyfuse | Littelfuse / Bourns | `Fuse:Fuse_1206_3216Metric` | USB VBUS overcurrent protection |
 | `J1` | 1 | `USB4105-GF-A` | GCT | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | 16-pin USB-C 2.0 receptacle |
@@ -31,6 +32,7 @@ Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverag
 | `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
 | `J7` | 1 | 1×8 2.54 mm Header *(Optional)* | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical` | Optional ESP32 / STM Wi-Fi daughterboard header (`+5V`, `+3V3`, `GND`, `USART1`, `EN`, `IO0`, `RTS`) |
 | `J5`, `J9` *(429zi)* / `J8`, `J9` *(429vg)* | 2 | `TE 1-84952-0` (10-pin 1.0 mm FFC) | TE Connectivity | `Connector_FFC-FPC:TE_1-84952-0_1x10-1MP_P1.0mm_Horizontal` | 10-pin 1.0 mm FFC interconnect between Mainboard and Break-Away Front Panel (`J9` reversed `1 ↔ 10` for straight V-score traces & Type-A FFC cable) |
+| `J10` *(429zi)* | 1 | `DC-005` / `PJ-102AH` (`5.5×2.1 mm`, center-positive, 5 V / 3 A) | CUI / Generic | `Connector_BarrelJack:BarrelJack_Horizontal` | External 5 V / 3 A DC barrel power jack (standard 5.5×2.1 mm plug-pack size; compatible with 5.5×2.5 mm DC-005) |
 | `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (Front Panel, menu navigate & select only) |
 | `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button (Front Panel) |
 | `SW3`, `SW4` | 2 | `RS-282G05A3` (SMD) | C&K | `Button_Switch_SMD:SW_SPST_CK_RS282G05A3` | On-board `RST` (`MCU_NRST`) and `BOOT0` (`MCU_BOOT0`) buttons (Mainboard) |
