@@ -15,7 +15,7 @@ Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverag
 | `U5`–`U10` | 6 | `SN74LXC1T45DBVR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 1.1 V–5.5 V dual-supply level shifters (SWD/JTAG/UPDI/SPI/I²C) |
 | `U11` | 1 | `MT3608` | Aerosemi | `Package_TO_SOT_SMD:SOT-23-6` | 5 V → 12.06 V boost (`R22=191k`, `R23=10k`) |
 | `U12` | 1 | **`DG419DY-T1-E3`** | Vishay Siliconix | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` | 44 V rated SPDT HV switch with 3.3 V logic (`VL`) |
-| `U13` | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm` | 6-line microSD EMI filter + ESD + integrated pull-ups (replaces `R4`–`R8`); double-check footprint vs ST official CAD before fab |
+| `U7` *(429zi)* / `U13` *(429vg)* | 1 | `EMIF06-MSD02N16` | STMicroelectronics | `st_emif:MICROQFN16_1P25X3P55X0P4_STM` | 6-line microSD EMI filter + ESD + integrated 90 kΩ pull-ups (ST/DigiKey official `3.5×1.2 mm` uQFN-16 footprint + `.step` 3D model, mechanical CD per Figure 9) |
 | `U16` | 1 | `24LC16BT-I/OT` | Microchip | `Package_TO_SOT_SMD:SOT-23-5` | 16 Kbit (2 KB) SOT-23-5 I²C EEPROM on `I2C1` (`PB6`/`PB7`, `0x50`–`0x57`) for `firmware.upd` SD bootflasher version & state tracking |
 | `Q1,Q2,Q4,Q5` | 4 | `2N7002` | onsemi / Nexperia | `Package_TO_SOT_SMD:SOT-23` | 60 V N-MOSFET (Buzzer, open-drain `nSRST`, HV gate drive, `Q5` I²C pull-up gate driver) |
 | `Q3,Q6,Q7` | 3 | `AO3401A` | Alpha & Omega | `Package_TO_SOT_SMD:SOT-23` | -30 V P-MOSFET (12 V high-side switch + `Q6`/`Q7` switchable I²C `SCL`/`SDA` pull-up FETs) |

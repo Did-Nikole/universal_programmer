@@ -5,7 +5,7 @@
   (symbol "EMIF06-MSD02N16" (in_bom yes) (on_board yes)
     (property "Reference" "U" (at 0 16.51 0) (effects (font (size 1.27 1.27))))
     (property "Value" "EMIF06-MSD02N16" (at 0 -16.51 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "st_emif:ST_uQFN-16-1EP_3.3x1.5mm_P0.4mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Footprint" "st_emif:MICROQFN16_1P25X3P55X0P4_STM" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "EMIF06-MSD02N16_0_1"
       (rectangle (start -7.62 15.24) (end 7.62 -15.24)
