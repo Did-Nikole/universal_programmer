@@ -31,8 +31,7 @@ universal_programmer/
 │   ├── PINOUT.md               # STM32 pin assignments
 │   ├── libs/                   # Project-local KiCad libraries (st_emif, issi_sram)
 │   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet)
-│   ├── stm32f429zi/            # Active Top Main + Break-Away Front Panel: STM32F429ZIT6 + 512 KB FMC SRAM (4-layer, 6-sheet, USB-C standalone capable)
-│   ├── stm32f429zi_psu/        # Active Bottom PSU Board: 12V -> 5V/3A TPS54302 buck, 12V HV UPDI switch, DNP DUT supply, 2x6/2x5 stacking headers (2-layer)
+│   ├── stm32f429zi/            # Active Unified Split-PCB Project: Main (STM32F429ZIT6 + 512 KB FMC SRAM + USB-C standalone) + Break-Away Front Panel + Stacked 12V Bottom PSU (8-sheet, 1 PCB)
 │   ├── parallel_zif_adapter/   # Plug-in SPI-to-Parallel 40-pin ZIF sub-PCB (3x MCP23S17)
 │   └── archive/                # Archived STM32F405RG & STM32F407VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
