@@ -1,7 +1,8 @@
 # Universal Programmer — Verified Bill of Materials (BOM)
 
 Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverage**, and use genuine KiCad 9 manufacturer footprints (PCBs left **unrouted** for manual layout):
-- [universal_programmer_stm32f429zi.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429zi/universal_programmer_stm32f429zi.kicad_sch) — `STM32F429ZIT6` (LQFP144, 2 MB Flash, 256 KB internal RAM) + **`IS61WV5128FBLL-10BLI`** (512 KB parallel FMC SRAM, 7-sheet hierarchy)
+- [universal_programmer_stm32f429zi.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429zi/universal_programmer_stm32f429zi.kicad_sch) — **Top Main + Break-Away Front Panel Board** (`STM32F429ZIT6` LQFP144 + `IS61WV5128FBLL-10BLI` 512 KB FMC SRAM + standalone USB-C & local `AP2112K-3.3` LDO + `B.Cu` stacking sockets `J10`/`J11`, 4-layer JLCPCB `JLC04161H-7628`, 6-sheet hierarchy)
+- [universal_programmer_psu.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429zi_psu/universal_programmer_psu.kicad_sch) — **Bottom PSU Board** (`12 VDC` `5.5×2.1 mm` barrel jack → `TPS54302` `5.08 V / 3 A` buck + `SS34` OR-ing + 12 V HV UPDI switch/sense + DNP programmable DUT supply + `F.Cu` stacking headers `J2`/`J3`, 2-layer `100 × 80 mm`, 3-sheet hierarchy)
 - [universal_programmer_stm32f429vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429vg/universal_programmer_stm32f429vg.kicad_sch) — `STM32F429VGT6` (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet hierarchy)
 
 ## Key ICs, Connectors & Electromechanical Parts
@@ -32,7 +33,9 @@ Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverag
 | `J6` | 1 | 1×6 2.54 mm Header | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | Dedicated UPDI + 12 V HV target header |
 | `J7` | 1 | 1×8 2.54 mm Header *(Optional)* | Generic | `Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical` | Optional ESP32 / STM Wi-Fi daughterboard header (`+5V`, `+3V3`, `GND`, `USART1`, `EN`, `IO0`, `RTS`) |
 | `J5`, `J9` *(429zi)* / `J8`, `J9` *(429vg)* | 2 | `TE 1-84952-0` (10-pin 1.0 mm FFC) | TE Connectivity | `Connector_FFC-FPC:TE_1-84952-0_1x10-1MP_P1.0mm_Horizontal` | 10-pin 1.0 mm FFC interconnect between Mainboard and Break-Away Front Panel (`J9` reversed `1 ↔ 10` for straight V-score traces & Type-A FFC cable) |
-| `J10` *(429zi)* | 1 | `DC-005` / `PJ-102AH` (`5.5×2.1 mm`, center-positive, 5 V / 3 A) | CUI / Generic | `Connector_BarrelJack:BarrelJack_Horizontal` | External 5 V / 3 A DC barrel power jack (standard 5.5×2.1 mm plug-pack size; compatible with 5.5×2.5 mm DC-005) |
+| `U1` *(psu)* | 1 | `TPS54302DDCR` | Texas Instruments | `Package_TO_SOT_SMD:SOT-23-6` | 12 VDC → 5.08 V / 3 A synchronous buck converter (`L1` = `Coilcraft XAL7030-103` 10 µH shielded, `R3=100k 1%`, `R4=13.3k 1%`, `C5=75 pF`) |
+| `J1` *(psu)* | 1 | `DC-005` / `PJ-102AH` (`5.5×2.1 mm`, center-positive, 12 VDC / 3 A) | CUI / Generic | `Connector_BarrelJack:BarrelJack_Horizontal` | 12 VDC external power input on Bottom PSU Board (`F1` 3 A PTC + `D1` `SS34` reverse-polarity protection) |
+| `J2`/`J10`, `J3`/`J11` | 2 pairs | `2×6` (`J_PWR`) & `2×5` (`J_CTRL`) 2.54 mm Stacking Headers/Sockets | Generic | `PinHeader_2x06/2x05_P2.54mm_Vertical` (`F.Cu` PSU) ↔ `PinSocket_2x06/2x05_P2.54mm_Vertical` (`B.Cu` Main) | Physically separated inter-board stacking interconnect: `J_PWR` at `(38.1, 30.48)` (`+5V`, `GND`, `TGT_VREF`, `HV_UPDI`, `+12V`) and `J_CTRL` at `(106.68, 55.88)` (3.3 V LV control & I²C) |
 | `SW1` | 1 | `EC11E15244G1` | Alps Alpine | `Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | Rotary push-encoder (Front Panel, menu navigate & select only) |
 | `SW2` | 1 | `TL3342F160QG` | E-Switch | `Button_Switch_SMD:SW_SPST_TL3342` | Dedicated tactile `PROG` (2 s hold) button (Front Panel) |
 | `SW3`, `SW4` | 2 | `RS-282G05A3` (SMD) | C&K | `Button_Switch_SMD:SW_SPST_CK_RS282G05A3` | On-board `RST` (`MCU_NRST`) and `BOOT0` (`MCU_BOOT0`) buttons (Mainboard) |
