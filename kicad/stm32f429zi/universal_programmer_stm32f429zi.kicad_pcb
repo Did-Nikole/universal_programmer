@@ -38518,7 +38518,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	
-		(net 190 "12V HV UPDI Switch & Programmable DUT Supply/HV_PULSE_LIM")
+		(net 168 "UPDI_DATA_LV")
 		(uuid "dbcaff03-ff13-477b-9986-149217e69c54")
 	)
 	(pad "3" smd roundrect
@@ -38572,7 +38572,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	
-		(net 168 "UPDI_DATA_LV")
+		(net 190 "12V HV UPDI Switch & Programmable DUT Supply/HV_PULSE_LIM")
 		(uuid "232401d9-de04-465f-9b65-4a2bd6537858")
 	)
 	(embedded_fonts no)
@@ -39829,7 +39829,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "5dff1eb8-15d1-4564-b736-17c9de953d19")
 	
-		(net 6 "GND")
+		(net 50 "TGT_VREF")
 		(uuid "67e4a98f-83e9-4450-9c07-6cc39b90bde5")
 	)
 	(pad "4" smd roundrect
@@ -39848,8 +39848,6 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "ad12a386-7b9b-438c-8c2b-a6b004f1cc7d")
-	
-		(net 200 "unconnected-(U6-ST-Pad5)")
 		(uuid "e1e8f09d-c513-451a-9646-676218f10cfe")
 	)
 	(pad "6" smd roundrect
