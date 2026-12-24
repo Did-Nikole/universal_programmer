@@ -2474,7 +2474,7 @@
 		(dnp no)
 		(uuid "8f8c3e48-b41b-4415-86fe-ca91b6c62a75")
 		(property "Reference" "U12"
-			(at 116.84 77.47 0)
+			(at 135.382 77.724 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2483,7 +2483,7 @@
 			)
 		)
 		(property "Value" "IS61WV5128BLL-10BLI"
-			(at 116.84 80.01 0)
+			(at 134.874 79.756 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2849,7 +2849,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 127 75.66 0)
+			(at 127 69.342 0)
 			(effects
 				(font
 					(size 1.27 1.27)

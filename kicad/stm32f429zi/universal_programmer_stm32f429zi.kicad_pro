@@ -773,19 +773,23 @@
     ],
     [
       "7fa74a8d-6bab-4862-99ef-b461145fabd6",
-      "Power & USB-C"
+      "Power, USB-C & Stacking Sockets"
     ],
     [
       "db506edc-7e27-4394-a04c-2023507e0b7a",
       "STM32F429ZI & Storage"
     ],
     [
-      "13bbe08d-5fc3-48c3-8c0b-fd49456418a0",
-      "HV Boost & DUT Supply"
+      "00a3c6cf-3df1-5f60-afe4-1706b5b81ff5",
+      "Bottom PSU: 12V Buck & Stacking"
     ],
     [
       "73b4036a-988c-4284-a88b-c44c7a8bdf47",
       "FMC 512KB Parallel SRAM"
+    ],
+    [
+      "b6caf08b-cdd6-51d9-847b-b4a82e9a41b7",
+      "Bottom PSU: 12V HV UPDI & DUT Supply"
     ],
     [
       "2500c8a3-31f5-4f28-9831-938cad2f83fd",
