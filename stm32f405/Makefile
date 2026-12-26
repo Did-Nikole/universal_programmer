@@ -10,7 +10,7 @@ ARM_OBJCOPY := arm-none-eabi-objcopy
 ARM_SIZE    := arm-none-eabi-size
 HOST_CC     := gcc
 
-MCU         ?= f429vg
+MCU         ?= f429zi
 VERSION     ?= 1.0.0
 
 ifeq ($(MCU),f429zi)

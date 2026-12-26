@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "project": "Universal Programmer (STM32F429ZIT6 + 512KB FMC SRAM)",
+  "mcu": {
+    "part": "STM32F429ZITx",
+    "family": "STM32F4",
+    "package": "LQFP144",
+    "vdd_mv": 3300
+  },
+  "clocks": {
+    "hse_hz": 16000000,
+    "lse_hz": 32768,
+    "hsi_enabled": false,
+    "pll": {
+      "source": "hse",
+      "m": 8,
+      "n": 168,
+      "p": 2,
+      "q": 7
+    },
+    "sysclk_hz": 168000000,
+    "ahb_hz": 168000000,
+    "apb1_hz": 42000000,
+    "apb2_hz": 84000000,
+    "usb_hz": 48000000,
+    "flash_wait_states": 5
+  },
+  "pins": {
+    "PA13": {
+      "mode": "debug",
+      "signal": "SYS_JTMS-SWDIO",
+      "net": "PROBE_SWDIO",
+      "label": "PROBE_SWDIO"
+    },
+    "PA14": {
+      "mode": "debug",
+      "signal": "SYS_JTCK-SWCLK",
+      "net": "PROBE_SWCLK",
+      "label": "PROBE_SWCLK"
+    },
+    "PH0": {
+      "mode": "osc",
+      "signal": "RCC_OSC_IN",
+      "net": "HSE_IN",
+      "label": "HSE_IN"
+    },
+    "PH1": {
+      "mode": "osc",
+      "signal": "RCC_OSC_OUT",
+      "net": "HSE_OUT",
+      "label": "HSE_OUT"
+    },
+    "PC14": {
+      "mode": "osc",
+      "signal": "RCC_OSC32_IN",
+      "net": "LSE_IN",
+      "label": "LSE_IN"
+    },
+    "PC15": {
+      "mode": "osc",
+      "signal": "RCC_OSC32_OUT",
+      "net": "LSE_OUT",
+      "label": "LSE_OUT"
+    },
+    "PA11": {
+      "mode": "af",
+      "signal": "USB_OTG_FS_DM",
+      "net": "USB_D-",
+      "speed": "very_high",
+      "label": "USB_D-",
+      "af": 10
+    },
+    "PA12": {
+      "mode": "af",
+      "signal": "USB_OTG_FS_DP",
+      "net": "USB_D+",
+      "speed": "very_high",
+      "label": "USB_D+",
+      "af": 10
+    },
+    "PC8": {
+      "mode": "af",
+      "signal": "SDIO_D0",
+      "net": "SD_D0",
+      "speed": "very_high",
+      "label": "SD_D0",
+      "af": 12
+    },
+    "PC9": {
+      "mode": "af",
+      "signal": "SDIO_D1",
+      "net": "SD_D1",
+      "speed": "very_high",
+      "label": "SD_D1",
+      "af": 12
+    },
+    "PC10": {
+      "mode": "af",
+      "signal": "SDIO_D2",
+      "net": "SD_D2",
+      "speed": "very_high",
+      "label": "SD_D2",
+      "af": 12
+    },
+    "PC11": {
+      "mode": "af",
+      "signal": "SDIO_D3",
+      "net": "SD_D3",
+      "speed": "very_high",
+      "label": "SD_D3",
+      "af": 12
+    },
+    "PC12": {
+      "mode": "af",
+      "signal": "SDIO_CK",
+      "net": "SD_CK",
+      "speed": "very_high",
+      "label": "SD_CK",
+      "af": 12
+    },
+    "PD2": {
+      "mode": "af",
+      "signal": "SDIO_CMD",
+      "net": "SD_CMD",
+      "speed": "very_high",
+      "label": "SD_CMD",
+      "af": 12
+    },
+    "PD3": {
+      "mode": "gpio_input",
+      "net": "SD_CD_N",
+      "pull": "up",
+      "label": "SD_CD_N"
+    },
+    "PB6": {
+      "mode": "af",
+      "signal": "I2C1_SCL",
+      "net": "OLED_SCL",
+      "pull": "none",
+      "output_type": "open_drain",
+      "speed": "high",
+      "label": "OLED_SCL",
+      "af": 4
+    },
+    "PB7": {
+      "mode": "af",
+      "signal": "I2C1_SDA",
+      "net": "OLED_SDA",
+      "pull": "none",
+      "output_type": "open_drain",
+      "speed": "high",
+      "label": "OLED_SDA",
+      "af": 4
+    },
+    "PD8": {
+      "mode": "af",
+      "signal": "USART3_TX",
+      "net": "UPDI_TX",
+      "speed": "high",
+      "label": "UPDI_TX",
+      "af": 7
+    },
+    "PD9": {
+      "mode": "af",
+      "signal": "USART3_RX",
+      "net": "UPDI_RX",
+      "speed": "high",
+      "label": "UPDI_RX",
+      "af": 7
+    },
+    "PD10": {
+      "mode": "gpio_output",
+      "net": "UPDI_DIR",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "UPDI_DIR"
+    },
+    "PB12": {
+      "mode": "gpio_output",
+      "net": "HV_BOOST_EN",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "HV_BOOST_EN"
+    },
+    "PB10": {
+      "mode": "gpio_output",
+      "net": "HV_PULSE_EN",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "HV_PULSE_EN"
+    },
+    "PA0": {
+      "mode": "analog",
+      "signal": "ADC1_IN0",
+      "net": "VREF_SENSE",
+      "label": "VREF_SENSE"
+    },
+    "PA3": {
+      "mode": "analog",
+      "signal": "ADC1_IN3",
+      "net": "HV_12V_SENSE",
+      "label": "HV_12V_SENSE"
+    },
+    "PA6": {
+      "mode": "af",
+      "signal": "TIM3_CH1",
+      "net": "ENC_A",
+      "pull": "up",
+      "label": "ENC_A",
+      "af": 2
+    },
+    "PB5": {
+      "mode": "af",
+      "signal": "TIM3_CH2",
+      "net": "ENC_B",
+      "pull": "up",
+      "label": "ENC_B",
+      "af": 2
+    },
+    "PB0": {
+      "mode": "gpio_input",
+      "net": "ENC_SW_N",
+      "pull": "up",
+      "label": "ENC_SW_N"
+    },
+    "PB1": {
+      "mode": "gpio_input",
+      "net": "PROG_BTN_N",
+      "pull": "up",
+      "label": "PROG_BTN_N"
+    },
+    "PB2": {
+      "mode": "gpio_output",
+      "net": "WS2812_DIN",
+      "output_type": "push_pull",
+      "speed": "very_high",
+      "initial_level": "low",
+      "label": "WS2812_DIN",
+      "note": "BOOT1 pin; 3.3V direct inline-ASM WS2812B"
+    },
+    "PB8": {
+      "mode": "af",
+      "signal": "TIM4_CH3",
+      "net": "BUZZER_PWM",
+      "label": "BUZZER_PWM",
+      "af": 2
+    },
+    "PA4": {
+      "mode": "gpio_output",
+      "net": "TGT_SWDIO_MCU",
+      "output_type": "push_pull",
+      "speed": "high",
+      "label": "TGT_SWDIO_MCU"
+    },
+    "PF6": {
+      "mode": "gpio_output",
+      "net": "TGT_SWDIO_DIR",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "TGT_SWDIO_DIR"
+    },
+    "PA5": {
+      "mode": "gpio_output",
+      "net": "TGT_SWCLK_MCU",
+      "output_type": "push_pull",
+      "speed": "high",
+      "label": "TGT_SWCLK_MCU"
+    },
+    "PC0": {
+      "mode": "gpio_output",
+      "net": "TGT_SWCLK_DIR",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "TGT_SWCLK_DIR"
+    },
+    "PC2": {
+      "mode": "gpio_output",
+      "net": "TGT_TDI_MCU",
+      "output_type": "push_pull",
+      "speed": "high",
+      "label": "TGT_TDI_MCU"
+    },
+    "PC3": {
+      "mode": "gpio_output",
+      "net": "TGT_TDI_DIR",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "TGT_TDI_DIR"
+    },
+    "PF7": {
+      "mode": "gpio_input",
+      "net": "TGT_TDO_MCU",
+      "pull": "none",
+      "label": "TGT_TDO_MCU"
+    },
+    "PF8": {
+      "mode": "gpio_output",
+      "net": "TGT_NRST_OUT",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "TGT_NRST_OUT"
+    },
+    "PB13": {
+      "mode": "gpio_input",
+      "net": "TGT_NRST_IN",
+      "pull": "none",
+      "label": "TGT_NRST_IN"
+    },
+    "PB9": {
+      "mode": "gpio_output",
+      "net": "I2C_PU_EN",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "I2C_PU_EN"
+    },
+    "PA9": {
+      "mode": "af",
+      "signal": "USART1_TX",
+      "net": "WIFI_TX",
+      "speed": "high",
+      "label": "WIFI_TX",
+      "af": 7
+    },
+    "PA10": {
+      "mode": "af",
+      "signal": "USART1_RX",
+      "net": "WIFI_RX",
+      "speed": "high",
+      "label": "WIFI_RX",
+      "af": 7
+    },
+    "PC6": {
+      "mode": "gpio_output",
+      "net": "WIFI_EN",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "WIFI_EN"
+    },
+    "PC7": {
+      "mode": "gpio_input",
+      "net": "WIFI_IO0",
+      "pull": "none",
+      "label": "WIFI_IO0"
+    },
+    "PA8": {
+      "mode": "gpio_input",
+      "net": "WIFI_RTS",
+      "pull": "none",
+      "label": "WIFI_RTS"
+    },
+    "PE0": {
+      "mode": "gpio_output",
+      "net": "DUT_PWR_EN",
+      "output_type": "push_pull",
+      "initial_level": "low",
+      "label": "DUT_PWR_EN",
+      "note": "Optional DNP programmable DUT supply enable"
+    },
+    "PE1": {
+      "mode": "gpio_input",
+      "net": "DUT_PWR_FAULT_N",
+      "pull": "up",
+      "label": "DUT_PWR_FAULT_N",
+      "note": "Optional DNP AP2171W active-low fault flag"
+    },
+    "PF0": {
+      "mode": "af",
+      "signal": "FMC_A0",
+      "net": "FMC_A0",
+      "speed": "very_high",
+      "label": "FMC_A0",
+      "af": 12
+    },
+    "PF1": {
+      "mode": "af",
+      "signal": "FMC_A1",
+      "net": "FMC_A1",
+      "speed": "very_high",
+      "label": "FMC_A1",
+      "af": 12
+    },
+    "PF2": {
+      "mode": "af",
+      "signal": "FMC_A2",
+      "net": "FMC_A2",
+      "speed": "very_high",
+      "label": "FMC_A2",
+      "af": 12
+    },
+    "PF3": {
+      "mode": "af",
+      "signal": "FMC_A3",
+      "net": "FMC_A3",
+      "speed": "very_high",
+      "label": "FMC_A3",
+      "af": 12
+    },
+    "PF4": {
+      "mode": "af",
+      "signal": "FMC_A4",
+      "net": "FMC_A4",
+      "speed": "very_high",
+      "label": "FMC_A4",
+      "af": 12
+    },
+    "PF5": {
+      "mode": "af",
+      "signal": "FMC_A5",
+      "net": "FMC_A5",
+      "speed": "very_high",
+      "label": "FMC_A5",
+      "af": 12
+    },
+    "PF12": {
+      "mode": "af",
+      "signal": "FMC_A6",
+      "net": "FMC_A6",
+      "speed": "very_high",
+      "label": "FMC_A6",
+      "af": 12
+    },
+    "PF13": {
+      "mode": "af",
+      "signal": "FMC_A7",
+      "net": "FMC_A7",
+      "speed": "very_high",
+      "label": "FMC_A7",
+      "af": 12
+    },
+    "PF14": {
+      "mode": "af",
+      "signal": "FMC_A8",
+      "net": "FMC_A8",
+      "speed": "very_high",
+      "label": "FMC_A8",
+      "af": 12
+    },
+    "PF15": {
+      "mode": "af",
+      "signal": "FMC_A9",
+      "net": "FMC_A9",
+      "speed": "very_high",
+      "label": "FMC_A9",
+      "af": 12
+    },
+    "PG0": {
+      "mode": "af",
+      "signal": "FMC_A10",
+      "net": "FMC_A10",
+      "speed": "very_high",
+      "label": "FMC_A10",
+      "af": 12
+    },
+    "PG1": {
+      "mode": "af",
+      "signal": "FMC_A11",
+      "net": "FMC_A11",
+      "speed": "very_high",
+      "label": "FMC_A11",
+      "af": 12
+    },
+    "PG2": {
+      "mode": "af",
+      "signal": "FMC_A12",
+      "net": "FMC_A12",
+      "speed": "very_high",
+      "label": "FMC_A12",
+      "af": 12
+    },
+    "PG3": {
+      "mode": "af",
+      "signal": "FMC_A13",
+      "net": "FMC_A13",
+      "speed": "very_high",
+      "label": "FMC_A13",
+      "af": 12
+    },
+    "PG4": {
+      "mode": "af",
+      "signal": "FMC_A14",
+      "net": "FMC_A14",
+      "speed": "very_high",
+      "label": "FMC_A14",
+      "af": 12
+    },
+    "PG5": {
+      "mode": "af",
+      "signal": "FMC_A15",
+      "net": "FMC_A15",
+      "speed": "very_high",
+      "label": "FMC_A15",
+      "af": 12
+    },
+    "PD11": {
+      "mode": "af",
+      "signal": "FMC_A16",
+      "net": "FMC_A16",
+      "speed": "very_high",
+      "label": "FMC_A16",
+      "af": 12
+    },
+    "PD12": {
+      "mode": "af",
+      "signal": "FMC_A17",
+      "net": "FMC_A17",
+      "speed": "very_high",
+      "label": "FMC_A17",
+      "af": 12
+    },
+    "PD13": {
+      "mode": "af",
+      "signal": "FMC_A18",
+      "net": "FMC_A18",
+      "speed": "very_high",
+      "label": "FMC_A18",
+      "af": 12
+    },
+    "PD14": {
+      "mode": "af",
+      "signal": "FMC_D0",
+      "net": "FMC_D0",
+      "speed": "very_high",
+      "label": "FMC_D0",
+      "af": 12
+    },
+    "PD15": {
+      "mode": "af",
+      "signal": "FMC_D1",
+      "net": "FMC_D1",
+      "speed": "very_high",
+      "label": "FMC_D1",
+      "af": 12
+    },
+    "PD0": {
+      "mode": "af",
+      "signal": "FMC_D2",
+      "net": "FMC_D2",
+      "speed": "very_high",
+      "label": "FMC_D2",
+      "af": 12
+    },
+    "PD1": {
+      "mode": "af",
+      "signal": "FMC_D3",
+      "net": "FMC_D3",
+      "speed": "very_high",
+      "label": "FMC_D3",
+      "af": 12
+    },
+    "PE7": {
+      "mode": "af",
+      "signal": "FMC_D4",
+      "net": "FMC_D4",
+      "speed": "very_high",
+      "label": "FMC_D4",
+      "af": 12
+    },
+    "PE8": {
+      "mode": "af",
+      "signal": "FMC_D5",
+      "net": "FMC_D5",
+      "speed": "very_high",
+      "label": "FMC_D5",
+      "af": 12
+    },
+    "PE9": {
+      "mode": "af",
+      "signal": "FMC_D6",
+      "net": "FMC_D6",
+      "speed": "very_high",
+      "label": "FMC_D6",
+      "af": 12
+    },
+    "PE10": {
+      "mode": "af",
+      "signal": "FMC_D7",
+      "net": "FMC_D7",
+      "speed": "very_high",
+      "label": "FMC_D7",
+      "af": 12
+    },
+    "PD4": {
+      "mode": "af",
+      "signal": "FMC_NOE",
+      "net": "FMC_NOE",
+      "speed": "very_high",
+      "label": "FMC_NOE",
+      "af": 12
+    },
+    "PD5": {
+      "mode": "af",
+      "signal": "FMC_NWE",
+      "net": "FMC_NWE",
+      "speed": "very_high",
+      "label": "FMC_NWE",
+      "af": 12
+    },
+    "PD7": {
+      "mode": "af",
+      "signal": "FMC_NE1",
+      "net": "FMC_NE1",
+      "speed": "very_high",
+      "label": "FMC_NE1",
+      "af": 12
+    }
+  },
+  "peripherals": {
+    "SYS": {
+      "enabled": true,
+      "mode": "Serial Wire"
+    },
+    "RCC": {
+      "enabled": true,
+      "mode": "HSE + LSE Crystal"
+    },
+    "RTC": {
+      "enabled": true,
+      "mode": "LSE Calendar (CR2032 VBAT)"
+    },
+    "USB_OTG_FS": {
+      "enabled": true,
+      "mode": "Device Only (Composite CMSIS-DAP + CDC + MSC)"
+    },
+    "SDIO": {
+      "enabled": true,
+      "mode": "SD 4-bit Wide Bus (EMIF06-MSD02N16)"
+    },
+    "FMC": {
+      "enabled": true,
+      "mode": "Bank 1 NE1 Async 8-bit SRAM (IS61WV5128BLL-10BLI 512KB)"
+    },
+    "I2C1": {
+      "enabled": true,
+      "mode": "I2C Fast Mode 400kHz (OLED 0x3C + 24LC16B + MCP4018 0x2F)"
+    },
+    "USART1": {
+      "enabled": true,
+      "mode": "Async UART (Optional J7 Wi-Fi Companion)",
+      "params": {
+        "baud_rate": 921600
+      }
+    },
+    "USART3": {
+      "enabled": true,
+      "mode": "Async 8E2 Half-Duplex Echo (AVR UPDI)",
+      "params": {
+        "baud_rate": 115200
+      }
+    },
+    "ADC1": {
+      "enabled": true,
+      "mode": "CH0 VREF_SENSE (PA0) + CH3 HV_12V_SENSE (PA3)"
+    },
+    "TIM3": {
+      "enabled": true,
+      "mode": "Encoder Mode 3 (EC11 Quadrature PA6/PB5)"
+    },
+    "TIM4": {
+      "enabled": true,
+      "mode": "PWM CH3 (Piezo Buzzer PB8)"
+    }
+  },
+  "constraints": {
+    "keep_swd": true
+  }
+}

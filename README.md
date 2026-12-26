@@ -30,10 +30,9 @@ universal_programmer/
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints
 │   ├── PINOUT.md               # STM32 pin assignments
 │   ├── libs/                   # Project-local KiCad libraries (st_emif, issi_sram)
-│   ├── stm32f429vg/            # Active board: STM32F429VGT6 (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet)
-│   ├── stm32f429zi/            # Active Unified Split-PCB Project: Main (STM32F429ZIT6 + 512 KB FMC SRAM + USB-C standalone) + Break-Away Front Panel + Stacked 12V Bottom PSU (8-sheet, 1 PCB)
+│   ├── stm32f429zi/            # Active Unified Split-PCB Project: Main (STM32F429ZIT6 + 512 KB FMC SRAM + USB-C standalone + stm32projectviewer config) + Break-Away Front Panel + Stacked 12V Bottom PSU (8-sheet, 1 PCB)
 │   ├── parallel_zif_adapter/   # Plug-in SPI-to-Parallel 40-pin ZIF sub-PCB (3x MCP23S17)
-│   └── archive/                # Archived STM32F405RG & STM32F407VG KiCad projects (*.tar.gz)
+│   └── archive/                # Archived STM32F405RG, STM32F407VG & STM32F429VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
 │   └── bootloader/             # Git submodule: Did-Nikole/stm32_sdcard_bootloader (0x08000000)
 ```

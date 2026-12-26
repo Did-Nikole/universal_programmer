@@ -1,8 +1,8 @@
 # Universal Programmer — Verified Bill of Materials (BOM)
 
-Active KiCad 9 projects pass ERC with **0 errors**, have **100% 3D model coverage**, and use genuine KiCad 9 manufacturer footprints (PCBs left **unrouted** for manual layout):
+Active KiCad 9 project passes ERC with **0 errors**, has **100% 3D model coverage**, and uses genuine KiCad 9 manufacturer footprints (PCBs left **unrouted** for manual layout):
 - [universal_programmer_stm32f429zi.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429zi/universal_programmer_stm32f429zi.kicad_sch) — **Unified Split-PCB Project** (8-sheet hierarchy, 3 split-ready `Edge.Cuts` outlines in one `.kicad_pcb`: **Top Main PCB** `STM32F429ZIT6` + `IS61WV5128FBLL-10BLI` 512 KB FMC SRAM + standalone USB-C & local `AP2112K-3.3` LDO, **Break-Away Front Panel**, and **Stacked Bottom PSU PCB** `12 VDC` → `TPS54302` `5.08 V / 3 A` buck + 12 V HV UPDI switch + DNP programmable DUT supply, joined by `J10`/`J12` `2×6` and `J11`/`J13` `2×5` stacking interconnects)
-- [universal_programmer_stm32f429vg.kicad_sch](file:///home/nikole/universal_programmer/kicad/stm32f429vg/universal_programmer_stm32f429vg.kicad_sch) — `STM32F429VGT6` (LQFP100, 1 MB Flash, 256 KB RAM, 6-sheet hierarchy)
+- [universal_programmer_stm32f429zi.stm32.json](file:///home/nikole/universal_programmer/kicad/stm32f429zi/universal_programmer_stm32f429zi.stm32.json) — `stm32projectviewer` validated pinout, peripheral, and 168 MHz clock tree configuration (`STM32F429ZITx`, LQFP144)
 
 ## Key ICs, Connectors & Electromechanical Parts
 
