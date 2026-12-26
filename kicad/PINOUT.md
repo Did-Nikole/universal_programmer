@@ -34,7 +34,7 @@
 | **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
 | | `HV_12V_SENSE` | **`PA3`** *(legacy `PA1`)* | `ADC1_IN3` (100 kΩ / 22 kΩ divider from `+12V_HV`; frees `PA1` `ETH_RMII_REF_CLK`) |
 | **Reserved Free Expansion (`F429ZI`)** | `USB_OTG_HS` (FS PHY) | **`PB14` / `PB15`** | Free (`OTG_HS_DM` / `OTG_HS_DP`) for future second USB expansion |
-| | `ETH_RMII` (AF11) | **`PA1, PA2, PA7, PC1, PC4, PC5, PG11, PG13, PG14`** | All 9 Ethernet RMII pins completely free (`REF_CLK, MDIO, CRS_DV, MDC, RXD0, RXD1, TX_EN, TXD0, TXD1`) |
+| | `ETH_RMII` (AF11) | **`PA1, PA2, PA7, PC1, PC4, PC5, PB11, PG13, PG14`** | All 9 Ethernet RMII pins reserved N/C (`REF_CLK, MDIO, CRS_DV, MDC, RXD0, RXD1, TX_EN, TXD0, TXD1`) |
 | **Wi-Fi Header (`J7`, Optional)** | `WIFI_TX` / `WIFI_RX` | `PA9` / `PA10` | `USART1_TX` / `USART1_RX` (921.6 kbps – 2 Mbps companion link) |
 | | `WIFI_EN` / `WIFI_IO0` / `WIFI_RTS` | `PC6` / `PC7` / `PA8` | Module enable/reset, boot/IRQ, and flow-control handshake |
 | **DUT Power (Optional DNP)** | `DUT_PWR_EN` | `PE0` | Active-high enable for `U17` (`TPS63000`) & `U19` (`AP2171W`), `R35` 10 kΩ pull-down |

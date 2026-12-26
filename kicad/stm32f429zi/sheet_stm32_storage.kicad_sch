@@ -19362,4 +19362,136 @@
 		(uuid "57a4e1ea-aab5-51a8-b5c4-45eb85b7f1d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
+	(text "ETH_TXD0 (N/C)"
+		(exclude_from_sim no)
+		(at 117.38 185.42 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify right)
+		)
+		(uuid "e8f8e0a8-e903-51e5-bd67-5cfeb00b3a79")
+	)
+	(text "ETH_TXD1 (N/C)"
+		(exclude_from_sim no)
+		(at 117.38 187.96 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify right)
+		)
+		(uuid "4dead869-583a-5b85-bb1c-d438c0493e03")
+	)
+	(text "ETH_REF_CLK (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 129.54 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "0dcbb537-3d98-5ab5-a623-160dc944367c")
+	)
+	(text "ETH_MDIO (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 132.08 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "080ebcc1-c9fe-5f3b-b838-7b22c6490e73")
+	)
+	(text "ETH_CRS_DV (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 144.78 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "beda91f6-e284-5f27-b15c-9942369ea616")
+	)
+	(text "ETH_TX_EN (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 198.12 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "7e48b41f-594a-5073-a824-68fb51a492c1")
+	)
+	(text "USB_HS_D- (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 205.74 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "1dbab402-9a09-599f-a56e-11507296b823")
+	)
+	(text "USB_HS_D+ (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 208.28 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "6b165a01-a39f-5da5-b8c4-3fbb2a835f04")
+	)
+	(text "ETH_MDC (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 215.9 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "2f6f0073-a6c5-5aa5-8e92-824665ac3ea2")
+	)
+	(text "ETH_RXD0 (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 223.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "6f40f56d-e0c8-5459-9eac-51255635a4c8")
+	)
+	(text "ETH_RXD1 (N/C)"
+		(exclude_from_sim no)
+		(at 187.42 226.06 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(color 90 100 120 1)
+			)
+			(justify left)
+		)
+		(uuid "6af94d86-aabf-5ed4-900c-3b5099b4a28c")
+	)
 )

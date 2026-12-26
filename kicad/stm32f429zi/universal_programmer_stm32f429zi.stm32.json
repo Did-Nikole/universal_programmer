@@ -602,6 +602,83 @@
       "speed": "very_high",
       "label": "FMC_NE1",
       "af": 12
+    },
+    "PA7": {
+      "mode": "af",
+      "signal": "ETH_CRS_DV",
+      "af": 11,
+      "label": "ETH_CRS_DV (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PC1": {
+      "mode": "af",
+      "signal": "ETH_MDC",
+      "af": 11,
+      "label": "ETH_MDC (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PA2": {
+      "mode": "af",
+      "signal": "ETH_MDIO",
+      "af": 11,
+      "label": "ETH_MDIO (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PA1": {
+      "mode": "af",
+      "signal": "ETH_REF_CLK",
+      "af": 11,
+      "label": "ETH_REF_CLK (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PC4": {
+      "mode": "af",
+      "signal": "ETH_RXD0",
+      "af": 11,
+      "label": "ETH_RXD0 (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PC5": {
+      "mode": "af",
+      "signal": "ETH_RXD1",
+      "af": 11,
+      "label": "ETH_RXD1 (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PB11": {
+      "mode": "af",
+      "signal": "ETH_TX_EN",
+      "af": 11,
+      "label": "ETH_TX_EN (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PG13": {
+      "mode": "af",
+      "signal": "ETH_TXD0",
+      "af": 11,
+      "label": "ETH_TXD0 (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PG14": {
+      "mode": "af",
+      "signal": "ETH_TXD1",
+      "af": 11,
+      "label": "ETH_TXD1 (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PB14": {
+      "mode": "af",
+      "signal": "USB_OTG_HS_DM",
+      "af": 12,
+      "label": "USB_HS_D- (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PB15": {
+      "mode": "af",
+      "signal": "USB_OTG_HS_DP",
+      "af": 12,
+      "label": "USB_HS_D+ (N/C)",
+      "note": "N/C in Rev 1 - reserved for future expansion"
     }
   },
   "peripherals": {
@@ -658,6 +735,15 @@
     "TIM4": {
       "enabled": true,
       "mode": "PWM CH3 (Piezo Buzzer PB8)"
+    },
+    "ETH": {
+      "enabled": true,
+      "irq_priority": 0,
+      "mode": "RMII"
+    },
+    "USB_OTG_HS": {
+      "enabled": true,
+      "mode": "Host_Only"
     }
   },
   "constraints": {
