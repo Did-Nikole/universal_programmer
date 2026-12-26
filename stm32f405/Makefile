@@ -16,15 +16,23 @@ VERSION     ?= 1.0.0
 ifeq ($(MCU),f429zi)
   MCU_DEFINE := -DTARGET_F429ZI -DBOARD_HAS_FMC_SRAM=1
   BOOT_MCU   := stm32f429zit6
+  SD_CD_PORT := D
+  SD_CD_PIN  := 3
 else ifeq ($(MCU),f429vg)
   MCU_DEFINE := -DTARGET_F429VG
   BOOT_MCU   := stm32f429zgt6
+  SD_CD_PORT := B
+  SD_CD_PIN  := 15
 else ifeq ($(MCU),f407vg)
   MCU_DEFINE := -DTARGET_F407VG
   BOOT_MCU   := stm32f407zgt6
+  SD_CD_PORT := B
+  SD_CD_PIN  := 15
 else ifeq ($(MCU),f405rg)
   MCU_DEFINE := -DTARGET_F405RG
   BOOT_MCU   := stm32f405rgt6
+  SD_CD_PORT := B
+  SD_CD_PIN  := 15
 else
   $(error Unsupported MCU '$(MCU)'. Use MCU=f405rg, MCU=f407vg, MCU=f429vg, or MCU=f429zi)
 endif
@@ -47,8 +55,8 @@ BOOT_MAKE_ARGS := \
 	LED_PIN=2 \
 	SD_BUS_WIDTH=4 \
 	SD_DETECT_MODE=hw \
-	SD_CD_PORT=B \
-	SD_CD_PIN=15 \
+	SD_CD_PORT=$(SD_CD_PORT) \
+	SD_CD_PIN=$(SD_CD_PIN) \
 	SD_CD_ACTIVE_LOW=1 \
 	USE_EEPROM=1 \
 	EEPROM_I2C_PORT=B \

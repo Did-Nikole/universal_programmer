@@ -9,16 +9,36 @@
 /* ADC Voltage Monitoring */
 #define PIN_VREF_SENSE_PORT GPIOA
 #define PIN_VREF_SENSE_BIT  0U  /* PA0: ADC1_IN0 (100k / 100k divider) */
+#ifdef TARGET_F429ZI
+#define PIN_HV12_SENSE_PORT GPIOA
+#define PIN_HV12_SENSE_BIT  3U  /* PA3: ADC1_IN3 (frees PA1 for ETH_RMII_REF_CLK) */
+#define PIN_HV12_ADC_CH     3U
+#else
 #define PIN_HV12_SENSE_PORT GPIOA
 #define PIN_HV12_SENSE_BIT  1U  /* PA1: ADC1_IN1 (100k / 22k divider) */
+#define PIN_HV12_ADC_CH     1U
+#endif
 
 /* UPDI + 12V HV Control */
+#ifdef TARGET_F429ZI
+#define UPDI_USART          USART3
+#define UPDI_USART_APB1_BIT 18U /* USART3EN */
+#define PIN_UPDI_TX_PORT    GPIOD
+#define PIN_UPDI_TX_BIT     8U  /* PD8: USART3_TX (AF7, frees PA2 ETH_MDIO) */
+#define PIN_UPDI_RX_PORT    GPIOD
+#define PIN_UPDI_RX_BIT     9U  /* PD9: USART3_RX (AF7, frees PA3 ADC1_IN3) */
+#define PIN_UPDI_DIR_PORT   GPIOD
+#define PIN_UPDI_DIR_BIT    10U /* PD10: SN74LXC1T45 DIR (frees PB14 OTG_HS_DM) */
+#else
+#define UPDI_USART          USART2
+#define UPDI_USART_APB1_BIT 17U /* USART2EN */
 #define PIN_UPDI_TX_PORT    GPIOA
 #define PIN_UPDI_TX_BIT     2U  /* PA2: USART2_TX (AF7) */
 #define PIN_UPDI_RX_PORT    GPIOA
 #define PIN_UPDI_RX_BIT     3U  /* PA3: USART2_RX (AF7) */
 #define PIN_UPDI_DIR_PORT   GPIOB
 #define PIN_UPDI_DIR_BIT    14U /* PB14: SN74LVC1T45 DIR (1=TX, 0=RX) */
+#endif
 #define PIN_HV_BOOST_PORT   GPIOB
 #define PIN_HV_BOOST_BIT    12U /* PB12: MT3608 EN (10k pull-down) */
 #define PIN_HV_PULSE_PORT   GPIOB
@@ -27,8 +47,13 @@
 /* Target SWD / JTAG */
 #define PIN_SWDIO_PORT      GPIOA
 #define PIN_SWDIO_BIT       4U  /* PA4 */
+#ifdef TARGET_F429ZI
+#define PIN_SWDIO_DIR_PORT  GPIOF
+#define PIN_SWDIO_DIR_BIT   6U  /* PF6 (frees PC1 ETH_MDC) */
+#else
 #define PIN_SWDIO_DIR_PORT  GPIOC
 #define PIN_SWDIO_DIR_BIT   1U  /* PC1 */
+#endif
 #define PIN_SWCLK_PORT      GPIOA
 #define PIN_SWCLK_BIT       5U  /* PA5 */
 #define PIN_SWCLK_DIR_PORT  GPIOC
@@ -37,10 +62,17 @@
 #define PIN_TDI_BIT         2U  /* PC2 */
 #define PIN_TDI_DIR_PORT    GPIOC
 #define PIN_TDI_DIR_BIT     3U  /* PC3 */
+#ifdef TARGET_F429ZI
+#define PIN_TDO_PORT        GPIOF
+#define PIN_TDO_BIT         7U  /* PF7 (frees PC4 ETH_RMII_RXD0) */
+#define PIN_NRST_OUT_PORT   GPIOF
+#define PIN_NRST_OUT_BIT    8U  /* PF8 (frees PC5 ETH_RMII_RXD1) */
+#else
 #define PIN_TDO_PORT        GPIOC
 #define PIN_TDO_BIT         4U  /* PC4 */
 #define PIN_NRST_OUT_PORT   GPIOC
 #define PIN_NRST_OUT_BIT    5U  /* PC5: 2N7002 open-drain active-high */
+#endif
 #define PIN_NRST_IN_PORT    GPIOB
 #define PIN_NRST_IN_BIT     13U /* PB13: SN74LXC1T45 sense */
 #define PIN_I2C_PU_EN_PORT  GPIOB
@@ -49,8 +81,13 @@
 /* User Interface: EC11 Select Encoder + Dedicated PROG Button + OLED + WS2812B + Buzzer */
 #define PIN_ENC_A_PORT      GPIOA
 #define PIN_ENC_A_BIT       6U  /* PA6: TIM3_CH1 (AF2) */
+#ifdef TARGET_F429ZI
+#define PIN_ENC_B_PORT      GPIOB
+#define PIN_ENC_B_BIT       5U  /* PB5: TIM3_CH2 (AF2, frees PA7 ETH_RMII_CRS_DV) */
+#else
 #define PIN_ENC_B_PORT      GPIOA
 #define PIN_ENC_B_BIT       7U  /* PA7: TIM3_CH2 (AF2) */
+#endif
 #define PIN_ENC_SW_PORT     GPIOB
 #define PIN_ENC_SW_BIT      0U  /* PB0: Active-low select button */
 #define PIN_PROG_BTN_PORT   GPIOB
@@ -63,8 +100,13 @@
 #define PIN_BUZZER_BIT      8U  /* PB8: TIM4_CH3 (AF2) */
 #define PIN_WS2812_PORT     GPIOB
 #define PIN_WS2812_BIT      2U  /* PB2 (BOOT1): ASM bit-banged -> 330R -> WS2812B (3.3V) */
+#ifdef TARGET_F429ZI
+#define PIN_SD_CD_PORT      GPIOD
+#define PIN_SD_CD_BIT       3U  /* PD3: microSD card detect (frees PB15 OTG_HS_DP) */
+#else
 #define PIN_SD_CD_PORT      GPIOB
 #define PIN_SD_CD_BIT       15U /* PB15: microSD card detect (active-low) */
+#endif
 
 /* Optional Wi-Fi Companion Header (J7: WIFI_EXP_8P) */
 #define PIN_WIFI_TX_PORT    GPIOA

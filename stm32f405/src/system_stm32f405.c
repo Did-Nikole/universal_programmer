@@ -66,12 +66,12 @@ static void rtc_init_lse(void) {
 
 static void adc1_init(void) {
     RCC->APB2ENR |= (1UL << 8U); /* ADC1EN */
-    /* PA0 (VREF_SENSE) and PA1 (HV_12V_SENSE) as analog */
-    gpio_mode(GPIOA, 0U, 3U);
-    gpio_mode(GPIOA, 1U, 3U);
+    /* VREF_SENSE (PA0) and HV_12V_SENSE (PA3 on F429ZI, PA1 on others) as analog */
+    gpio_mode(PIN_VREF_SENSE_PORT, PIN_VREF_SENSE_BIT, 3U);
+    gpio_mode(PIN_HV12_SENSE_PORT, PIN_HV12_SENSE_BIT, 3U);
 
     ADC_COMMON->CCR = (1UL << 16U); /* PCLK2 / 4 = 21 MHz */
-    ADC1->SMPR2 = (4UL << 0U) | (4UL << 3U); /* 84 cycles sample time on CH0, CH1 */
+    ADC1->SMPR2 = (4UL << 0U) | (4UL << (PIN_HV12_ADC_CH * 3U)); /* 84 cycles sample time */
     ADC1->CR2 = (1UL << 0U); /* ADON */
 }
 
@@ -97,7 +97,7 @@ uint32_t board_read_hv12_mv(void) {
     /* 100k / 22k divider -> V_HV = (122/22) * V_ADC */
     uint32_t sum = 0U;
     for (int i = 0; i < 8; ++i) {
-        sum += adc1_read_channel(1U);
+        sum += adc1_read_channel(PIN_HV12_ADC_CH);
     }
     const uint32_t avg = sum / 8U;
     return (avg * 3300UL * 122UL) / (4095UL * 22UL);
@@ -209,8 +209,13 @@ void board_init(void) {
     SysTick->VAL = 0U;
     SysTick->CTRL = 7UL; /* CLKSOURCE | TICKINT | ENABLE */
 
-    /* Enable GPIOA..GPIOD clocks */
+    /* Enable GPIOA..GPIOD clocks (+ GPIOE..GPIOG on F429ZI) */
+#ifdef TARGET_F429ZI
+    RCC->AHB1ENR |= (1UL << 0U) | (1UL << 1U) | (1UL << 2U) | (1UL << 3U) |
+                    (1UL << 4U) | (1UL << 5U) | (1UL << 6U);
+#else
     RCC->AHB1ENR |= (1UL << 0U) | (1UL << 1U) | (1UL << 2U) | (1UL << 3U);
+#endif
 
     /* Ensure 12V HV boost, HV pulse, and switchable I2C pull-ups default LOW immediately! */
     gpio_clear(PIN_HV_BOOST_PORT, PIN_HV_BOOST_BIT);
