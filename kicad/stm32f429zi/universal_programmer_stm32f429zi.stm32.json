@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0",
-  "project": "Universal Programmer (STM32F429ZIT6 + 512KB FMC SRAM + LAN8742A 10/100 RMII Ethernet Self-Hosted Web UI + Stacked 12V PSU & Break-Away 2.42in OLED)",
+  "project": "Universal Programmer (STM32F429ZIT6)",
+  "description": "Tri-mode Universal Programmer (Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered Composite USB) on STM32F429ZIT6 (LQFP144, 168 MHz, 2 MB Flash) with 512 KB external FMC SRAM (IS61WV5128FBLL-10BLI), native 10/100 RMII Ethernet (LAN8742A + HR911105A), 4-bit SDIO microSD (EMIF06-MSD02N16), 2.42in SSD1309 OLED break-away front panel, 1.1-5.5V level shifters (SWD/JTAG/SPI/I2C/UPDI), and stacked 12 VDC Bottom PSU with direct 12 V HV UPDI (DG419DY).",
   "mcu": {
     "part": "STM32F429ZITx",
     "family": "STM32F4",
