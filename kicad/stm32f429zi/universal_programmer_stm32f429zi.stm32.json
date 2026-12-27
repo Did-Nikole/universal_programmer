@@ -313,40 +313,13 @@
       "initial_level": "low",
       "label": "I2C_PU_EN"
     },
-    "PA9": {
-      "mode": "af",
-      "signal": "USART1_TX",
-      "net": "WIFI_TX",
-      "speed": "high",
-      "label": "WIFI_TX",
-      "af": 7
-    },
-    "PA10": {
-      "mode": "af",
-      "signal": "USART1_RX",
-      "net": "WIFI_RX",
-      "speed": "high",
-      "label": "WIFI_RX",
-      "af": 7
-    },
-    "PC6": {
-      "mode": "gpio_output",
-      "net": "WIFI_EN",
-      "output_type": "push_pull",
-      "initial_level": "low",
-      "label": "WIFI_EN"
-    },
-    "PC7": {
-      "mode": "gpio_input",
-      "net": "WIFI_IO0",
-      "pull": "none",
-      "label": "WIFI_IO0"
-    },
     "PA8": {
-      "mode": "gpio_input",
-      "net": "WIFI_RTS",
-      "pull": "none",
-      "label": "WIFI_RTS"
+      "mode": "gpio_output",
+      "net": "ETH_NRST",
+      "output_type": "push_pull",
+      "initial_level": "high",
+      "label": "ETH_NRST",
+      "note": "LAN8742A active-low hardware reset (10k PU + 100nF)"
     },
     "PE0": {
       "mode": "gpio_output",
@@ -607,64 +580,73 @@
       "mode": "af",
       "signal": "ETH_CRS_DV",
       "af": 11,
-      "label": "ETH_CRS_DV (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_CRS_DV",
+      "speed": "very_high",
+      "label": "ETH_CRS_DV"
     },
     "PC1": {
       "mode": "af",
       "signal": "ETH_MDC",
       "af": 11,
-      "label": "ETH_MDC (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_MDC",
+      "speed": "high",
+      "label": "ETH_MDC"
     },
     "PA2": {
       "mode": "af",
       "signal": "ETH_MDIO",
       "af": 11,
-      "label": "ETH_MDIO (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_MDIO",
+      "speed": "high",
+      "label": "ETH_MDIO"
     },
     "PA1": {
       "mode": "af",
       "signal": "ETH_REF_CLK",
       "af": 11,
-      "label": "ETH_REF_CLK (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_REF_CLK",
+      "speed": "very_high",
+      "label": "ETH_REF_CLK"
     },
     "PC4": {
       "mode": "af",
       "signal": "ETH_RXD0",
       "af": 11,
-      "label": "ETH_RXD0 (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_RXD0",
+      "speed": "very_high",
+      "label": "ETH_RXD0"
     },
     "PC5": {
       "mode": "af",
       "signal": "ETH_RXD1",
       "af": 11,
-      "label": "ETH_RXD1 (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_RXD1",
+      "speed": "very_high",
+      "label": "ETH_RXD1"
     },
     "PB11": {
       "mode": "af",
       "signal": "ETH_TX_EN",
       "af": 11,
-      "label": "ETH_TX_EN (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_TX_EN",
+      "speed": "very_high",
+      "label": "ETH_TX_EN"
     },
     "PG13": {
       "mode": "af",
       "signal": "ETH_TXD0",
       "af": 11,
-      "label": "ETH_TXD0 (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_TXD0",
+      "speed": "very_high",
+      "label": "ETH_TXD0"
     },
     "PG14": {
       "mode": "af",
       "signal": "ETH_TXD1",
       "af": 11,
-      "label": "ETH_TXD1 (N/C)",
-      "note": "N/C in Rev 1 - reserved for future expansion"
+      "net": "ETH_TXD1",
+      "speed": "very_high",
+      "label": "ETH_TXD1"
     },
     "PB14": {
       "mode": "af",
@@ -711,11 +693,7 @@
       "mode": "I2C Fast Mode 400kHz (OLED 0x3C + 24LC16B + MCP4018 0x2F)"
     },
     "USART1": {
-      "enabled": true,
-      "mode": "Async UART (Optional J7 Wi-Fi Companion)",
-      "params": {
-        "baud_rate": 921600
-      }
+      "enabled": false
     },
     "USART3": {
       "enabled": true,

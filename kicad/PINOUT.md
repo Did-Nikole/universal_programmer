@@ -33,10 +33,12 @@
 | | `HV_PULSE_EN` | `PB10` | `DG419LDY` SPDT + `AO3401A` 12 V inject (10 kΩ pull-down) |
 | **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
 | | `HV_12V_SENSE` | **`PA3`** *(legacy `PA1`)* | `ADC1_IN3` (100 kΩ / 22 kΩ divider from `+12V_HV`; frees `PA1` `ETH_RMII_REF_CLK`) |
-| **Reserved Free Expansion (`F429ZI`)** | `USB_OTG_HS` (FS PHY) | **`PB14` / `PB15`** | Free (`OTG_HS_DM` / `OTG_HS_DP`) for future second USB expansion |
-| | `ETH_RMII` (AF11) | **`PA1, PA2, PA7, PC1, PC4, PC5, PB11, PG13, PG14`** | All 9 Ethernet RMII pins reserved N/C (`REF_CLK, MDIO, CRS_DV, MDC, RXD0, RXD1, TX_EN, TXD0, TXD1`) |
-| **Wi-Fi Header (`J7`, Optional)** | `WIFI_TX` / `WIFI_RX` | `PA9` / `PA10` | `USART1_TX` / `USART1_RX` (921.6 kbps – 2 Mbps companion link) |
-| | `WIFI_EN` / `WIFI_IO0` / `WIFI_RTS` | `PC6` / `PC7` / `PA8` | Module enable/reset, boot/IRQ, and flow-control handshake |
+| **10/100 RMII Ethernet (`LAN8742A` + `HR911105A`)** | `ETH_REF_CLK` / `ETH_MDIO` / `ETH_MDC` | **`PA1` / `PA2` / `PC1`** | `AF11` (`50 MHz` from `LAN8742A` `REFCLKO` via `33 Ω`, `1.5 kΩ` `MDIO` pull-up) |
+| | `ETH_CRS_DV` / `ETH_RXD0` / `ETH_RXD1` | **`PA7` / `PC4` / `PC5`** | `AF11` RMII RX data & carrier sense |
+| | `ETH_TX_EN` / `ETH_TXD0` / `ETH_TXD1` | **`PB11` / `PG13` / `PG14`** | `AF11` RMII TX data (`33 Ω` series damping) |
+| | `ETH_NRST` | **`PA8`** | Active-low `LAN8742A` hardware reset (`10 kΩ` pull-up + `100 nF`) |
+| **Reserved Free Expansion (`F429ZI`)** | `USB_OTG_HS` (FS PHY) | **`PB14` / `PB15`** | Reserved N/C (`OTG_HS_DM` / `OTG_HS_DP`) for future second USB expansion |
+| | Spare GPIOs (freed from Wi-Fi) | **`PA9, PA10, PC6, PC7`** | Free (`USART1` / general expansion) |
 | **DUT Power (Optional DNP)** | `DUT_PWR_EN` | `PE0` | Active-high enable for `U17` (`TPS63000`) & `U19` (`AP2171W`), `R35` 10 kΩ pull-down |
 | | `DUT_PWR_FAULT_N` | `PE1` | Active-low overcurrent `/FLG` from `U19` (`AP2171W`), `R36` 10 kΩ pull-up |
 | | `MCP4018` (`0x2F`) | `PB6` / `PB7` | Shares `I2C1` (`OLED_SCL`/`OLED_SDA`) to adjust `U17` output `1.26 V – 5.05 V` |

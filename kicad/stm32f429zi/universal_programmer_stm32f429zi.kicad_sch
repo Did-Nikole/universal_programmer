@@ -9,7 +9,7 @@
 		(date "2026-12-20")
 		(rev "1.0")
 		(company "OpenApptNZ (Nikole & Gemini)")
-		(comment 1 "STM32F429ZIT6 (LQFP144) + IS61WV5128BLL-10BLI (36-ball mini-BGA) 8-Sheet Unified Split-PCB Project (Main + Break-Away Front Panel + Stacked Bottom PSU)")
+		(comment 1 "STM32F429ZIT6 (LQFP144) + IS61WV5128BLL-10BLI (36-ball mini-BGA) 9-Sheet Unified Split-PCB Project (Main + Break-Away Front Panel + Stacked Bottom PSU)")
 	)
 	(lib_symbols)
 	(sheet
@@ -249,6 +249,41 @@
 		)
 		(property "Sheetfile" "sheet_stm32_storage.kicad_sch"
 			(at 25.4 132.665 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 30.48)
+		(size 76.2 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c70c6de9-771d-5c15-9e66-9d715690982d")
+		(property "Sheetname" "10/100 RMII Ethernet"
+			(at 114.3 29.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheet_ethernet.kicad_sch"
+			(at 114.3 71.7046 0)
 			(effects
 				(font
 					(size 1.27 1.27)

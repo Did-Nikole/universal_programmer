@@ -7586,7 +7586,7 @@
 		)
 		(uuid "9d44f16a-7c19-4168-a66c-8067c7a3cb4a")
 	)
-	(text "DEBUG SWD, WI-FI EXPANSION & FRONT-PANEL FFC"
+	(text "DEBUG SWD & FRONT-PANEL FFC"
 		(exclude_from_sim no)
 		(at 495.3 44.45 0)
 		(effects
@@ -7750,10 +7750,7 @@
 		(at 119.38 218.44)
 		(uuid "2749b890-fd55-45c2-8a15-9ae1f07d251e")
 	)
-	(no_connect
-		(at 185.42 198.12)
-		(uuid "2e58662d-6e30-4b3d-b0d8-da5ea5d32d93")
-	)
+
 	(no_connect
 		(at 518.16 67.31)
 		(uuid "3e8abcd8-9177-4136-aa8f-a8338b447556")
@@ -7782,10 +7779,7 @@
 		(at 185.42 246.38)
 		(uuid "5d945d42-2940-4355-bdae-47bec777ed85")
 	)
-	(no_connect
-		(at 119.38 185.42)
-		(uuid "5e4272ad-b75a-48a1-bd90-cd702122e13f")
-	)
+
 	(no_connect
 		(at 119.38 220.98)
 		(uuid "5ed5c6db-3a07-47e5-865b-884a52dabad0")
@@ -7850,10 +7844,7 @@
 		(at 119.38 172.72)
 		(uuid "decd810c-127f-4aa8-a2c6-119e4bf5f955")
 	)
-	(no_connect
-		(at 119.38 187.96)
-		(uuid "f5a7acaa-f7d8-45c4-9d85-9a205d9539cc")
-	)
+
 	(no_connect
 		(at 119.38 182.88)
 		(uuid "f8a9a3fb-e83a-4e62-9b76-6e4438874e19")
@@ -8398,16 +8389,7 @@
 		)
 		(uuid "37515415-4a33-4f86-b358-c3aec90295bc")
 	)
-	(wire
-		(pts
-			(xy 185.42 228.6) (xy 195.58 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38acbf21-93f2-4832-a08f-fd60c892a9d3")
-	)
+
 	(wire
 		(pts
 			(xy 431.8 91.44) (xy 424.18 91.44)
@@ -8498,16 +8480,7 @@
 		)
 		(uuid "40851954-08c8-4f00-8bc7-c8a5dbe0fef6")
 	)
-	(wire
-		(pts
-			(xy 520.7 134.62) (xy 513.08 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "421b6182-f9ac-41f0-9fb3-04e09abdf5f1")
-	)
+
 	(wire
 		(pts
 			(xy 119.38 157.48) (xy 109.22 157.48)
@@ -8528,16 +8501,7 @@
 		)
 		(uuid "44e87cbd-fe97-4f2d-b9f5-2d97afe5b850")
 	)
-	(wire
-		(pts
-			(xy 185.42 147.32) (xy 195.58 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ca784e-a4f4-4358-bcc5-7ca49dc89a15")
-	)
+
 	(wire
 		(pts
 			(xy 298.45 49.53) (xy 298.45 62.23)
@@ -8778,16 +8742,7 @@
 		)
 		(uuid "6a534b8e-dc20-4aae-8cb5-ccfec4993d67")
 	)
-	(wire
-		(pts
-			(xy 520.7 124.46) (xy 513.08 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b0d19cc-dbd9-411c-a2e4-fef208995878")
-	)
+
 	(wire
 		(pts
 			(xy 434.34 255.27) (xy 434.34 250.19)
@@ -9118,16 +9073,7 @@
 		)
 		(uuid "88ac4dd1-4317-47cb-acd3-67f4c1173ccc")
 	)
-	(wire
-		(pts
-			(xy 185.42 149.86) (xy 195.58 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88b2bf75-27bc-4bcf-9ed7-cf939a7167a9")
-	)
+
 	(wire
 		(pts
 			(xy 431.8 78.74) (xy 424.18 78.74)
@@ -9318,16 +9264,7 @@
 		)
 		(uuid "9a97365f-ccca-4a22-8dc0-d6ee513a52cf")
 	)
-	(wire
-		(pts
-			(xy 185.42 231.14) (xy 195.58 231.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4b54ce-d05c-46f8-8882-dc121cfc059a")
-	)
+
 	(wire
 		(pts
 			(xy 119.38 226.06) (xy 109.22 226.06)
@@ -9418,26 +9355,8 @@
 		)
 		(uuid "9e953080-c995-444b-9f99-f094634b05d1")
 	)
-	(wire
-		(pts
-			(xy 520.7 129.54) (xy 513.08 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ea09940-be6e-4911-9d23-ed23436a7a89")
-	)
-	(wire
-		(pts
-			(xy 520.7 127) (xy 513.08 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f4c6833-1fa3-47f6-8cf9-e4ba4168da42")
-	)
+
+
 	(wire
 		(pts
 			(xy 119.38 203.2) (xy 109.22 203.2)
@@ -9698,16 +9617,7 @@
 		)
 		(uuid "c79adfd7-5e1e-4f34-b5a6-17ad629eb0a4")
 	)
-	(wire
-		(pts
-			(xy 520.7 132.08) (xy 513.08 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c91fb0ee-e4d7-4434-800c-e4601e91e74a")
-	)
+
 	(wire
 		(pts
 			(xy 431.8 73.66) (xy 424.18 73.66)
@@ -10048,16 +9958,7 @@
 		)
 		(uuid "f3dd6745-c94e-44bb-9af2-d91e7a298a01")
 	)
-	(wire
-		(pts
-			(xy 185.42 152.4) (xy 195.58 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4e454b3-56a2-4d07-bff6-03861579a727")
-	)
+
 	(wire
 		(pts
 			(xy 424.18 83.82) (xy 431.8 83.82)
@@ -10318,16 +10219,7 @@
 		)
 		(uuid "40d0a221-f74d-4bec-a991-5dc4ecbe7b15")
 	)
-	(label "WIFI_EN"
-		(at 513.08 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "412a3331-6893-4382-97bf-eab7e3f5d1dd")
-	)
+
 	(label "SD_CD_N"
 		(at 424.18 91.44 180)
 		(effects
@@ -10608,26 +10500,8 @@
 		)
 		(uuid "badc4e56-ccd5-4419-a51e-2229350848ef")
 	)
-	(label "WIFI_RTS"
-		(at 195.58 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c4ac877a-af7c-4d7a-86f2-96a38dc77a47")
-	)
-	(label "WIFI_IO0"
-		(at 513.08 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c7fbf8aa-6efe-4a1d-aaf8-43d45ed5343b")
-	)
+
+
 	(label "SD_D2"
 		(at 365.76 71.12 180)
 		(effects
@@ -10668,16 +10542,7 @@
 		)
 		(uuid "d88f1225-e62a-4611-9522-62341e027cc9")
 	)
-	(label "WIFI_TX"
-		(at 195.58 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dc705200-bc0e-4130-b08e-1fec3212b8c3")
-	)
+
 	(label "MCU_BOOT0"
 		(at 109.22 134.62 180)
 		(effects
@@ -10698,16 +10563,7 @@
 		)
 		(uuid "e155cd09-450d-4dc3-bb8a-5a56df03e53f")
 	)
-	(label "WIFI_TX"
-		(at 513.08 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e46dc03a-f0f3-4725-8478-f5909a2e7df0")
-	)
+
 	(label "MCU_BOOT0"
 		(at 304.8 326.39 90)
 		(effects
@@ -10738,16 +10594,7 @@
 		)
 		(uuid "ec42837e-a0b4-4cca-9f70-8dbfb1446fff")
 	)
-	(label "WIFI_RX"
-		(at 195.58 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f0d473ec-57ac-436b-8be9-35a39ce9c1e5")
-	)
+
 	(label "MCU_NRST"
 		(at 292.1 274.32 180)
 		(effects
@@ -10768,46 +10615,10 @@
 		)
 		(uuid "f62f6906-d200-4906-864a-0af8d2dc8199")
 	)
-	(label "WIFI_IO0"
-		(at 195.58 231.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f7fd9b94-12af-425c-9229-1ee0b28ec49e")
-	)
-	(label "WIFI_EN"
-		(at 195.58 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fdd2e72b-6fa6-4a5a-b11f-f3890b381870")
-	)
-	(label "WIFI_RTS"
-		(at 513.08 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fee59f5a-b870-4100-9fe5-2ec46c4996d5")
-	)
-	(label "WIFI_RX"
-		(at 513.08 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ff72af8b-0284-4e22-893a-f00bd86da09b")
-	)
+
+
+
+
 	(global_label "FMC_A12"
 		(shape bidirectional)
 		(at 109.22 157.48 180)
@@ -14393,90 +14204,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x08")
-		(at 525.78 127 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6b4e688c-dcef-4ccc-a9d5-50765d7ad88e")
-		(property "Reference" "J4"
-			(at 521.208 114.808 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WIFI_EXP_8P"
-			(at 525.78 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
-			(at 525.78 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 525.78 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 525.78 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f321317c-63cd-4288-b6c1-19fc942cf9c7")
-		)
-		(pin "2"
-			(uuid "3e8ba8e4-a3c8-4a3f-9311-7b5560535c4c")
-		)
-		(pin "3"
-			(uuid "a61522dd-271f-46d9-83b5-6e7254ce773e")
-		)
-		(pin "4"
-			(uuid "494ada14-10d6-45a3-bcc3-b081d3dd1df7")
-		)
-		(pin "5"
-			(uuid "c7f388e8-2773-4720-8b3f-2f2f81a141d6")
-		)
-		(pin "6"
-			(uuid "11944a76-caf9-40c9-872b-0d80aab5c77a")
-		)
-		(pin "7"
-			(uuid "8df76ba9-596b-44c9-97ef-15d3cb935487")
-		)
-		(pin "8"
-			(uuid "daa021a1-561b-4e77-917a-6423d648fc44")
-		)
-		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "power:GND")
 		(at 513.08 121.92 0)
@@ -19215,18 +18943,9 @@
 			)
 		)
 	)
-	(no_connect
-		(at 185.42 129.54)
-		(uuid "18a44897-ad8a-54b5-a313-5881d5c7ee12")
-	)
-	(no_connect
-		(at 185.42 132.08)
-		(uuid "46022248-faca-5329-bb52-2a4572282ab0")
-	)
-	(no_connect
-		(at 185.42 144.78)
-		(uuid "0806cc8e-fee4-5e3f-9761-86fd0267ee15")
-	)
+
+
+
 	(no_connect
 		(at 185.42 205.74)
 		(uuid "117cc025-d4f7-5267-a1d6-3030a769e8ef")
@@ -19235,18 +18954,9 @@
 		(at 185.42 208.28)
 		(uuid "9867fc1d-8a26-5316-9118-f0d17a5ebe40")
 	)
-	(no_connect
-		(at 185.42 215.9)
-		(uuid "d57fbc56-9835-5db3-ab41-fcc752509a0c")
-	)
-	(no_connect
-		(at 185.42 223.52)
-		(uuid "fecb32f3-6d42-5e44-b600-ca32f8ade8b9")
-	)
-	(no_connect
-		(at 185.42 226.06)
-		(uuid "f714577c-bbcb-5cfb-9cdb-4ec034de0a55")
-	)
+
+
+
 	(wire
 		(pts (xy 185.42 134.62) (xy 190.5 134.62))
 		(stroke (width 0) (type default))
@@ -19362,78 +19072,12 @@
 		(uuid "57a4e1ea-aab5-51a8-b5c4-45eb85b7f1d3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
-	(text "ETH_TXD0 (N/C)"
-		(exclude_from_sim no)
-		(at 117.38 185.42 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify right)
-		)
-		(uuid "e8f8e0a8-e903-51e5-bd67-5cfeb00b3a79")
-	)
-	(text "ETH_TXD1 (N/C)"
-		(exclude_from_sim no)
-		(at 117.38 187.96 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify right)
-		)
-		(uuid "4dead869-583a-5b85-bb1c-d438c0493e03")
-	)
-	(text "ETH_REF_CLK (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 129.54 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "0dcbb537-3d98-5ab5-a623-160dc944367c")
-	)
-	(text "ETH_MDIO (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 132.08 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "080ebcc1-c9fe-5f3b-b838-7b22c6490e73")
-	)
-	(text "ETH_CRS_DV (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 144.78 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "beda91f6-e284-5f27-b15c-9942369ea616")
-	)
-	(text "ETH_TX_EN (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 198.12 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "7e48b41f-594a-5073-a824-68fb51a492c1")
-	)
+
+
+
+
+
+
 	(text "USB_HS_D- (N/C)"
 		(exclude_from_sim no)
 		(at 187.42 205.74 0)
@@ -19458,40 +19102,71 @@
 		)
 		(uuid "6b165a01-a39f-5da5-b8c4-3fbb2a835f04")
 	)
-	(text "ETH_MDC (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 215.9 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "2f6f0073-a6c5-5aa5-8e92-824665ac3ea2")
+
+
+
+	(no_connect (at 185.42 149.86) (uuid "ec31b986-a419-5a2e-a326-4ff3e763d511"))
+	(no_connect (at 185.42 152.4) (uuid "b2c9898d-6b2f-5028-b16d-0e63ae25c9e0"))
+	(no_connect (at 185.42 228.6) (uuid "c9990b55-7773-5f87-941e-7523cdb64400"))
+	(no_connect (at 185.42 231.14) (uuid "003bcbb7-28fd-57e0-838b-7239ba2f4ca0"))
+	(wire (pts (xy 185.42 129.54) (xy 190.5 129.54)) (stroke (width 0) (type default)) (uuid "dd3a903e-ef8f-507e-b005-2994bb514a0f"))
+	(global_label "ETH_REF_CLK" (shape bidirectional) (at 190.5 129.54 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "cac2dcba-fe4e-54d1-b21b-24652010f5e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
-	(text "ETH_RXD0 (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 223.52 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "6f40f56d-e0c8-5459-9eac-51255635a4c8")
+	(wire (pts (xy 185.42 132.08) (xy 190.5 132.08)) (stroke (width 0) (type default)) (uuid "884028c9-3517-58b5-8977-4528e3e91144"))
+	(global_label "ETH_MDIO" (shape bidirectional) (at 190.5 132.08 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "a55e5ca0-0b0e-5f2c-8fca-a6348c6fec9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
-	(text "ETH_RXD1 (N/C)"
-		(exclude_from_sim no)
-		(at 187.42 226.06 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-				(color 90 100 120 1)
-			)
-			(justify left)
-		)
-		(uuid "6af94d86-aabf-5ed4-900c-3b5099b4a28c")
+	(wire (pts (xy 185.42 144.78) (xy 190.5 144.78)) (stroke (width 0) (type default)) (uuid "9a25c9a3-358d-5ac1-87ba-d9910e515772"))
+	(global_label "ETH_CRS_DV" (shape bidirectional) (at 190.5 144.78 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "14386e73-dd62-52c9-a8d5-872baf8d1820")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 185.42 215.9) (xy 190.5 215.9)) (stroke (width 0) (type default)) (uuid "5a10b768-5ef3-5a5a-beb1-e434b3552a63"))
+	(global_label "ETH_MDC" (shape bidirectional) (at 190.5 215.9 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "bbacc1eb-376f-56ce-a8a5-cb2b0cee3be6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 185.42 223.52) (xy 190.5 223.52)) (stroke (width 0) (type default)) (uuid "a610e7cd-b6ec-5e00-8fcf-32768380739c"))
+	(global_label "ETH_RXD0" (shape bidirectional) (at 190.5 223.52 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "23a33eb5-8f0b-5714-a905-1237d3dd336b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 185.42 226.06) (xy 190.5 226.06)) (stroke (width 0) (type default)) (uuid "9c513c97-e2c9-5cec-9e28-d7ffce80b5d0"))
+	(global_label "ETH_RXD1" (shape bidirectional) (at 190.5 226.06 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "5f439915-4d68-5c67-91cb-1056858eb452")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 226.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 185.42 198.12) (xy 190.5 198.12)) (stroke (width 0) (type default)) (uuid "803460cb-a415-5e71-9f38-d765571effe1"))
+	(global_label "ETH_TX_EN" (shape bidirectional) (at 190.5 198.12 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "dbbfec7c-dbce-586b-9501-82b1251023d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 119.38 185.42) (xy 114.3 185.42)) (stroke (width 0) (type default)) (uuid "ae9547d0-c7a0-5b3a-be67-ab3e75b54407"))
+	(global_label "ETH_TXD0" (shape bidirectional) (at 114.3 185.42 180) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "e6efcadd-7840-5e5d-a7e7-c8ecef68ffc9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 119.38 187.96) (xy 114.3 187.96)) (stroke (width 0) (type default)) (uuid "0890665f-9354-5ae3-9b41-15adc79a82fb"))
+	(global_label "ETH_TXD1" (shape bidirectional) (at 114.3 187.96 180) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "2ee9092d-bfb1-5538-9506-08e972d7099e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 114.3 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 185.42 147.32) (xy 190.5 147.32)) (stroke (width 0) (type default)) (uuid "d2cc0a05-a98e-5004-b74b-a1d232e2e0e2"))
+	(global_label "ETH_NRST" (shape bidirectional) (at 190.5 147.32 0) (fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "c96ac1c1-2352-5121-bb42-aab47896328d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

@@ -12,7 +12,7 @@ A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller progr
   - **Production Menu**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #`, `Batch / Auto-Show Last Report`, `Enter MSC Mode`, and `Self-Test`.
   - **Timestamped CSV Reports**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs `date,time,device_serial,status,...` to `<package>_report.csv` in the microSD root.
 - **SD-Card Auto-Updater Bootloader (`firmware.upd`)**: Self-contained 64 KB bootloader (`stm32f405/bootloader/`, Flash Sectors 0–3 @ `0x08000000`) checks the microSD root for `firmware.upd`, verifies `chip_id`, version, and STM32 hardware CRC32, tracks state/version in the onboard `U16` `24LC16BT-I/OT` (SOT-23-5) I²C EEPROM (`0x50`–`0x57`), flashes the 960 KB main application (`0x08010000`), renames `FIRMWARE.UPD` → `FIRMWARE.BAK`, and jumps cleanly to the app.
-- **Optional Wi-Fi Web UI Header (`J7`)**: 8-pin 2.54 mm expansion header (`+5V`, `+3V3`, `GND`, `USART1` `PA9`/`PA10`, `EN`/`IO0`/`RTS`) for a drop-in ESP32-C3/S3 or STM Wi-Fi module hosting a drag-and-drop browser UI (see [docs/wifi_webui.md](docs/wifi_webui.md)).
+- **Native 10/100 RMII Ethernet (`LAN8742A` + `HR911105A` RJ45 MagJack)**: Self-hosted embedded Web UI directly on the `STM32F429ZIT6` (2 MB Flash + 512 KB FMC SRAM) for plug-and-play LAN access and fast 100 Mbps `.upkg` uploads directly to microSD.
 - **PC-Tethered Mode**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`).
 
 ## Repository Layout
@@ -30,7 +30,7 @@ universal_programmer/
 │   ├── BOM.md                  # Verified manufacturer BOM & footprints
 │   ├── PINOUT.md               # STM32 pin assignments
 │   ├── libs/                   # Project-local KiCad libraries (st_emif, issi_sram)
-│   ├── stm32f429zi/            # Active Unified Split-PCB Project: Main (STM32F429ZIT6 + 512 KB FMC SRAM + USB-C standalone + stm32projectviewer config) + Break-Away Front Panel + Stacked 12V Bottom PSU (8-sheet, 1 PCB)
+│   ├── stm32f429zi/            # Active Unified Split-PCB Project: Main (STM32F429ZIT6 + 512 KB FMC SRAM + LAN8742A Ethernet + USB-C standalone + stm32projectviewer config) + Break-Away Front Panel + Stacked 12V Bottom PSU (9-sheet, 1 PCB)
 │   ├── parallel_zif_adapter/   # Plug-in SPI-to-Parallel 40-pin ZIF sub-PCB (3x MCP23S17)
 │   └── archive/                # Archived STM32F405RG, STM32F407VG & STM32F429VG KiCad projects (*.tar.gz)
 ├── stm32f405/                  # Bare-metal STM32 firmware, SD bootflasher & host unit tests
