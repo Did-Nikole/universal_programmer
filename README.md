@@ -1,19 +1,22 @@
 # Universal Programmer
 
-A dual-mode (**PC-Tethered + Standalone Batch**) universal microcontroller programmer supporting **STM32 SWD**, **JTAG**, and **AVR UPDI (including 12 V high-voltage unlock)** across **1.1 V – 5.5 V** targets.
+A tri-mode (**Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered USB**) universal microcontroller programmer built on **`STM32F429ZIT6`** (2 MB Flash + 512 KB external FMC SRAM + native **10/100 RMII Ethernet**), supporting **STM32 SWD**, **JTAG**, **AVR UPDI (including 12 V high-voltage unlock)**, **SPI NOR Flash**, **AVR ISP**, and **I²C EEPROM** across **1.1 V – 5.5 V** targets.
 
 ## Key Features
-- **Protocols**: STM32 SWD, JTAG, AVR UPDI (single-wire 8E2 + isolated 12 V HV pulse via `MT3608` + `DG419DY`), **SPI NOR Flash** (`25Qxx`), **AVR ISP**, and **I²C EEPROM** (`24Cxx`, open-drain emulated with switchable 1.1 V–5.5 V 4.7 kΩ pull-ups on `PB9`).
-- **Wide Target Voltage (`1.1 V – 5.5 V`)**: Direction-controlled `SN74LXC1T45DBVR` dual-supply level shifters with live `VREF` ADC safety interlock (supports 1.2 V through 5.0 V DUTs).
+- **Protocols**: STM32 SWD, JTAG, AVR UPDI (single-wire `USART3` 8E2 + direct 12 V HV pulse via `AO3401A` + `DG419DY`), **SPI NOR Flash** (`25Qxx`), **AVR ISP**, and **I²C EEPROM** (`24Cxx`, open-drain emulated with MOSFET-switched 1.1 V–5.5 V 4.7 kΩ pull-ups on `PB9`).
+- **Wide Target Voltage (`1.1 V – 5.5 V`)**: Direction-controlled `SN74LXC1T45DBVR` dual-supply level shifters with live `VREF` ADC safety interlock (supports 1.2 V through 5.0 V DUTs) plus optional DNP programmable `1.26 V – 5.05 V` DUT power supply (`TPS63000` + `MCP4018` + `AP2171W` + `LM66100`).
+- **Unified Stacked Split-PCB Architecture (`kicad/stm32f429zi/`)**:
+  - **Top Main PCB (4-Layer JLCPCB `JLC04161H-7628`, `100 × 80 mm`)**: `STM32F429ZIT6` (LQFP144), `IS61WV5128FBLL-10BLI` 512 KB parallel FMC SRAM, `LAN8742A` + `HR911105A` 10/100 Ethernet, 4-bit SDIO microSD (`EMIF06-MSD02N16`), target level shifters, plus standalone USB-C + local `AP2112K-3.3` LDO (runs & tests standalone over USB-C without the PSU board).
+  - **Break-Away Front Panel (`100 × 45 mm`)**: Bare 2.42" `SSD1309` 128×64 I²C OLED (with rear `MT3608` 12.6 V panel boost), EC11 rotary encoder, dedicated **`PROG`** tactile button (**2.0 s push-and-hold**), `PB2` (`BOOT1`) 3.3 V `WS2812B` RGB status LED, and 10-pin 1.0 mm FFC interconnect (`J5` ↔ `J9`).
+  - **Bottom PSU PCB (2-Layer, `100 × 80 mm`)**: `12 VDC` `5.5×2.1 mm` barrel jack → `TPS54302` `5.08 V / 3 A` synchronous buck + `SS34` OR-ing, direct `12 V` HV UPDI gate/sense/`DG419DY` pulse switch, optional DNP programmable DUT supply, and separated `2×6` (`J_PWR`) + `2×5` (`J_CTRL`) stacking headers.
+- **Native 10/100 RMII Ethernet (`LAN8742A` + `HR911105A` RJ45 MagJack)**: Self-hosted embedded Web UI (`html/`) served directly from the `STM32F429ZIT6` over LAN (HTTP + DHCP/mDNS) for plug-and-play browser control and fast 100 Mbps `.upkg` uploads staged through the 512 KB FMC SRAM to microSD.
 - **Standalone Batch Programming**:
-  - **microSD Storage** (4-bit SDIO protected by ST `EMIF06-MSD02N16`) using a flat root filesystem (`*.upkg`, `*_report.csv`, `*_serial.txt`).
+  - **microSD Storage** (4-bit SDIO protected by ST `EMIF06-MSD02N16`) using a flat root filesystem (`*.upkg`, `*.batch.json`, `devices.json`, `programming.log`).
   - **`.upkg` Package Format**: Standard uncompressed POSIX `ustar` `.tar` archive containing `manifest.json` and `firmware.bin` (plus optional `flash_algo.bin`).
-  - **Production UI**: 128×64 I²C OLED, EC11 rotary encoder (menu navigate & select only), dedicated **`PROG`** tactile button (**2.0 s push-and-hold** to arm & execute), 3.3 V inline-ASM `WS2812B` RGB status LED (Green / Blue / Amber / Red `1–9` error blink codes), and piezo buzzer.
-  - **Production Menu**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #`, `Batch / Auto-Show Last Report`, `Enter MSC Mode`, and `Self-Test`.
-  - **Timestamped CSV Reports**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs `date,time,device_serial,status,...` to `<package>_report.csv` in the microSD root.
-- **SD-Card Auto-Updater Bootloader (`firmware.upd`)**: Self-contained 64 KB bootloader (`stm32f405/bootloader/`, Flash Sectors 0–3 @ `0x08000000`) checks the microSD root for `firmware.upd`, verifies `chip_id`, version, and STM32 hardware CRC32, tracks state/version in the onboard `U16` `24LC16BT-I/OT` (SOT-23-5) I²C EEPROM (`0x50`–`0x57`), flashes the 960 KB main application (`0x08010000`), renames `FIRMWARE.UPD` → `FIRMWARE.BAK`, and jumps cleanly to the app.
-- **Native 10/100 RMII Ethernet (`LAN8742A` + `HR911105A` RJ45 MagJack)**: Self-hosted embedded Web UI directly on the `STM32F429ZIT6` (2 MB Flash + 512 KB FMC SRAM) for plug-and-play LAN access and fast 100 Mbps `.upkg` uploads directly to microSD.
-- **PC-Tethered Mode**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`).
+  - **Production Menu & Audio/Visual Feedback**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #` (with optional batch end/stop limit), `Batch / Auto-Show Last Report`, `Enter MSC Mode`, `Self-Test`, `WS2812B` Green / Blue / Amber / Red `1–9` error blink codes, and piezo buzzer.
+  - **Timestamped Audit Logs**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs every job to the microSD root.
+- **SD-Card Auto-Updater Bootloader (`firmware.upd`)**: Self-contained 64 KB bootloader (`stm32f405/bootloader/`, Flash Sectors 0–3 @ `0x08000000`) checks the microSD root for `firmware.upd`, verifies `chip_id`, version, and STM32 hardware CRC32, tracks state/version in the onboard `U8` `24LC16BT-I/OT` (SOT-23-5) I²C EEPROM (`0x50`–`0x57`), flashes the 1,984 KB main application (`0x08010000`), renames `FIRMWARE.UPD` → `FIRMWARE.BAK`, and jumps cleanly to the app.
+- **PC-Tethered Mode & Future Expansion**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`), plus `PB14`/`PB15` (`USB_OTG_HS` Host) reserved N/C for future USB expansion.
 
 ## Repository Layout
 
@@ -22,8 +25,9 @@ universal_programmer/
 ├── Makefile                    # Builds & tests both pc/ and stm32f405/
 ├── project.md                  # Full system architecture & specification
 ├── docs/
-│   ├── programmable_dut_supply.md  # Future Rev 2 note (1.1V–5.0V buck-boost DUT supply)
-│   └── wifi_webui.md               # Optional J7 Wi-Fi companion header & browser Web UI spec
+│   ├── DS_*.pdf                    # Archived manufacturer IC datasheets
+│   ├── programmable_dut_supply.md  # Optional DNP 1.26V–5.05V buck-boost DUT supply design note
+│   └── wifi_webui.md               # Legacy Web UI protocol spec (now self-hosted over LAN Ethernet)
 ├── html/                       # Zero-dependency embedded Web UI prototype + Bench Simulator
 ├── pc/                         # C++20 host CLI (.upkg packer/inspector & CSV report analyzer)
 ├── kicad/                      # KiCad 9 projects (0 ERC errors, unrouted 4-layer PCBs)
@@ -45,12 +49,10 @@ Requires `g++` (C++20), `make`, `python3`, and `arm-none-eabi-gcc`:
 # Clone with the stm32_sdcard_bootloader submodule (or run `git submodule update --init --recursive`)
 git clone --recursive <repo-url>
 
-# Build PC CLI, 64 KB SD bootloader, 960 KB main app, and firmware.upd (default MCU=f405rg)
+# Build PC CLI, 64 KB SD bootloader, main app, and firmware.upd (default MCU=f429zi)
 make build -j $(nproc)
 
-# Build STM32 firmware + firmware.upd for STM32F407VG, STM32F429VG, or STM32F429ZI
-make -C stm32f405 MCU=f407vg VERSION=1.0.0 build
-make -C stm32f405 MCU=f429vg VERSION=1.0.0 build
+# Build STM32 firmware + firmware.upd for STM32F429ZI (default), or legacy f429vg / f407vg / f405rg
 make -C stm32f405 MCU=f429zi VERSION=1.0.0 build
 
 # Run both PC and STM32 host-side unit test suites

@@ -1,11 +1,12 @@
 # Universal Programmer — Project Specification
 
 ## Overview
-A **dual-mode (PC-Tethered + Standalone Batch) Universal Programmer** supporting **STM32 SWD**, **JTAG**, and **AVR UPDI** targets:
+A **tri-mode (Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered USB) Universal Programmer** built around **`STM32F429ZIT6` (LQFP144)** + **512 KB external FMC SRAM** + **native 10/100 RMII Ethernet**, supporting **STM32 SWD**, **JTAG**, **AVR UPDI (12 V HV)**, **SPI NOR Flash**, **AVR ISP**, and **I²C EEPROM** targets:
 
-1. **Standalone Batch Mode**: Powered via USB-C (5 V power bank or adapter), load custom `.upkg` bundles (uncompressed `ustar` TAR containing `manifest.json` + `firmware.bin`) from a **microSD card**, navigate & select source/mode via a **128×64 OLED display + EC11 rotary push-encoder**, press-and-hold a **dedicated `PROG` (EN-PROGRAMMING) tactile push button for 2 seconds** to program, monitor status via a **WS2812B RGB LED** & buzzer, and automatically **write a PASS/FAIL CSV report** back to the microSD card.
-2. **PC-Tethered Mode**: Composite USB device (**CMSIS-DAP v2** for OpenOCD/pyOCD + **USB-CDC** for SerialUPDI + **USB Mass Storage** to mount the microSD card for drag-and-drop `.upkg` uploads & reading reports).
-3. **Electrical Stage**: **1.1 V – 5.5 V** VREF-sensed direction-controlled level shifting (`SN74LXC1T45DBVR`, supports 1.2 V targets) + **12 V high-voltage UPDI boost & isolation circuit**.
+1. **Standalone Batch Mode**: Powered from `12 VDC` (Bottom PSU Board) or standalone USB-C, load custom `.upkg` bundles (uncompressed `ustar` TAR containing `manifest.json` + `firmware.bin`) from a **microSD card**, navigate & select source/mode via a **2.42" 128×64 `SSD1309` OLED display + EC11 rotary push-encoder**, press-and-hold a **dedicated `PROG` (EN-PROGRAMMING) tactile push button for 2 seconds** to program, monitor status via a **`PB2` `WS2812B` RGB LED** & buzzer, and automatically **write timestamped PASS/FAIL logs** back to the microSD card.
+2. **Self-Hosted LAN Web UI Mode**: Native **10/100BASE-TX RMII Ethernet (`LAN8742A` + `HR911105A` RJ45 MagJack)** allows the `STM32F429ZIT6` (2 MB Flash + 512 KB FMC SRAM) to self-host the zero-dependency embedded Web UI (`html/`) over LAN (HTTP + DHCP/mDNS) for drag-and-drop 100 Mbps `.upkg` uploads, batch management, live status, and log downloads — with zero Wi-Fi provisioning or external ESP32 companion required.
+3. **PC-Tethered Mode**: Composite USB device (**CMSIS-DAP v2** for OpenOCD/pyOCD + **USB-CDC** for SerialUPDI + **USB Mass Storage** to mount the microSD card).
+4. **Electrical Stage & Stacked Split-PCB Design**: **1.1 V – 5.5 V** VREF-sensed direction-controlled level shifting (`SN74LXC1T45DBVR`), MOSFET-switched 4.7 kΩ I²C pull-ups (`PB9`), direct **12 V high-voltage UPDI pulse & isolation switch (`AO3401A` + `DG419DY`)**, and optional DNP programmable `1.26 V – 5.05 V` DUT power supply on the stacked Bottom PSU PCB.
 
 ---
 
@@ -13,51 +14,50 @@ A **dual-mode (PC-Tethered + Standalone Batch) Universal Programmer** supporting
 
 ```mermaid
 flowchart LR
-    PC["Host PC / 5V Power<br/>(USB-C: CMSIS-DAP + CDC + MSC)"]
-    PWR["USB-C + 3.3V LDO<br/>(ESD, 500mA PTC)"]
-    MCU["STM32F405RGT6 (LQFP64)<br/>168 MHz, 1 MB Flash, 192 KB RAM"]
-    SD["microSD Card Slot<br/>(4-bit SDIO + FatFs)"]
-    UI["128x64 I2C OLED<br/>+ EC11 Select Encoder<br/>+ Dedicated PROG Button<br/>+ WS2812B & Piezo Buzzer"]
-    SHIFT["1.1V–5.5V Level Shifters<br/>(SN74LXC1T45DBVR, VREF-powered)"]
-    HV["12V Boost + Isolation Switch<br/>(TPS61040 + High-Side FET)"]
-    SWD["10-Pin 1.27mm<br/>SWD / JTAG Header"]
+    PSU["Bottom PSU PCB (100x80mm, 2L)<br/>12VDC -> TPS54302 5.08V/3A Buck<br/>+ Direct 12V HV UPDI (DG419DY)<br/>+ Optional DNP Prog. DUT Supply"]
+    PC["Host PC / Standalone USB-C<br/>(USB-FS: CMSIS-DAP + CDC + MSC)<br/>+ Local AP2112K-3.3 LDO"]
+    LAN["10/100 LAN Ethernet<br/>(LAN8742A RMII PHY + HR911105A<br/>+ USBLC6-4SC6 ESD -> Self-Hosted Web UI)"]
+    MCU["STM32F429ZIT6 (LQFP144)<br/>168 MHz, 2 MB Flash, 256 KB SRAM"]
+    SRAM["512 KB Parallel FMC SRAM<br/>(IS61WV5128FBLL-10BLI, Bank 1)"]
+    SD["microSD Card Slot<br/>(4-bit SDIO + EMIF06 + 24LC16B)"]
+    UI["Break-Away Front Panel (100x45mm)<br/>2.42in SSD1309 OLED + EC11 Encoder<br/>+ Dedicated PROG Button + PB2 WS2812B"]
+    SHIFT["1.1V–5.5V Level Shifters<br/>(SN74LXC1T45DBVR + FET I2C PU)"]
+    SWD["10-Pin 1.27mm<br/>SWD / JTAG / SPI / I2C"]
     UPDI["6-Pin 2.54mm<br/>UPDI Header (12V HV)"]
 
-    PC <-->|USB-FS| PWR
-    PWR -->|3.3V & D+/D-| MCU
-    PWR -->|5V Input| HV
-    MCU <-->|SDIO 4-bit| SD
-    MCU <-->|I2C + Quad Enc + GPIO| UI
-    MCU <-->|SWD/JTAG + DIR| SHIFT
-    MCU <-->|Single-Wire USART| SHIFT
-    MCU -->|HV_EN, PULSE_EN, ADC Sense| HV
-    SHIFT <-->|1.8V–5.5V| SWD
-    SHIFT <-->|1.8V–5.5V via HV Iso| UPDI
-    HV -->|12V Current-Limited Pulse| UPDI
+    PSU <-->|J_PWR 2x6 + J_CTRL 2x5| MCU
+    PC <-->|USB-FS + 5V OR-ing| MCU
+    LAN <-->|RMII AF11 + PA8 NRST| MCU
+    MCU <-->|30-Pin FMC Bus| SRAM
+    MCU <-->|SDIO 4-bit + I2C1| SD
+    MCU <-->|10-Pin FFC J5/J9| UI
+    MCU <-->|SWD/JTAG/SPI/I2C| SHIFT
+    MCU <-->|USART3 8E2 + DIR| SHIFT
+    SHIFT <-->|1.1V–5.5V| SWD
+    PSU -->|12V Current-Limited Pulse| UPDI
+    SHIFT <-->|1.1V–5.5V via DG419DY| UPDI
 ```
 
 ---
 
-## 2. Hardware Architecture (KiCad 9)
+## 2. Hardware Architecture (KiCad 9 — Unified Split-PCB Project)
 
-### 2.1 Probe MCU: `STM32F405RGT6` (LQFP64)
-- **Specs**: 168 MHz Cortex-M4F, **1 MB Flash**, **192 KB SRAM**, native **4-bit SDIO** peripheral for fast microSD reads/writes, USB-FS OTG (with 16 MHz HSE `3225` crystal), hardware **RTC with `VBAT` backup domain** (32.768 kHz LSE crystal on `PC14`/`PC15` + **CR2032** coin-cell battery holder for accurate offline timestamps), hardware quadrature encoder timer (`TIMx` for EC11), I²C for OLED, USART for UPDI, 12-bit ADC for VREF & 12 V rail sensing, and 64 pins with zero pin-mux conflicts.
-- **Why STM32F405**: Ample Flash and SRAM headroom to run TinyUSB (`CMSIS-DAP v2` + `CDC` + `MSC`), FatFs, the 128×64 OLED UI, and standalone on-chip flashing engines for STM32, AVR UPDI, and JTAG simultaneously.
+### 2.1 Probe MCU & Memory: `STM32F429ZIT6` (LQFP144) + `512 KB` FMC SRAM
+- **MCU Specs**: 168 MHz Cortex-M4F, **2 MB Flash** (64 KB SD-card auto-updater bootloader + **1,984 KB** application space), **256 KB internal SRAM** (192 KB main + 64 KB CCM), native **10/100 Ethernet MAC (RMII)**, native **4-bit SDIO**, **USB-FS OTG** (`PA11`/`PA12` with 16 MHz HSE `3225` crystal) plus reserved **`USB_OTG_HS`** (`PB14`/`PB15` marked N/C for future expansion), hardware **RTC with `VBAT` backup domain** (32.768 kHz LSE crystal on `PC14`/`PC15` + **CR2032** coin-cell holder), hardware quadrature encoder (`TIM3` on `PA6`/`PB5`), `I2C1` (`PB6`/`PB7`), `USART3` UPDI (`PD8`/`PD9`), and 12-bit `ADC1` (`PA0` `VREF_SENSE`, `PA3` `HV_12V_SENSE`).
+- **External 512 KB Parallel SRAM (`U12`, `IS61WV5128FBLL-10BLI`)**: 36-ball mini-BGA (`0x60000000`, FMC Bank 1 `NE1`) provides fast zero-wear staging for 100 Mbps Ethernet `.upkg` uploads, firmware unpacking/verification, and batch buffering without slamming the microSD card.
+- **Bootloader EEPROM (`U8`, `24LC16BT-I/OT`, SOT-23-5)**: Shares `I2C1` (`0x50`–`0x57`) for `firmware.upd` version and flashing-state tracking.
 
-### 2.2 Standalone UI & Storage Peripherals
-- **microSD Card Slot**: Push-push microSD socket connected via **4-bit SDIO** through ST's **`EMIF06-MSD02N16`** (6-line EMI filter, IEC 61000-4-2 ESD protection, and integrated pull-up resistors) + card-detect switch (`SD_CD`).
-- **OLED Display**: **0.96" or 1.3" 128×64 I²C OLED** (`SSD1306` / `SH1106`) via 4-pin header (`3V3`, `GND`, `SCL`, `SDA`) mounted cleanly on the top face of the PCB.
-- **User Controls (Separated for Safety)**:
-  - **EC11 Rotary Push-Encoder** *(Menu Navigation & Select Only)*:
-    - Hardware RC debouncing (10 kΩ + 10 nF) on `ENC_A`, `ENC_B`, and `ENC_SW`.
-    - `ENC_A` / `ENC_B` wired to an STM32 hardware quadrature encoder timer.
-    - `ENC_SW` used exclusively for **Select / Enter / Back** in the OLED menu.
-  - **Dedicated `PROG` (`EN-PROGRAMMING`) Tactile Push Button**:
-    - Separate tactile switch with hardware RC debouncing (10 kΩ + 10 nF) wired to an STM32 EXTI/GPIO (`PROG_BTN_N`, active-low).
-    - **Push-and-hold (2.0 s)** arms and starts programming — completely decoupled from menu selection so navigating can never accidentally trigger a flash.
-- **Status LED (`WS2812B`) & Buzzer**:
-  - Single **`WS2812B`** addressable RGB LED powered directly from **3.3 V** (with 100 nF decoupling capacitor and 330 Ω series resistor — no level shifter needed), driven by a standard STM32 GPIO (`PB12`) using **cycle-accurate inline assembly bit-banging** (with `PRIMASK` interrupts saved/disabled for the ~30 µs 24-bit frame and restored immediately after).
-  - Compact 3.3 V piezo buzzer (PWM-driven) for distinct PASS/FAIL audio feedback during rapid batch flashing.
+### 2.2 Native 10/100 RMII Ethernet (`sheet_ethernet.kicad_sch`)
+- **PHY (`U26`, `LAN8742A-CZ-TR`, QFN-24)**: Strapped for `PHYAD=0`, internal `1.2 V` `VDDCR` LDO enabled (`1 µF` + `470 pF`), `12.1 kΩ 1%` `RBIAS`, `1.5 kΩ` `MDIO` pull-up, `PA8` hardware reset (`ETH_NRST`), and `25 MHz` `3225` crystal (`Y3`) generating the `50 MHz` `REF_CLK` output to `PA1` via `33 Ω` damping.
+- **RJ45 MagJack (`J15`, `HR911105A`)**: Integrated 10/100 magnetics + Green Link / Yellow Activity LEDs (active-high to preserve `REGOFF=0` & `nINTSEL=0` straps), 4× `49.9 Ω 1%` terminations to ferrite-filtered `+3V3_ETH`, `U27` (`USBLC6-4SC6`) ESD protection, and `1 nF 2 kV` || `1 MΩ` shield RC.
+
+### 2.3 Standalone UI & Storage Peripherals
+- **microSD Card Slot (`J3`, Molex `104031-0811`)**: Connected via **4-bit SDIO** through ST's **`EMIF06-MSD02N16`** (`U7`, 6-line EMI filter, IEC 61000-4-2 ESD protection, and integrated pull-up resistors) + mechanical card-detect (`PD3`).
+- **Break-Away Front Panel (`sheet_front_panel.kicad_sch`)**:
+  - Bare **2.42" 128×64 I²C OLED (`GME12864-103` / `SSD1309`)** mounted directly into twist-lock bezel slots (`H1`) with a `20.0 × 2.5 mm` wrap-around ribbon slot to a rear `B.Cu` 24-pin 0.5 mm FPC connector (`J8`) and dedicated `MT3608` (`U19`) 12.6 V panel boost circuit.
+  - **EC11 Rotary Push-Encoder** (`SW1`, hardware RC debounced on `PA6`/`PB5` `TIM3` + `PB0` select click — menu navigation & select only).
+  - **Dedicated `PROG` Tactile Push Button** (`SW2`, `PB1`, active-low, **2.0 s push-and-hold** to arm and execute).
+  - **`WS2812B` RGB Status LED (`D2`)** on **`PB2` (`BOOT1`)** powered directly from 3.3 V via `330 Ω` using cycle-accurate inline-ASM bit-banging, plus `PB8` (`TIM4_CH3`) piezo buzzer (`BZ1`) for PASS/FAIL feedback.
 
 #### WS2812B Status & Error Blink Codes (`0–9`)
 | Color / Pattern | Meaning | Error Code |
@@ -70,23 +70,25 @@ flowchart LR
 | ↳ 2 blinks | microSD card missing, mount error, or report write failure | `2` |
 | ↳ 3 blinks | Invalid `.upkg` (corrupt TAR, bad `manifest.json`, or CRC error) | `3` |
 | ↳ 4 blinks | Target `VREF` out of allowed bounds (`vref_min_mv` – `vref_max_mv`) | `4` |
-| ↳ 5 blinks | 12 V HV UPDI boost fault (rail failed to reach 11.5 V – 12.5 V) | `5` |
+| ↳ 5 blinks | 12 V HV UPDI rail fault (rail failed to reach 11.5 V – 12.5 V) | `5` |
 | ↳ 6 blinks | Target not detected / SWD, JTAG, or UPDI connect timeout | `6` |
 | ↳ 7 blinks | Target `IDCODE` / chip signature mismatch | `7` |
 | ↳ 8 blinks | Target flash erase or write failure | `8` |
 | ↳ 9 blinks | Post-flash verification (CRC32) failed | `9` |
 
-### 2.3 Target Level Shifting (1.1 V – 5.5 V) & 12 V HV UPDI
-- **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (**1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`) instead of auto-direction translators, supporting 1.2 V through 5.0 V targets with clean edges on programming cables.
-- **SWD / JTAG / SPI / I²C Header**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and switchable 4.7 kΩ I²C pull-ups (`U14`/`U15` `SN74LXC1T45DBVR` controlled by `PB9`, Hi-Z when disabled for zero SWD/JTAG cross-talk).
-- **UPDI + 12 V HV Header**: Physically separate **6-pin 2.54 mm UPDI** header (`UPDI`, `GND`, `VREF`) to prevent accidentally applying 12 V to ARM SWD pins:
-  - `TPS61040` 5 V → 12.0 V boost converter (`HV_BOOST_EN` with hardware pull-down).
-  - High-side P-MOSFET (`AO3401A`) + N-MOSFET (`2N7002`) driver + 150 Ω current-limiting resistor.
-  - 15 V-rated analog/FET isolation switch disconnects the 5.5 V-max `SN74LVC1T45` from `UPDI` with firmware-enforced dead-time before pulsing 12 V.
-  - STM32 ADC monitors both `VREF` (1.65 V – 5.5 V interlock) and `12V_HV` (11.5 V – 12.5 V interlock) before any programming or HV pulse begins.
+### 2.4 Target Level Shifting (1.1 V – 5.5 V) & Direct 12 V HV UPDI
+- **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (`U13`–`U18`, **1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`).
+- **SWD / JTAG / SPI / I²C Header (`J7`)**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and **MOSFET-switched 4.7 kΩ I²C pull-ups** (`Q4` `2N7002` + `Q5`/`Q6` `AO3401A` controlled by `PB9`).
+- **UPDI + 12 V HV Header (`J6`)**: Physically separate **6-pin 2.54 mm UPDI** header (`TGT_UPDI`, `GND`, `TGT_VREF`):
+  - Driven directly from the Bottom PSU Board's `12 VDC` input (no boost converter needed on the HV rail!) via high-side `AO3401A` (`Q8`) + `2N7002` (`Q9`) gate switch (`PB12` `HV_BOOST_EN`) and `150 Ω` current-limiting resistor (`R47`).
+  - 44 V-rated break-before-make SPDT switch **`DG419DY-T1-E3`** (`U21`, `PB10` `HV_PULSE_EN`, default NC = `UPDI_DATA_LV`, NO = `HV_PULSE_LIM`) isolates the 5.5 V-max `SN74LXC1T45` during 12 V pulses.
+  - STM32 `ADC1` monitors both `VREF` (`PA0`) and `12V_HV` (`PA3`) before any programming or HV pulse begins.
 
-### 2.4 Physical Form Factor
-- **Benchtop / Handheld Pod**: ~85 × 50 mm, **4-layer PCB** (`Signal / GND / 3V3+Power / Signal`) for clean USB impedance, quiet analog ADC sensing, and ergonomic layout of the OLED, EC11 encoder, dedicated `PROG` button, WS2812B LED, microSD slot, USB-C port, and target headers.
+### 2.5 Unified Split-PCB Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
+All 3 boards live in one unified KiCad 9 project (`universal_programmer_stm32f429zi.kicad_pcb`, split via plugin into separate manufacturing files):
+- **Top Main PCB (`100 × 80 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +3V3`, 90 Ω USB differential pair, standalone USB-C + local `AP2112K-3.3` LDO so the Main board can be flashed and tested standalone without the PSU board.
+- **Break-Away Front Panel (`100 × 45 mm`)**: V-scored below the Main PCB with 6× M2.5 mounting holes and reversible 10-pin 1.0 mm FFC interconnect (`J5` ↔ `J9`).
+- **Bottom PSU PCB (`100 × 80 mm`, 2-layer)**: Stacks underneath the Main PCB on 4× shared M3 corner standoffs (`H8–H11 ↔ H12–H15`) via physically separated `2×6` Power/HV (`J10 ↔ J12`) and `2×5` 3.3 V Control (`J11 ↔ J13`) 2.54 mm headers. Hosts the `12 VDC` `5.5×2.1 mm` barrel jack (`J14`), `TPS54302` `5.08 V / 3 A` synchronous buck (`U20`), `SS34` OR-ing (`D6`), 12 V HV UPDI stage (`Q8`/`Q9`/`U21`), and optional DNP programmable `1.26–5.05 V` DUT supply (`U22`–`U25`).
 
 ---
 

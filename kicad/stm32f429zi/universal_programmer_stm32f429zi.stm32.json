@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project": "Universal Programmer (STM32F429ZIT6 + 512KB FMC SRAM)",
+  "project": "Universal Programmer (STM32F429ZIT6 + 512KB FMC SRAM + LAN8742A 10/100 RMII Ethernet Self-Hosted Web UI + Stacked 12V PSU & Break-Away 2.42in OLED)",
   "mcu": {
     "part": "STM32F429ZITx",
     "family": "STM32F4",
