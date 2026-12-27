@@ -16,7 +16,7 @@ A **tri-mode (Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered USB) Unive
 flowchart LR
     PSU["Bottom PSU PCB (100x80mm, 2L)<br/>12VDC -> TPS54302 5.08V/3A Buck<br/>+ Direct 12V HV UPDI (DG419DY)<br/>+ Optional DNP Prog. DUT Supply"]
     PC["Host PC / Standalone USB-C<br/>(USB-FS: CMSIS-DAP + CDC + MSC)<br/>+ Local AP2112K-3.3 LDO"]
-    LAN["10/100 LAN Ethernet<br/>(LAN8742A RMII PHY + HR911105A<br/>+ USBLC6-4SC6 ESD -> Self-Hosted Web UI)"]
+    LAN["10/100 LAN Ethernet<br/>(LAN8742A RMII PHY + HR911105A<br/>1500Vrms MagJack -> Self-Hosted Web UI)"]
     MCU["STM32F429ZIT6 (LQFP144)<br/>168 MHz, 2 MB Flash, 256 KB SRAM"]
     SRAM["512 KB Parallel FMC SRAM<br/>(IS61WV5128FBLL-10BLI, Bank 1)"]
     SD["microSD Card Slot<br/>(4-bit SDIO + EMIF06 + 24LC16B)"]
@@ -49,7 +49,7 @@ flowchart LR
 
 ### 2.2 Native 10/100 RMII Ethernet (`sheet_ethernet.kicad_sch`)
 - **PHY (`U26`, `LAN8742A-CZ-TR`, QFN-24)**: Strapped for `PHYAD=0`, internal `1.2 V` `VDDCR` LDO enabled (`1 µF` + `470 pF`), `12.1 kΩ 1%` `RBIAS`, `1.5 kΩ` `MDIO` pull-up, `PA8` hardware reset (`ETH_NRST`), and `25 MHz` `3225` crystal (`Y3`) generating the `50 MHz` `REF_CLK` output to `PA1` via `33 Ω` damping.
-- **RJ45 MagJack (`J15`, `HR911105A`)**: Integrated 10/100 magnetics + Green Link / Yellow Activity LEDs (active-high to preserve `REGOFF=0` & `nINTSEL=0` straps), 4× `49.9 Ω 1%` terminations to ferrite-filtered `+3V3_ETH`, `U27` (`USBLC6-4SC6`) ESD protection, and `1 nF 2 kV` || `1 MΩ` shield RC.
+- **RJ45 MagJack (`J15`, `HR911105A`)**: Integrated 10/100 magnetics (1500 Vrms galvanic isolation) + Green Link / Yellow Activity LEDs (active-high to preserve `REGOFF=0` & `nINTSEL=0` straps), 4× `49.9 Ω 1%` terminations to ferrite-filtered `+3V3_ETH`, and `1 nF 2 kV` || `1 MΩ` shield RC.
 
 ### 2.3 Standalone UI & Storage Peripherals
 - **microSD Card Slot (`J3`, Molex `104031-0811`)**: Connected via **4-bit SDIO** through ST's **`EMIF06-MSD02N16`** (`U7`, 6-line EMI filter, IEC 61000-4-2 ESD protection, and integrated pull-up resistors) + mechanical card-detect (`PD3`).
