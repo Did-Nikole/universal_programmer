@@ -784,6 +784,10 @@
       "Bottom PSU: 12V Buck & Stacking"
     ],
     [
+      "c70c6de9-771d-5c15-9e66-9d715690982d",
+      "10/100 RMII Ethernet"
+    ],
+    [
       "73b4036a-988c-4284-a88b-c44c7a8bdf47",
       "FMC 512KB Parallel SRAM"
     ],

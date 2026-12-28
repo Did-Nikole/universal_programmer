@@ -30,7 +30,7 @@ flowchart LR
     LAN <-->|RMII AF11 + PA8 NRST| MCU
     MCU <-->|30-Pin FMC Bus| SRAM
     MCU <-->|SDIO 4-bit + I2C1| SD
-    MCU <-->|10-Pin FFC J5/J9| UI
+    MCU <-->|10-Pin FFC J6/J13| UI
     MCU <-->|SWD/JTAG/SPI/I2C| SHIFT
     MCU <-->|USART3 8E2 + DIR| SHIFT
     SHIFT <-->|1.1V–5.5V| SWD
@@ -44,20 +44,20 @@ flowchart LR
 
 ### 2.1 Probe MCU & Memory: `STM32F429ZIT6` (LQFP144) + `512 KB` FMC SRAM
 - **MCU Specs**: 168 MHz Cortex-M4F, **2 MB Flash** (64 KB SD-card auto-updater bootloader + **1,984 KB** application space), **256 KB internal SRAM** (192 KB main + 64 KB CCM), native **10/100 Ethernet MAC (RMII)**, native **4-bit SDIO**, **USB-FS OTG** (`PA11`/`PA12` with 16 MHz HSE `3225` crystal) plus reserved **`USB_OTG_HS`** (`PB14`/`PB15` marked N/C for future expansion), hardware **RTC with `VBAT` backup domain** (32.768 kHz LSE crystal on `PC14`/`PC15` + **CR2032** coin-cell holder), hardware quadrature encoder (`TIM3` on `PA6`/`PB5`), `I2C1` (`PB6`/`PB7`), `USART3` UPDI (`PD8`/`PD9`), and 12-bit `ADC1` (`PA0` `VREF_SENSE`, `PA3` `HV_12V_SENSE`).
-- **External 512 KB Parallel SRAM (`U12`, `IS61WV5128FBLL-10BLI`)**: 36-ball mini-BGA (`0x60000000`, FMC Bank 1 `NE1`) provides fast zero-wear staging for 100 Mbps Ethernet `.upkg` uploads, firmware unpacking/verification, and batch buffering without slamming the microSD card.
-- **Bootloader EEPROM (`U8`, `24LC16BT-I/OT`, SOT-23-5)**: Shares `I2C1` (`0x50`–`0x57`) for `firmware.upd` version and flashing-state tracking.
+- **External 512 KB Parallel SRAM (`U8`, `IS61WV5128FBLL-10BLI`)**: 36-ball mini-BGA (`0x60000000`, FMC Bank 1 `NE1`) provides fast zero-wear staging for 100 Mbps Ethernet `.upkg` uploads, firmware unpacking/verification, and batch buffering without slamming the microSD card.
+- **Bootloader EEPROM (`U4`, `24LC16BT-I/OT`, SOT-23-5)**: Shares `I2C1` (`0x50`–`0x57`) for `firmware.upd` version and flashing-state tracking.
 
 ### 2.2 Native 10/100 RMII Ethernet (`sheet_ethernet.kicad_sch`)
-- **PHY (`U26`, `LAN8742A-CZ-TR`, QFN-24)**: Strapped for `PHYAD=0`, internal `1.2 V` `VDDCR` LDO enabled (`1 µF` + `470 pF`), `12.1 kΩ 1%` `RBIAS`, `1.5 kΩ` `MDIO` pull-up, `PA8` hardware reset (`ETH_NRST`), and `25 MHz` `3225` crystal (`Y3`) generating the `50 MHz` `REF_CLK` output to `PA1` via `33 Ω` damping.
-- **RJ45 MagJack (`J15`, `HR911105A`)**: Integrated 10/100 magnetics (1500 Vrms galvanic isolation) + Green Link / Yellow Activity LEDs (active-high to preserve `REGOFF=0` & `nINTSEL=0` straps), 4× `49.9 Ω 1%` terminations to ferrite-filtered `+3V3_ETH`, and `1 nF 2 kV` || `1 MΩ` shield RC.
+- **PHY (`U7`, `LAN8742A-CZ-TR`, QFN-24)**: Strapped for `PHYAD=0`, internal `1.2 V` `VDDCR` LDO enabled (`1 µF` + `470 pF`), `12.1 kΩ 1%` `RBIAS`, `1.5 kΩ` `MDIO` pull-up, `PA8` hardware reset (`ETH_NRST`), and `25 MHz` `3225` crystal (`Y3`) generating the `50 MHz` `REF_CLK` output to `PA1` via `33 Ω` damping.
+- **RJ45 MagJack (`J10`, `HR911105A`)**: Integrated 10/100 magnetics (1500 Vrms galvanic isolation) + Green Link / Yellow Activity LEDs (active-high to preserve `REGOFF=0` & `nINTSEL=0` straps), 4× `49.9 Ω 1%` terminations to ferrite-filtered `+3V3_ETH`, and `1 nF 2 kV` || `1 MΩ` shield RC.
 
 ### 2.3 Standalone UI & Storage Peripherals
-- **microSD Card Slot (`J3`, Molex `104031-0811`)**: Connected via **4-bit SDIO** through ST's **`EMIF06-MSD02N16`** (`U7`, 6-line EMI filter, IEC 61000-4-2 ESD protection, and integrated pull-up resistors) + mechanical card-detect (`PD3`).
+- **microSD Card Slot (`J5`, Molex `104031-0811`)**: Connected via **4-bit SDIO** through ST's **`EMIF06-MSD02N16`** (`U3`, 6-line EMI filter, IEC 61000-4-2 ESD protection, and integrated pull-up resistors) + mechanical card-detect (`PD3`).
 - **Break-Away Front Panel (`sheet_front_panel.kicad_sch`)**:
-  - Bare **2.42" 128×64 I²C OLED (`GME12864-103` / `SSD1309`)** mounted directly into twist-lock bezel slots (`H1`) with a `20.0 × 2.5 mm` wrap-around ribbon slot to a rear `B.Cu` 24-pin 0.5 mm FPC connector (`J8`) and dedicated `MT3608` (`U19`) 12.6 V panel boost circuit.
+  - Bare **2.42" 128×64 I²C OLED (`GME12864-103` / `SSD1309`)** mounted directly into twist-lock bezel slots (`H15`) with a `20.0 × 2.5 mm` wrap-around ribbon slot to a rear `B.Cu` 24-pin 0.5 mm FPC connector (`J14`) and dedicated `MT3608` (`U20`) 12.6 V panel boost circuit.
   - **EC11 Rotary Push-Encoder** (`SW1`, hardware RC debounced on `PA6`/`PB5` `TIM3` + `PB0` select click — menu navigation & select only).
   - **Dedicated `PROG` Tactile Push Button** (`SW2`, `PB1`, active-low, **2.0 s push-and-hold** to arm and execute).
-  - **`WS2812B` RGB Status LED (`D2`)** on **`PB2` (`BOOT1`)** powered directly from 3.3 V via `330 Ω` using cycle-accurate inline-ASM bit-banging, plus `PB8` (`TIM4_CH3`) piezo buzzer (`BZ1`) for PASS/FAIL feedback.
+  - **`WS2812B` RGB Status LED (`D4`)** on **`PB2` (`BOOT1`)** powered directly from 3.3 V via `330 Ω` using cycle-accurate inline-ASM bit-banging, plus `PB8` (`TIM4_CH3`) piezo buzzer (`BZ1`) for PASS/FAIL feedback.
 
 #### WS2812B Status & Error Blink Codes (`0–9`)
 | Color / Pattern | Meaning | Error Code |
@@ -77,17 +77,17 @@ flowchart LR
 | ↳ 9 blinks | Post-flash verification (CRC32) failed | `9` |
 
 ### 2.4 Target Level Shifting (1.1 V – 5.5 V) & Direct 12 V HV UPDI
-- **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (`U13`–`U18`, **1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`).
-- **SWD / JTAG / SPI / I²C Header (`J7`)**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and **MOSFET-switched 4.7 kΩ I²C pull-ups** (`Q4` `2N7002` + `Q5`/`Q6` `AO3401A` controlled by `PB9`).
-- **UPDI + 12 V HV Header (`J6`)**: Physically separate **6-pin 2.54 mm UPDI** header (`TGT_UPDI`, `GND`, `TGT_VREF`):
-  - Driven directly from the Bottom PSU Board's `12 VDC` input (no boost converter needed on the HV rail!) via high-side `AO3401A` (`Q8`) + `2N7002` (`Q9`) gate switch (`PB12` `HV_BOOST_EN`) and `150 Ω` current-limiting resistor (`R47`).
-  - 44 V-rated break-before-make SPDT switch **`DG419DY-T1-E3`** (`U21`, `PB10` `HV_PULSE_EN`, default NC = `UPDI_DATA_LV`, NO = `HV_PULSE_LIM`) isolates the 5.5 V-max `SN74LXC1T45` during 12 V pulses.
+- **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (`U14`–`U19`, **1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`).
+- **SWD / JTAG / SPI / I²C Header (`J11`)**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and **MOSFET-switched 4.7 kΩ I²C pull-ups** (`Q4` `2N7002` + `Q5`/`Q6` `AO3401A` controlled by `PB9`).
+- **UPDI + 12 V HV Header (`J12`)**: Physically separate **6-pin 2.54 mm UPDI** header (`TGT_UPDI`, `GND`, `TGT_VREF`):
+  - Driven directly from the Bottom PSU Board's `12 VDC` input (no boost converter needed on the HV rail!) via high-side `AO3401A` (`Q1`) + `2N7002` (`Q2`) gate switch (`PB12` `HV_BOOST_EN`) and `150 Ω` current-limiting resistor.
+  - 44 V-rated break-before-make SPDT switch **`DG419DY-T1-E3`** (`U9`, `PB10` `HV_PULSE_EN`, default NC = `UPDI_DATA_LV`, NO = `HV_PULSE_LIM`) isolates the 5.5 V-max `SN74LXC1T45` during 12 V pulses.
   - STM32 `ADC1` monitors both `VREF` (`PA0`) and `12V_HV` (`PA3`) before any programming or HV pulse begins.
 
 ### 2.5 Unified Split-PCB Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
 All 3 boards live in one unified KiCad 9 project (`universal_programmer_stm32f429zi.kicad_pcb`, split via plugin into separate manufacturing files):
 - **Top Main PCB (`100 × 80 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +3V3`, 90 Ω USB differential pair, standalone USB-C + local `AP2112K-3.3` LDO so the Main board can be flashed and tested standalone without the PSU board.
-- **Break-Away Front Panel (`100 × 45 mm`)**: V-scored below the Main PCB with 6× M2.5 mounting holes and reversible 10-pin 1.0 mm FFC interconnect (`J5` ↔ `J9`).
+- **Break-Away Front Panel (`100 × 45 mm`)**: V-scored below the Main PCB with 6× M2.5 mounting holes and reversible 10-pin 1.0 mm FFC interconnect (`J6` ↔ `J13`).
 - **Bottom PSU PCB (`100 × 80 mm`, 2-layer)**: Stacks underneath the Main PCB on 4× shared M3 corner standoffs (`H8–H11 ↔ H12–H15`) via physically separated `2×6` Power/HV (`J10 ↔ J12`) and `2×5` 3.3 V Control (`J11 ↔ J13`) 2.54 mm headers. Hosts the `12 VDC` `5.5×2.1 mm` barrel jack (`J14`), `TPS54302` `5.08 V / 3 A` synchronous buck (`U20`), `SS34` OR-ing (`D6`), 12 V HV UPDI stage (`Q8`/`Q9`/`U21`), and optional DNP programmable `1.26–5.05 V` DUT supply (`U22`–`U25`).
 
 ---
