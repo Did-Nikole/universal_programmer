@@ -1,0 +1,32 @@
+{
+  "export": {
+    "region_layer": "User.1",
+    "output_dir": "jlcpcb",
+    "enable_smt": false,
+    "use_drill_origin": false,
+    "subtract_soldermask": true,
+    "board_names": {
+      "board_1": "Top_PCB",
+      "board_2": "PSU_PCB",
+      "board_3": "FRONT_PANEL"
+    }
+  },
+  "mousebites": {
+    "region_layer": "User.1",
+    "cut_area_layer": "User.2",
+    "backup_layer": "User.9",
+    "min_gap_mm": 1.6,
+    "max_gap_mm": 5.0,
+    "tab_width_mm": 5.0,
+    "tab_spacing_mm": 35.0,
+    "hole_diameter_mm": 0.5,
+    "hole_pitch_mm": 0.9,
+    "hole_recess_mm": 0.15,
+    "copper_clearance_mm": 0.5,
+    "add_cut_silkscreen": true,
+    "flank_cut_area_bites": true,
+    "add_framing_rails": false,
+    "rail_width_mm": 5.0,
+    "rail_gap_mm": 2.0
+  }
+}
