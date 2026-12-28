@@ -3311,16 +3311,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 58.42) (xy 69.85 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70a4579b-e0ea-4622-b463-36cc73e91ca3")
-	)
-	(wire
-		(pts
 			(xy 137.16 58.42) (xy 137.16 67.31)
 		)
 		(stroke
@@ -3859,16 +3849,6 @@
 		)
 		(uuid "feac5499-7b89-42a5-a4fe-5a452e0ca997")
 	)
-	(wire
-		(pts
-			(xy 72.39 175.26) (xy 72.39 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffb62004-38c2-45fa-b8a5-0df7f3e8f913")
-	)
 	(label "BUCK_5V08"
 		(at 280.67 50.8 0)
 		(effects
@@ -4168,70 +4148,6 @@
 			(project "universal_programmer_stm32f429zi"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 72.39 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "07c90f52-8c7c-4cc1-ac5d-d83a391a2046")
-		(property "Reference" "#PWR090"
-			(at 72.39 173.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+12V"
-			(at 72.39 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ae5d14f-3733-47b7-9c6e-1552dad528ac")
-		)
-		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
-					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -6945,5 +6861,28 @@
 				)
 			)
 		)
+	)
+	(wire (pts (xy 53.34 58.42) (xy 55.88 58.42)) (stroke (width 0) (type default)) (uuid "2e57c08e-2106-5f0f-990c-a6c36aeead44"))
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 55.88 58.42 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "0143bbc7-b24b-5226-a839-05bf475756dd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 69.85 58.42) (xy 67.31 58.42)) (stroke (width 0) (type default)) (uuid "7d751c3c-b9f4-5386-8736-c46adc0b71db"))
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 67.31 58.42 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "bc06c605-8339-5e28-a397-b4bf37ea1470")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 67.31 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 72.39 193.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "6df40806-5920-5bd4-adce-f0e9ffdf4916")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 72.39 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

@@ -3409,10 +3409,6 @@
 		(at 71.12 93.98)
 		(uuid "c2868524-fbf4-5715-8570-1ee52331a587")
 	)
-	(no_connect
-		(at 284.48 93.98)
-		(uuid "dc3ce646-560b-5dba-ac3a-5423cd62bdb6")
-	)
 	(wire
 		(pts
 			(xy 289.56 86.36) (xy 289.56 88.9)
@@ -7005,4 +7001,13 @@
 		)
 	)
 	(embedded_fonts no)
+	(wire (pts (xy 284.48 93.98) (xy 294.64 93.98)) (stroke (width 0) (type default)) (uuid "595224da-2903-514a-8956-a7aee172249f"))
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 294.64 93.98 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "e2cc756d-181e-5048-9a85-d289d18b1923")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 294.64 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(junction (at 289.56 91.44) (diameter 0) (color 0 0 0 0) (uuid "55d65520-e256-54e1-b5d2-1e980b875a31"))
 )
