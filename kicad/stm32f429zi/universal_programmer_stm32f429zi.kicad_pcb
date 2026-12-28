@@ -49023,6 +49023,366 @@
 			(justify left bottom)
 		)
 	)
+	(table
+		(column_count 4)
+		(layer "Cmts.User")
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+		)
+		(column_widths 42 50 24 85)
+		(row_heights 6 10 14 7 14 10)
+		(cells
+			(table_cell "Bus / Interface"
+				(start 57.64 176.75)
+				(end 99.64 182.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "75d67acb-98ff-4997-9c78-91c4781d8c40")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Length Matching?"
+				(start 99.64 176.75)
+				(end 149.64 182.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "167c37a3-4719-45fb-a1fe-46e035937d8c")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Target Impedance"
+				(start 149.64 176.75)
+				(end 173.64 182.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "fd385388-69ca-4ff3-86c6-547b8cd290e2")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "What Actually Matters"
+				(start 173.64 176.75)
+				(end 258.64 182.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "9c1aff2c-3090-491c-aa5c-fed89d37518c")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "FMC SRAM (U5 ↔ U8)"
+				(start 57.64 182.75)
+				(end 99.64 192.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "dae4d161-73d0-45a4-b7c0-3ddf4e794561")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "No (async, 20–30 ns cycle)"
+				(start 99.64 182.75)
+				(end 149.64 192.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "acc23158-4d2d-4d81-9282-73c2003d65a5")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Single-ended"
+				(start 149.64 182.75)
+				(end 173.64 192.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "333a774b-bbf3-45fb-86cf-86a921105909")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Keep reasonably short over solid In1.Cu GND plane; decoupling caps right at U8 VDD pins."
+				(start 173.64 182.75)
+				(end 258.64 192.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "e5500b8a-b1a9-44fd-b20d-f7b8d65d59cc")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "RMII (U5 ↔ U7, 50 MHz)"
+				(start 57.64 192.75)
+				(end 99.64 206.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "3ac2b337-e885-476c-b85e-92d7d1088871")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Roughly ±10–15 mm (no meanders needed)"
+				(start 99.64 192.75)
+				(end 149.64 206.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "eca26a30-8471-4cbc-b38b-0201676ea6c1")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "~50 Ω"
+				(start 149.64 192.75)
+				(end 173.64 206.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "bfe64c9f-3f9c-46b3-a656-0cb278765907")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Keep total length < 50–75 mm; put 33 Ω damping resistors close to their drivers (REF_CLK near U7, TX* near U5); give REF_CLK ≥ 3W spacing."
+				(start 173.64 192.75)
+				(end 258.64 206.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "7db8b56b-5217-4185-bfcb-aca3b0a4705b")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "MDC/MDIO/ETH_NRST"
+				(start 57.64 206.75)
+				(end 99.64 213.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "ae69981b-fb64-4d5d-99f1-66e0f63a55c0")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "No (≤ 2.5 MHz)"
+				(start 99.64 206.75)
+				(end 149.64 213.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "f4f924d7-9f75-40a8-b6d9-8ff78cfe4037")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Any"
+				(start 149.64 206.75)
+				(end 173.64 213.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "e2498af7-d74f-4b12-b02b-9cca44598de5")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Route wherever convenient."
+				(start 173.64 206.75)
+				(end 258.64 213.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "371c2785-3fd0-4148-87cc-5b5564d0025d")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "ETH_TX+/- & ETH_RX+/- (U7 ↔ J10)"
+				(start 57.64 213.75)
+				(end 99.64 227.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "882627fc-3f09-499b-afc3-7aadd34e5923")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Intra-pair ≤ 1–2 mm (TX vs RX doesn't matter)"
+				(start 99.64 213.75)
+				(end 149.64 227.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "3f86451b-9a5f-4074-8c6d-8a199f11a11c")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "100 Ω diff"
+				(start 149.64 213.75)
+				(end 173.64 227.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "795673ec-e9c4-4142-abf6-a8ffb4701dd5")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Keep U7 right behind J10; route each pair tightly coupled; keep ≥ 1.5–2 mm gap between TX and RX pairs; 49.9 Ω resistors right at U7."
+				(start 173.64 213.75)
+				(end 258.64 227.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "c45cffce-4489-4ecb-86a2-484c1db771d6")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "25 MHz Crystal (Y3 ↔ U7)"
+				(start 57.64 227.75)
+				(end 99.64 237.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "ca9d5859-3ee3-4d0a-9125-473216daf7d9")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Short & symmetric (< 10 mm)"
+				(start 99.64 227.75)
+				(end 149.64 237.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "3e5348a0-291e-4abc-ac6c-9836d4c9247d")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "—"
+				(start 149.64 227.75)
+				(end 173.64 237.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "0dc4825d-7326-44fc-a668-519aee1cf8bd")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(table_cell "Place Y3 + 18 pF caps immediately beside U7 pins 4–5; no fast signals underneath."
+				(start 173.64 227.75)
+				(end 258.64 237.75)
+				(margins 1.0025 1.0025 1.0025 1.0025)
+				(span 1 1)
+				(layer "Cmts.User")
+				(uuid "d5c2de6d-f4f3-49e6-8790-f71a168fa710")
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+		)
+	)
 	(dimension
 		(type orthogonal)
 		(layer "Dwgs.User")
