@@ -12257,7 +12257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "user_parts:SW_SPST_Omron_B3FS-4055P"
 			(at 177.8 49.53 0)
 			(effects
 				(font
@@ -12275,7 +12275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Omron B3FS-4055P + B32-1360 White 12x12 Cap"
 			(at 177.8 49.53 0)
 			(effects
 				(font
