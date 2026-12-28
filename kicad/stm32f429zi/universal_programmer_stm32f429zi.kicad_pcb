@@ -7489,15 +7489,15 @@
 			(uuid "ecc0a52a-5b10-5865-90de-7e47f31efff5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../libs/3dmodels/RJ45_Hanrun_HR911105A_Horizontal.wrl"
+		(model "/home/nikole/.local/share/kicad/9.0/3dmodels/HR911105A.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 4.44 -3.55 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 180)
 			)
 		)
 	)
