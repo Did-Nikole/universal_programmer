@@ -15,7 +15,7 @@
 | **microSD (4-bit SDIO)** | `SD_D0` – `SD_D3` | `PC8`–`PC11` | `SDIO_D0`..`D3` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CK` / `SD_CMD` | `PC12` / `PD2` | `SDIO_CK` / `SDIO_CMD` via `EMIF06-MSD02N16` (`U13`) |
 | | `SD_CD_N` | **`PD3`** *(legacy `PB15`)* | Card-detect switch (active-low, ESD via `U7`/`U13`; frees `PB15` `OTG_HS_DP`) |
-| **OLED + Boot EEPROM (`I2C1`)** | `OLED_SCL` / `OLED_SDA` | `PB6` / `PB7` | `I2C1_SCL` / `I2C1_SDA` (4.7 kΩ pull-ups; OLED `0x3C` + `U8` `24LC16` EEPROM `0x50`–`0x57`) |
+| **OLED + Boot EEPROM (`I2C1`)** | `I2C_SCL` / `I2C_SDA` | `PB6` / `PB7` | `I2C1_SCL` / `I2C1_SDA` (4.7 kΩ pull-ups; OLED `0x3C` + `U8` `24LC16` EEPROM `0x50`–`0x57`) |
 | **EC11 Encoder** | `ENC_A` / `ENC_B` | `PA6` / **`PB5`** *(legacy `PA7`)* | `TIM3_CH1` / `TIM3_CH2` (AF2) quadrature + RC debounce (frees `PA7` `ETH_RMII_CRS_DV`) |
 | | `ENC_SW_N` | `PB0` | Menu select click (active-low + RC debounce) |
 | **PROG Button** | `PROG_BTN_N` | `PB1` | Dedicated 2 s hold-to-program switch (active-low) |
@@ -41,6 +41,6 @@
 | | Spare GPIOs (freed from Wi-Fi) | **`PA9, PA10, PC6, PC7`** | Free (`USART1` / general expansion) |
 | **DUT Power (Optional DNP)** | `DUT_PWR_EN` | `PE0` | Active-high enable for `U17` (`TPS63000`) & `U19` (`AP2171W`), `R35` 10 kΩ pull-down |
 | | `DUT_PWR_FAULT_N` | `PE1` | Active-low overcurrent `/FLG` from `U19` (`AP2171W`), `R36` 10 kΩ pull-up |
-| | `MCP4018` (`0x2F`) | `PB6` / `PB7` | Shares `I2C1` (`OLED_SCL`/`OLED_SDA`) to adjust `U17` output `1.26 V – 5.05 V` |
+| | `MCP4018` (`0x2F`) | `PB6` / `PB7` | Shares `I2C1` (`I2C_SCL`/`I2C_SDA`) to adjust `U17` output `1.26 V – 5.05 V` |
 | **SPI PSRAM (Optional DNP)** | `PSRAM_SCK` / `PSRAM_CS_N` | `PE2` / `PE4` | `SPI4_SCK` (AF5) / `~CE` (`R37` 10 kΩ pull-up) for `U21` `ESP-PSRAM64H` (8 MB SOIC-8) |
 | | `PSRAM_MISO` / `PSRAM_MOSI` | `PE5` / `PE6` | `SPI4_MISO` / `SPI4_MOSI` (AF5; `SIO2`/`SIO3` pulled up via `R38`/`R39`) |

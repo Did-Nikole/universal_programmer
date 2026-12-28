@@ -11246,7 +11246,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
+	(global_label "I2C_SDA"
 		(shape bidirectional)
 		(at 405.13 177.8 270)
 		(effects
@@ -11406,7 +11406,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
+	(global_label "I2C_SDA"
 		(shape bidirectional)
 		(at 195.58 187.96 0)
 		(effects
@@ -11447,7 +11447,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SCL"
+	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 515.62 83.82 180)
 		(effects
@@ -11691,7 +11691,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
+	(global_label "I2C_SDA"
 		(shape bidirectional)
 		(at 515.62 86.36 180)
 		(effects
@@ -11912,7 +11912,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
+	(global_label "I2C_SDA"
 		(shape bidirectional)
 		(at 392.43 142.24 0)
 		(effects
@@ -12076,7 +12076,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SCL"
+	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 195.58 185.42 0)
 		(effects
@@ -12216,7 +12216,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SCL"
+	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 391.16 177.8 270)
 		(effects
@@ -12420,7 +12420,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SCL"
+	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 392.43 144.78 0)
 		(effects

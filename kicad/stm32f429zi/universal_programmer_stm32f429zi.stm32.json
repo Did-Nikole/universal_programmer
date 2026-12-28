@@ -136,21 +136,21 @@
     "PB6": {
       "mode": "af",
       "signal": "I2C1_SCL",
-      "net": "OLED_SCL",
+      "net": "I2C_SCL",
       "pull": "none",
       "output_type": "open_drain",
       "speed": "high",
-      "label": "OLED_SCL",
+      "label": "I2C_SCL",
       "af": 4
     },
     "PB7": {
       "mode": "af",
       "signal": "I2C1_SDA",
-      "net": "OLED_SDA",
+      "net": "I2C_SDA",
       "pull": "none",
       "output_type": "open_drain",
       "speed": "high",
-      "label": "OLED_SDA",
+      "label": "I2C_SDA",
       "af": 4
     },
     "PD8": {

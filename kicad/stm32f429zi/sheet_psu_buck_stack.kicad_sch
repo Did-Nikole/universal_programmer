@@ -3909,7 +3909,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SCL"
+	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 113.03 193.04 180)
 		(effects
@@ -4009,7 +4009,7 @@
 			)
 		)
 	)
-	(global_label "OLED_SDA"
+	(global_label "I2C_SDA"
 		(shape bidirectional)
 		(at 140.97 193.04 0)
 		(effects

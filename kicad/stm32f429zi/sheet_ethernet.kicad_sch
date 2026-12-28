@@ -4454,7 +4454,7 @@
 		)
 		(uuid "07626581-9dd0-5983-9e04-d8c0bad5529b")
 	)
-	(label "ETH_RXP"
+	(label "ETH_RX+"
 		(at 274.32 95.25 270)
 		(effects
 			(font
@@ -4504,7 +4504,7 @@
 		)
 		(uuid "2f29c69c-94e8-52dd-905b-b4d90ef6b114")
 	)
-	(label "ETH_TXN"
+	(label "ETH_TX-"
 		(at 152.4 93.98 0)
 		(effects
 			(font
@@ -4524,7 +4524,7 @@
 		)
 		(uuid "348a2ee1-34e6-5f91-b7fe-d588351de2bd")
 	)
-	(label "ETH_TXP"
+	(label "ETH_TX+"
 		(at 298.45 128.27 180)
 		(effects
 			(font
@@ -4554,7 +4554,7 @@
 		)
 		(uuid "5d865752-b491-5655-be18-9cea06b085b0")
 	)
-	(label "ETH_RXP"
+	(label "ETH_RX+"
 		(at 298.45 135.89 180)
 		(effects
 			(font
@@ -4564,7 +4564,7 @@
 		)
 		(uuid "61744a9a-4fdc-52d7-aa06-1caae551399b")
 	)
-	(label "ETH_RXP"
+	(label "ETH_RX+"
 		(at 152.4 96.52 0)
 		(effects
 			(font
@@ -4594,7 +4594,7 @@
 		)
 		(uuid "74141334-84db-57ee-901d-8696653336a1")
 	)
-	(label "ETH_TXN"
+	(label "ETH_TX-"
 		(at 298.45 133.35 180)
 		(effects
 			(font
@@ -4624,7 +4624,7 @@
 		)
 		(uuid "832842d8-e863-5632-83dd-79256f1d1aee")
 	)
-	(label "ETH_TXN"
+	(label "ETH_TX-"
 		(at 259.08 95.25 270)
 		(effects
 			(font
@@ -4664,7 +4664,7 @@
 		)
 		(uuid "912a53d1-176e-59b0-8daa-2ede038acd0e")
 	)
-	(label "ETH_TXP"
+	(label "ETH_TX+"
 		(at 152.4 91.44 0)
 		(effects
 			(font
@@ -4674,7 +4674,7 @@
 		)
 		(uuid "97f21286-a22e-5ec4-918a-f8034059f8d5")
 	)
-	(label "ETH_RXN"
+	(label "ETH_RX-"
 		(at 298.45 140.97 180)
 		(effects
 			(font
@@ -4694,7 +4694,7 @@
 		)
 		(uuid "bac2a630-af97-5999-9047-709d2c519f96")
 	)
-	(label "ETH_RXN"
+	(label "ETH_RX-"
 		(at 152.4 99.06 0)
 		(effects
 			(font
@@ -4704,7 +4704,7 @@
 		)
 		(uuid "c87192a2-caa6-5b25-a5ab-d9d937b8bc34")
 	)
-	(label "ETH_RXN"
+	(label "ETH_RX-"
 		(at 289.56 95.25 270)
 		(effects
 			(font
@@ -4774,7 +4774,7 @@
 		)
 		(uuid "eaedeecd-a99c-5f0f-96e1-6541169d4680")
 	)
-	(label "ETH_TXP"
+	(label "ETH_TX+"
 		(at 243.84 95.25 270)
 		(effects
 			(font

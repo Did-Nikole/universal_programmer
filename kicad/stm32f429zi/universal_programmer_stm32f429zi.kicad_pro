@@ -41,7 +41,7 @@
           "height": 1.27,
           "width": 2.54
         },
-        "silk_line_width": 0.1,
+        "silk_line_width": 0.15,
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
@@ -56,6 +56,11 @@
           "gap": 0.15,
           "via_gap": 0.25,
           "width": 0.25
+        },
+        {
+          "gap": 0.18,
+          "via_gap": 0.25,
+          "width": 0.18
         }
       ],
       "drc_exclusions": [],
@@ -136,7 +141,7 @@
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.15,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.127,
         "min_via_annular_width": 0.125,
@@ -191,6 +196,7 @@
       "track_widths": [
         0.0,
         0.15,
+        0.18,
         0.2,
         0.25,
         0.4,
@@ -504,20 +510,92 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
-        "diff_pair_gap": 0.3,
-        "diff_pair_via_gap": 0.3,
-        "diff_pair_width": 0.4,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.25,
         "line_style": 0,
-        "microvia_diameter": 0.6,
+        "microvia_diameter": 0.55,
         "microvia_drill": 0.3,
-        "name": "HV_12V",
-        "pcb_color": "rgb(200, 0, 220)",
-        "priority": 4,
-        "schematic_color": "rgb(160, 0, 180)",
-        "track_width": 0.4,
+        "name": "USB_90OHM",
+        "pcb_color": "rgb(0, 180, 255)",
+        "priority": 1,
+        "schematic_color": "rgb(0, 130, 200)",
+        "track_width": 0.25,
         "via_diameter": 0.6,
         "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.18,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.18,
+        "line_style": 0,
+        "microvia_diameter": 0.55,
+        "microvia_drill": 0.3,
+        "name": "ETH_100OHM",
+        "pcb_color": "rgb(0, 210, 140)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 150, 95)",
+        "track_width": 0.18,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.55,
+        "microvia_drill": 0.3,
+        "name": "ETH_RMII_50OHM",
+        "pcb_color": "rgb(60, 220, 190)",
+        "priority": 3,
+        "schematic_color": "rgb(30, 160, 140)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.3,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.55,
+        "microvia_drill": 0.3,
+        "name": "CLK_XTAL",
+        "pcb_color": "rgb(255, 220, 0)",
+        "priority": 4,
+        "schematic_color": "rgb(190, 155, 0)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 1.2,
+        "line_style": 0,
+        "microvia_diameter": 0.8,
+        "microvia_drill": 0.4,
+        "name": "PWR_5V_3A",
+        "pcb_color": "rgb(255, 60, 60)",
+        "priority": 5,
+        "schematic_color": "rgb(200, 30, 30)",
+        "track_width": 1.2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
         "wire_width": 8
       },
       {
@@ -531,7 +609,7 @@
         "microvia_drill": 0.3,
         "name": "PWR_3V3_700MA",
         "pcb_color": "rgb(255, 150, 0)",
-        "priority": 3,
+        "priority": 6,
         "schematic_color": "rgb(200, 110, 0)",
         "track_width": 0.4,
         "via_diameter": 0.6,
@@ -540,36 +618,36 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 1.2,
+        "clearance": 0.3,
+        "diff_pair_gap": 0.3,
+        "diff_pair_via_gap": 0.3,
+        "diff_pair_width": 0.4,
         "line_style": 0,
-        "microvia_diameter": 0.8,
-        "microvia_drill": 0.4,
-        "name": "PWR_5V_3A",
-        "pcb_color": "rgb(255, 60, 60)",
-        "priority": 2,
-        "schematic_color": "rgb(200, 30, 30)",
-        "track_width": 1.2,
-        "via_diameter": 0.8,
-        "via_drill": 0.4,
+        "microvia_diameter": 0.6,
+        "microvia_drill": 0.3,
+        "name": "HV_12V",
+        "pcb_color": "rgb(200, 0, 220)",
+        "priority": 7,
+        "schematic_color": "rgb(160, 0, 180)",
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 8
       },
       {
         "bus_width": 12,
         "clearance": 0.2,
-        "diff_pair_gap": 0.15,
+        "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.25,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.55,
         "microvia_drill": 0.3,
-        "name": "USB_90OHM",
-        "pcb_color": "rgb(0, 180, 255)",
-        "priority": 1,
-        "schematic_color": "rgb(0, 130, 200)",
-        "track_width": 0.25,
+        "name": "I2C_BUS",
+        "pcb_color": "rgb(140, 160, 255)",
+        "priority": 8,
+        "schematic_color": "rgb(90, 110, 210)",
+        "track_width": 0.2,
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
@@ -590,12 +668,76 @@
         "pattern": "*USB_CON_D*"
       },
       {
+        "netclass": "USB_90OHM",
+        "pattern": "*USB_HS_D*"
+      },
+      {
+        "netclass": "ETH_100OHM",
+        "pattern": "*ETH_TX+"
+      },
+      {
+        "netclass": "ETH_100OHM",
+        "pattern": "*ETH_TX-"
+      },
+      {
+        "netclass": "ETH_100OHM",
+        "pattern": "*ETH_RX+"
+      },
+      {
+        "netclass": "ETH_100OHM",
+        "pattern": "*ETH_RX-"
+      },
+      {
+        "netclass": "ETH_RMII_50OHM",
+        "pattern": "*ETH_REF_CLK*"
+      },
+      {
+        "netclass": "ETH_RMII_50OHM",
+        "pattern": "*ETH_TXD*"
+      },
+      {
+        "netclass": "ETH_RMII_50OHM",
+        "pattern": "*ETH_TX_EN*"
+      },
+      {
+        "netclass": "ETH_RMII_50OHM",
+        "pattern": "*ETH_RXD*"
+      },
+      {
+        "netclass": "ETH_RMII_50OHM",
+        "pattern": "*ETH_CRS_DV*"
+      },
+      {
+        "netclass": "CLK_XTAL",
+        "pattern": "*HSE_*"
+      },
+      {
+        "netclass": "CLK_XTAL",
+        "pattern": "*LSE_*"
+      },
+      {
+        "netclass": "CLK_XTAL",
+        "pattern": "*ETH_XTAL*"
+      },
+      {
+        "netclass": "CLK_XTAL",
+        "pattern": "*SD_CLK*"
+      },
+      {
+        "netclass": "CLK_XTAL",
+        "pattern": "*SWCLK*"
+      },
+      {
         "netclass": "PWR_5V_3A",
         "pattern": "+5V"
       },
       {
         "netclass": "PWR_5V_3A",
         "pattern": "*VBUS*"
+      },
+      {
+        "netclass": "PWR_5V_3A",
+        "pattern": "*BUCK_5V08*"
       },
       {
         "netclass": "PWR_5V_3A",
@@ -618,8 +760,28 @@
         "pattern": "TGT_VREF"
       },
       {
+        "netclass": "PWR_3V3_700MA",
+        "pattern": "*VDD_3V3_ETH*"
+      },
+      {
+        "netclass": "PWR_3V3_700MA",
+        "pattern": "*ETH_VDDCR*"
+      },
+      {
+        "netclass": "PWR_3V3_700MA",
+        "pattern": "*DUT_VREG*"
+      },
+      {
+        "netclass": "PWR_3V3_700MA",
+        "pattern": "*DUT_VSW*"
+      },
+      {
         "netclass": "HV_12V",
         "pattern": "+12V"
+      },
+      {
+        "netclass": "HV_12V",
+        "pattern": "*12V_IN_RAW*"
       },
       {
         "netclass": "HV_12V",
@@ -631,11 +793,27 @@
       },
       {
         "netclass": "HV_12V",
+        "pattern": "*HV_PULSE*"
+      },
+      {
+        "netclass": "HV_12V",
         "pattern": "*OLED_VCC_12V6*"
       },
       {
         "netclass": "HV_12V",
         "pattern": "*OLED_BST_SW*"
+      },
+      {
+        "netclass": "HV_12V",
+        "pattern": "*TGT_UPDI*"
+      },
+      {
+        "netclass": "I2C_BUS",
+        "pattern": "*I2C_SDA*"
+      },
+      {
+        "netclass": "I2C_BUS",
+        "pattern": "*I2C_SCL*"
       }
     ]
   },
