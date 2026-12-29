@@ -12,6 +12,156 @@
 		(comment 1 "STM32F429ZIT6 LQFP144, 16MHz HSE, 32.768kHz LSE, EMIF06+MicroSD, 24LC16BT SOT-23-5, FMC bus")
 	)
 	(lib_symbols
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Micro_SD_Card_Det1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -13751,7 +13901,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CR2032"
+		(property "Value" "MS621FE"
 			(at 308.61 189.23 0)
 			(effects
 				(font
@@ -13760,7 +13910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Battery:BatteryHolder_Keystone_3002_1x2032"
+		(property "Footprint" "Battery:BatteryHolder_Seiko_MS621F"
 			(at 304.8 187.96 0)
 			(effects
 				(font
@@ -19247,4 +19397,38 @@
 			)
 		)
 	)
+	(symbol (lib_id "power:+3V3") (at 287.02 160.02 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "17b16c4b-3cf5-599d-8e50-a9a1c0c758ee")
+		(property "Reference" "#PWR990" (at 287.02 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 287.02 156.21 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 287.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 287.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ac6070e6-eac6-51d9-9b0b-b99b2952ca25"))
+		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a" (reference "#PWR990") (unit 1))))
+	)
+	(symbol (lib_id "Device:D_Schottky") (at 287.02 167.64 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "8f623a71-afa2-5da2-ad46-3ef9bb4bf25b")
+		(property "Reference" "D2" (at 289.56 166.37 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "BAT54WS" (at 289.56 168.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Diode_SMD:D_SOD-323" (at 287.02 167.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 287.02 167.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7b89f1df-2cae-578d-bf72-a903deb598fa"))
+		(pin "2" (uuid "dfa1691f-454f-5c96-ab9d-6f2c3297a545"))
+		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a" (reference "D2") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 295.91 177.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "96db4083-020f-5144-8772-cd3f26a308d1")
+		(property "Reference" "R60" (at 295.91 172.72 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "1k" (at 295.91 174.75 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 295.91 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 295.91 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6558c2b5-9f9e-527a-9789-f5de6685cce1"))
+		(pin "2" (uuid "902dfc30-a9b9-5c4a-9f1f-f79536fd4926"))
+		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/db506edc-7e27-4394-a04c-2023507e0b7a" (reference "R60") (unit 1))))
+	)
+	(wire (pts (xy 287.02 160.02) (xy 287.02 163.83)) (stroke (width 0) (type default)) (uuid "74bed91d-4520-5b05-92bc-0f21c06a9ff3"))
+	(wire (pts (xy 287.02 171.45) (xy 287.02 177.8)) (stroke (width 0) (type default)) (uuid "2408580d-19d6-5cc7-8983-9ff3f67deaf0"))
+	(wire (pts (xy 287.02 177.8) (xy 292.1 177.8)) (stroke (width 0) (type default)) (uuid "48fd6896-9311-5a60-9031-88e81574bb9d"))
+	(wire (pts (xy 299.72 177.8) (xy 304.8 177.8)) (stroke (width 0) (type default)) (uuid "616bc4f7-9f9c-5553-8677-49cedb5072c7"))
+	(junction (at 304.8 177.8) (diameter 0) (color 0 0 0 0) (uuid "db358e55-9327-5b79-88cf-cba0ebb28ec3"))
 )

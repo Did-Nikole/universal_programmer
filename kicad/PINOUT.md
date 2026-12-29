@@ -4,7 +4,7 @@
 
 | Subsystem | Signal | STM32 Pin | Alternate Function / Notes |
 | :--- | :--- | :---: | :--- |
-| **Power & Clocks** | `VBAT` | Pin 1 | CR2032 coin-cell backup battery |
+| **Power & Clocks** | `VBAT` | Pin 6 | Rechargeable Seiko `MS621FE` (5.5 mAh) trickle-charged from `+3V3` via `D2` (`BAT54WS`) + `R60` (`1 kΩ`) |
 | | `OSC32_IN` / `OSC32_OUT` | `PC14` / `PC15` | 32.768 kHz LSE crystal (RTC) |
 | | `OSC_IN` / `OSC_OUT` | `PH0` / `PH1` | 16 MHz HSE crystal (`3225` SMD; USB + 168 MHz PLL) |
 | | `NRST` | Pin 7 | 100 nF to GND |

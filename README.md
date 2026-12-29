@@ -14,7 +14,7 @@ A tri-mode (**Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered USB**) uni
   - **microSD Storage** (4-bit SDIO protected by ST `EMIF06-MSD02N16`) using a flat root filesystem (`*.upkg`, `*.batch.json`, `devices.json`, `programming.log`).
   - **`.upkg` Package Format**: Standard uncompressed POSIX `ustar` `.tar` archive containing `manifest.json` and `firmware.bin` (plus optional `flash_algo.bin`).
   - **Production Menu & Audio/Visual Feedback**: `Source`, `Mode`, `Action` (`Program` / `Erase Chip` / `Verify Only` / `Target Info`), auto-incrementing `Serial #` (with optional batch end/stop limit), `Batch / Auto-Show Last Report`, `Enter MSC Mode`, `Self-Test`, `WS2812B` Green / Blue / Amber / Red `1–9` error blink codes, and piezo buzzer.
-  - **Timestamped Audit Logs**: Battery-backed RTC (32.768 kHz LSE + CR2032) logs every job to the microSD root.
+  - **Timestamped Audit Logs**: Battery-backed RTC (32.768 kHz LSE + rechargeable Seiko `MS621FE` backup cell) logs every job to the microSD root.
 - **SD-Card Auto-Updater Bootloader (`firmware.upd`)**: Self-contained 64 KB bootloader (`stm32f405/bootloader/`, Flash Sectors 0–3 @ `0x08000000`) checks the microSD root for `firmware.upd`, verifies `chip_id`, version, and STM32 hardware CRC32, tracks state/version in the onboard `U4` `24LC16BT-I/OT` (SOT-23-5) I²C EEPROM (`0x50`–`0x57`), flashes the 1,984 KB main application (`0x08010000`), renames `FIRMWARE.UPD` → `FIRMWARE.BAK`, and jumps cleanly to the app.
 - **PC-Tethered Mode & Future Expansion**: Composite USB (`CMSIS-DAP v2` + `USB-CDC` SerialUPDI + `USB-MSC`), plus `PB14`/`PB15` (`USB_OTG_HS` Host) reserved N/C for future USB expansion.
 
