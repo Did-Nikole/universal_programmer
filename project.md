@@ -14,7 +14,7 @@ A **tri-mode (Standalone Batch + Self-Hosted LAN Web UI + PC-Tethered USB) Unive
 
 ```mermaid
 flowchart LR
-    PSU["Bottom PSU PCB (100x80mm, 2L)<br/>12VDC -> TPS54302 5.08V/3A Buck<br/>+ Direct 12V HV UPDI (DG419DY)<br/>+ Optional DNP Prog. DUT Supply"]
+    PSU["Bottom PSU PCB (100x100mm, 2L)<br/>12VDC -> TPS54302 5.08V/3A Buck<br/>+ Direct 12V HV UPDI (DG419DY)<br/>+ Optional DNP Prog. DUT Supply"]
     PC["Host PC / Standalone USB-C<br/>(USB-FS: CMSIS-DAP + CDC + MSC)<br/>+ Local AP2112K-3.3 LDO"]
     LAN["10/100 LAN Ethernet<br/>(LAN8742A RMII PHY + HR911105A<br/>1500Vrms MagJack -> Self-Hosted Web UI)"]
     MCU["STM32F429ZIT6 (LQFP144)<br/>168 MHz, 2 MB Flash, 256 KB SRAM"]
@@ -89,7 +89,7 @@ flowchart LR
 
 ### 2.5 Unified Split-PCB Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
 All 3 boards live in one unified KiCad 9 project (`universal_programmer_stm32f429zi.kicad_pcb`, split via plugin into separate manufacturing files):
-- **Top Main PCB (`100 × 80 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +3V3`, 90 Ω USB differential pair, standalone USB-C + local `AP2112K-3.3` LDO so the Main board can be flashed and tested standalone without the PSU board.
+- **Top Main PCB (`100 × 100 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +3V3`, 90 Ω USB differential pair, standalone USB-C + local `AP2112K-3.3` LDO so the Main board can be flashed and tested standalone without the PSU board.
 - **Break-Away Front Panel (`100 × 45 mm`)**: V-scored below the Main PCB with 6× M2.5 mounting holes and reversible 10-pin 1.0 mm FFC interconnect (`J6` ↔ `J13`).
 - **Bottom PSU PCB (`100 × 80 mm`, 2-layer)**: Stacks underneath the Main PCB on 4× shared M3 corner standoffs (`H8–H11 ↔ H12–H15`) via physically separated `2×6` Power/HV (`J10 ↔ J12`) and `2×5` 3.3 V Control (`J11 ↔ J13`) 2.54 mm headers. Hosts the `12 VDC` `5.5×2.1 mm` barrel jack (`J14`), `TPS54302` `5.08 V / 3 A` synchronous buck (`U20`), `SS34` OR-ing (`D6`), 12 V HV UPDI stage (`Q8`/`Q9`/`U21`), and optional DNP programmable `1.26–5.05 V` DUT supply (`U22`–`U25`).
 
