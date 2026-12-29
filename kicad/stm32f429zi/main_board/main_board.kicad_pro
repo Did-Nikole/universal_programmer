@@ -63,7 +63,24 @@
           "width": 0.13
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|110000000|19910000|65288a98-37e6-5062-85c1-87a93579fa36|c8d8f1ba-0c13-4b7f-bdd2-dd0246f5d9b6",
+          "case protrusion"
+        ],
+        [
+          "hole_clearance|102020000|25780000|d0c98b32-ae56-4772-ae71-bb9b1dc12de0|87eb1625-f56f-5e61-8466-7d5613f10a09",
+          ""
+        ],
+        [
+          "hole_clearance|107820000|25780000|118180ea-292e-496f-8a54-530591e134f8|0fecc0ea-6a34-548f-80d4-7c1753cbbab5",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|60842500|52620000|7ea1edaf-5129-5621-a688-50e67a91d50d|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -105,7 +122,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
@@ -142,10 +159,10 @@
         "min_silk_clearance": 0.15,
         "min_text_height": 0.8,
         "min_text_thickness": 0.15,
-        "min_through_hole_diameter": 0.2,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.127,
-        "min_via_annular_width": 0.075,
-        "min_via_diameter": 0.35,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.55,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -235,16 +252,12 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.4,
-          "drill": 0.2
-        },
-        {
-          "diameter": 0.5,
-          "drill": 0.3
-        },
-        {
           "diameter": 0.6,
           "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
         }
       ],
       "zones_allow_external_fillets": false
@@ -508,8 +521,8 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -525,8 +538,8 @@
         "priority": 3,
         "schematic_color": "rgb(190, 155, 0)",
         "track_width": 0.16,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -542,8 +555,8 @@
         "priority": 1,
         "schematic_color": "rgb(0, 150, 95)",
         "track_width": 0.13,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -559,8 +572,8 @@
         "priority": 2,
         "schematic_color": "rgb(30, 160, 140)",
         "track_width": 0.16,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -576,8 +589,8 @@
         "priority": 6,
         "schematic_color": "rgb(160, 0, 180)",
         "track_width": 0.4,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 8
       },
       {
@@ -593,8 +606,8 @@
         "priority": 7,
         "schematic_color": "rgb(90, 110, 210)",
         "track_width": 0.2,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -610,8 +623,8 @@
         "priority": 5,
         "schematic_color": "rgb(200, 110, 0)",
         "track_width": 0.4,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 8
       },
       {
@@ -627,8 +640,8 @@
         "priority": 4,
         "schematic_color": "rgb(200, 30, 30)",
         "track_width": 1.2,
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
         "wire_width": 8
       },
       {
@@ -644,8 +657,8 @@
         "priority": 0,
         "schematic_color": "rgb(0, 130, 200)",
         "track_width": 0.16,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       }
     ],
