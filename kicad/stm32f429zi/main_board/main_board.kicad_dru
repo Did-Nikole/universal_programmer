@@ -1,0 +1,17 @@
+(version 1)
+
+# Clock & Crystal Track Guard Spacing:
+# Enforce 0.40 mm track-to-track clearance around CLK_XTAL and ETH_REF_CLK,
+# while allowing 0.15 mm at IC/component pads so LQFP144/QFN24 fanout is never blocked.
+(rule "Clock & Crystal Track Guard Spacing"
+    (condition "(A.NetClass == 'CLK_XTAL' || A.NetName == 'ETH_REF_CLK') && A.Type == 'Track' && B.Type == 'Track'")
+    (constraint clearance (min 0.40mm))
+)
+
+# Ethernet Differential Pair Isolation:
+# Enforce 0.50 mm track-to-track clearance between ETH_100OHM pairs and any other net's tracks
+# (intra-pair gap stays 0.18 mm via the ETH_100OHM net class).
+(rule "Ethernet Diff-Pair Isolation"
+    (condition "A.NetClass == 'ETH_100OHM' && A.Type == 'Track' && B.Type == 'Track' && A.DiffPair != B.DiffPair")
+    (constraint clearance (min 0.50mm))
+)
