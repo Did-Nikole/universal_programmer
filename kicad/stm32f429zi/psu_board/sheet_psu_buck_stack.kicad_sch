@@ -2865,10 +2865,6 @@
 		(color 0 0 0 0)
 		(uuid "fdd160cd-581a-476f-95a2-3228ca372c1e")
 	)
-	(no_connect
-		(at 53.34 60.96)
-		(uuid "34ea3519-57d1-4d0a-89e7-69745e3ce9fe")
-	)
 	(wire
 		(pts
 			(xy 48.26 200.66) (xy 48.26 190.5)
@@ -3351,6 +3347,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 58.42) (xy 67.31 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d751c3c-b9f4-5386-8736-c46adc0b71db")
+	)
+	(wire
+		(pts
 			(xy 279.4 67.31) (xy 279.4 71.12)
 		)
 		(stroke
@@ -3731,16 +3737,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 63.5) (xy 58.42 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb44ef9d-b814-448c-a3b3-4c62f8502cbd")
-	)
-	(wire
-		(pts
 			(xy 274.32 50.8) (xy 279.4 50.8)
 		)
 		(stroke
@@ -3748,16 +3744,6 @@
 			(type default)
 		)
 		(uuid "ed68cb9f-68e9-4af0-8e2b-ce77bf865bb2")
-	)
-	(wire
-		(pts
-			(xy 53.34 63.5) (xy 58.42 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efb7389b-df95-433e-b0ca-26a22f68ee2a")
 	)
 	(wire
 		(pts
@@ -3989,6 +3975,26 @@
 			)
 		)
 	)
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 72.39 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6df40806-5920-5bd4-adce-f0e9ffdf4916")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.39 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "HV_BOOST_EN"
 		(shape bidirectional)
 		(at 113.03 185.42 180)
@@ -4021,6 +4027,26 @@
 		(uuid "aee57b87-d8b5-42ed-b689-8cb3ad309741")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 140.97 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 67.31 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc06c605-8339-5e28-a397-b4bf37ea1470")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4145,7 +4171,7 @@
 			(uuid "a0422b04-af10-4acf-bff4-11e96063efba")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR087")
 					(unit 1)
@@ -4209,7 +4235,7 @@
 			(uuid "77c19753-ead5-53ee-aa84-865971337cd5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#FLG03")
 					(unit 1)
@@ -4289,7 +4315,7 @@
 			(uuid "fc16970f-1993-4c3a-a285-fe9fd93ef628")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "U6")
 					(unit 1)
@@ -4357,7 +4383,7 @@
 			(uuid "31011f13-fb73-435f-a528-c21d2b622df9")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "D2")
 					(unit 1)
@@ -4421,7 +4447,7 @@
 			(uuid "e087d80b-e442-4749-a2d5-76db60bd7962")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR081")
 					(unit 1)
@@ -4489,7 +4515,7 @@
 			(uuid "327cf238-0ec2-43fd-a7d3-987ba6e7b5b6")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "L1")
 					(unit 1)
@@ -4553,7 +4579,7 @@
 			(uuid "16460317-e142-4ed7-8df4-9b80ea25c47e")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR085")
 					(unit 1)
@@ -4621,7 +4647,7 @@
 			(uuid "f545caca-af08-4110-8824-111bd49ecfbb")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "F2")
 					(unit 1)
@@ -4685,7 +4711,7 @@
 			(uuid "479f7491-3045-488f-ba2b-5c684dd8542d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR083")
 					(unit 1)
@@ -4753,7 +4779,7 @@
 			(uuid "66a929f7-55d2-4f5c-b7a6-0d18827b3e1f")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C22")
 					(unit 1)
@@ -4821,7 +4847,7 @@
 			(uuid "fd033222-d9f6-44b5-9ef1-c3beca00741d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C27")
 					(unit 1)
@@ -4919,7 +4945,7 @@
 			(uuid "9880a488-caba-4b8b-8736-9184980aecc6")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "J8")
 					(unit 1)
@@ -4983,7 +5009,7 @@
 			(uuid "ce722815-3115-464c-9f40-c06bad63d98a")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR088")
 					(unit 1)
@@ -5047,80 +5073,9 @@
 			(uuid "a748fb13-b3d5-4e41-b201-44c2a2e4c3b3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR089")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Barrel_Jack_Switch")
-		(at 45.72 60.96 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6ff0ad8e-ae13-4ebe-93c7-5defc5bf3ed2")
-		(property "Reference" "J7"
-			(at 40.64 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DC_IN_12V_3A"
-			(at 40.64 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
-			(at 45.72 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 45.72 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b49fa7d-8b31-4f3b-980d-11dbc20085ff")
-		)
-		(pin "2"
-			(uuid "d7d1c4f0-66ba-40f6-aa5e-0ee33a58d2ec")
-		)
-		(pin "3"
-			(uuid "c853e162-3b0c-4979-888d-2b6e7bb2585e")
-		)
-		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -5182,7 +5137,7 @@
 			(uuid "feffbe07-33a3-4966-bd08-bab2bbf657a8")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR086")
 					(unit 1)
@@ -5246,7 +5201,7 @@
 			(uuid "915971ae-8a22-49dc-aba8-66ce3108aac3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR091")
 					(unit 1)
@@ -5311,73 +5266,9 @@
 			(uuid "aa373380-3510-4bd3-af39-c2870f7614c8")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "H7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8368c01a-dcf4-45b6-ae55-3a515a11af71")
-		(property "Reference" "#PWR084"
-			(at 58.42 66.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 70.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 58.42 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8b09f31-52d1-4ccc-84bb-13653ba5a131")
-		)
-		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
-					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -5439,7 +5330,7 @@
 			(uuid "76de5396-3742-493b-a894-4f58e690d06c")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR096")
 					(unit 1)
@@ -5503,7 +5394,7 @@
 			(uuid "d0938d7f-6a46-49c2-b67a-1e0076ca2703")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR092")
 					(unit 1)
@@ -5571,7 +5462,7 @@
 			(uuid "b2b69dea-313d-4a4e-8bb1-5d9c920de4ed")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C23")
 					(unit 1)
@@ -5635,7 +5526,7 @@
 			(uuid "822e6b11-133c-4307-8b64-4e073c2bc09f")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR093")
 					(unit 1)
@@ -5703,7 +5594,7 @@
 			(uuid "927056d9-30f7-41ad-8951-c4cc570418d5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "R8")
 					(unit 1)
@@ -5767,7 +5658,7 @@
 			(uuid "8f067f65-43e3-448a-948f-5dfae9bd348c")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR094")
 					(unit 1)
@@ -5835,7 +5726,7 @@
 			(uuid "78a5534b-d415-4a5c-a1e6-322346a66cfa")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "D3")
 					(unit 1)
@@ -5899,7 +5790,7 @@
 			(uuid "e972ed1b-2bec-493d-b390-bc820a63d9a9")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR097")
 					(unit 1)
@@ -5964,7 +5855,7 @@
 			(uuid "7fd2540c-98f6-4a2a-ae62-5c3c2ce2b629")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "H6")
 					(unit 1)
@@ -6056,7 +5947,7 @@
 			(uuid "cd82af59-afe0-4e9b-8a7b-dce165f7c1d6")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "J9")
 					(unit 1)
@@ -6121,7 +6012,7 @@
 			(uuid "d77b3e19-2f7f-4ef7-80da-ee13dcf193f6")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "H8")
 					(unit 1)
@@ -6189,7 +6080,7 @@
 			(uuid "551ce566-cdf8-475b-8677-d51020fbcc06")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C24")
 					(unit 1)
@@ -6257,7 +6148,7 @@
 			(uuid "9545d956-64cf-4e3f-9266-f32b747c7b32")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C26")
 					(unit 1)
@@ -6325,7 +6216,7 @@
 			(uuid "e704236b-741f-4f6f-97a1-ab089c9bda54")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "R9")
 					(unit 1)
@@ -6389,7 +6280,7 @@
 			(uuid "a1515ef1-dbd8-4491-9479-dd5dc0731ab3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR080")
 					(unit 1)
@@ -6454,7 +6345,7 @@
 			(uuid "c8584550-808d-4614-86d6-d3e79412d5b1")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "H5")
 					(unit 1)
@@ -6522,7 +6413,7 @@
 			(uuid "a4bd5315-26c0-449c-bec2-76c326d792ae")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C25")
 					(unit 1)
@@ -6586,7 +6477,7 @@
 			(uuid "ba5c679e-37a2-4ea3-a37b-d27fdb9d765d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR082")
 					(unit 1)
@@ -6650,7 +6541,7 @@
 			(uuid "214cd99b-a37e-40ef-af45-d900d3fd9995")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "#PWR095")
 					(unit 1)
@@ -6718,7 +6609,7 @@
 			(uuid "8ee1e482-b9f1-4faf-95a7-c58c3c9f14f3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "C28")
 					(unit 1)
@@ -6786,7 +6677,7 @@
 			(uuid "16a26b2c-994f-4fbe-8e94-919ff8c650e0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "R10")
 					(unit 1)
@@ -6854,7 +6745,7 @@
 			(uuid "0071f0e6-3b22-465e-9594-f651f41022e0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "psu_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5"
 					(reference "R11")
 					(unit 1)
@@ -6862,27 +6753,58 @@
 			)
 		)
 	)
-	(wire (pts (xy 53.34 58.42) (xy 55.88 58.42)) (stroke (width 0) (type default)) (uuid "2e57c08e-2106-5f0f-990c-a6c36aeead44"))
-	(global_label "12V_IN_RAW"
-		(shape bidirectional)
-		(at 55.88 58.42 0)
-		(effects (font (size 1.27 1.27)) (justify left))
-		(uuid "0143bbc7-b24b-5226-a839-05bf475756dd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(symbol (lib_id "power:+3V3") (at 30.48 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "ca232fff-0b51-5e6f-903c-d2d767aa446e")
+		(property "Reference" "#PWR970" (at 30.48 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 30.48 209.55 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 30.48 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 30.48 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7aabc12a-b7b3-552c-aa12-13a65e44e634"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#PWR970") (unit 1))))
 	)
-	(wire (pts (xy 69.85 58.42) (xy 67.31 58.42)) (stroke (width 0) (type default)) (uuid "7d751c3c-b9f4-5386-8736-c46adc0b71db"))
-	(global_label "12V_IN_RAW"
-		(shape bidirectional)
-		(at 67.31 58.42 180)
-		(effects (font (size 1.27 1.27)) (justify right))
-		(uuid "bc06c605-8339-5e28-a397-b4bf37ea1470")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 67.31 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(symbol (lib_id "power:PWR_FLAG") (at 30.48 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "b5b7579f-be4d-51b6-a03c-9717e57baa18")
+		(property "Reference" "#FLG970" (at 30.48 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 30.48 217.17 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 30.48 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 30.48 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "82e687d7-eaad-5e0b-8219-17efdd7f0252"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#FLG970") (unit 1))))
 	)
-	(global_label "12V_IN_RAW"
-		(shape bidirectional)
-		(at 72.39 193.04 0)
-		(effects (font (size 1.27 1.27)) (justify left))
-		(uuid "6df40806-5920-5bd4-adce-f0e9ffdf4916")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 72.39 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(symbol (lib_id "power:GND") (at 48.26 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "6bc0258a-4720-50e2-83ab-695b50cda2fb")
+		(property "Reference" "#PWR971" (at 48.26 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 48.26 217.17 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 48.26 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "09597bd3-0b9d-537b-9707-04aa1041d156"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#PWR971") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 48.26 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "41c6204c-e6f3-51e1-879f-74d5d4d85954")
+		(property "Reference" "#FLG971" (at 48.26 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 48.26 209.55 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 48.26 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "098ed6fe-5cb2-591b-b8d1-995c41061949"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#FLG971") (unit 1))))
+	)
+	(symbol (lib_id "power:+5V") (at 66.04 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "59bc556e-4d28-566f-95bd-bf20e4201e7b")
+		(property "Reference" "#PWR972" (at 66.04 210.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+5V" (at 66.04 209.55 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 66.04 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 66.04 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "044052e0-aec2-5042-8352-9dcbbc7bd9e3"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#PWR972") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 66.04 213.36 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "1acde401-afdb-5a7f-a7e6-2db15e535d04")
+		(property "Reference" "#FLG972" (at 66.04 215.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 66.04 217.17 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 66.04 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 66.04 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e32ed337-db73-5dcd-93ea-40c422baee9d"))
+		(instances (project "psu_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/00a3c6cf-3df1-5f60-afe4-1706b5b81ff5" (reference "#FLG972") (unit 1))))
 	)
 )

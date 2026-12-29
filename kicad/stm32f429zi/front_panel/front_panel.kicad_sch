@@ -7243,8 +7243,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0186")
 					(unit 1)
 				)
@@ -7307,8 +7307,8 @@
 			(uuid "887ac4e8-0c5a-400b-b5d9-00975ecf8446")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0227")
 					(unit 1)
 				)
@@ -7371,8 +7371,8 @@
 			(uuid "775a0039-6784-4aa4-bc41-cbd8e576a36d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0180")
 					(unit 1)
 				)
@@ -7449,8 +7449,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "D4")
 					(unit 1)
 				)
@@ -7513,8 +7513,8 @@
 			(uuid "d62f7f97-0a2e-44be-b6a2-7d17273b2710")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0192")
 					(unit 1)
 				)
@@ -7583,8 +7583,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0183")
 					(unit 1)
 				)
@@ -7653,8 +7653,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0187")
 					(unit 1)
 				)
@@ -7723,8 +7723,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0173")
 					(unit 1)
 				)
@@ -7797,8 +7797,8 @@
 			(uuid "eac8669b-4e1d-4c60-8157-10d7cc2064d7")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H15")
 					(unit 1)
 				)
@@ -7871,8 +7871,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R49")
 					(unit 1)
 				)
@@ -7941,8 +7941,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0182")
 					(unit 1)
 				)
@@ -8005,8 +8005,8 @@
 			(uuid "144e9733-baa0-439b-bca0-53527ee52d74")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0222")
 					(unit 1)
 				)
@@ -8069,8 +8069,8 @@
 			(uuid "337dc060-0333-4699-902d-f91e518af960")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0220")
 					(unit 1)
 				)
@@ -8132,8 +8132,8 @@
 			(uuid "6e0325dc-b3b4-4b72-9535-742c091094d3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H12")
 					(unit 1)
 				)
@@ -8196,8 +8196,8 @@
 			(uuid "a956d030-5cd0-47bb-92a7-d7094579f8f4")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0219")
 					(unit 1)
 				)
@@ -8260,8 +8260,8 @@
 			(uuid "bc1e3ecf-f9ef-4d21-ae56-9178922adad5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0199")
 					(unit 1)
 				)
@@ -8324,8 +8324,8 @@
 			(uuid "8d7ac279-e21c-44d3-8a7a-8c0c9ab126e0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0223")
 					(unit 1)
 				)
@@ -8388,8 +8388,8 @@
 			(uuid "ea9acb42-ee02-416c-999d-bd3a9789f823")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0211")
 					(unit 1)
 				)
@@ -8451,8 +8451,8 @@
 			(uuid "8d8f553b-8dbe-43fb-a3a1-97e87f2548fb")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H14")
 					(unit 1)
 				)
@@ -8519,8 +8519,8 @@
 			(uuid "dd70ad9e-729a-46ed-b2f3-70beba7571ae")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R53")
 					(unit 1)
 				)
@@ -8593,8 +8593,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C50")
 					(unit 1)
 				)
@@ -8657,8 +8657,8 @@
 			(uuid "d7129a2b-6bc4-449d-9b4e-bd2452fd4b02")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0214")
 					(unit 1)
 				)
@@ -8731,8 +8731,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C48")
 					(unit 1)
 				)
@@ -8795,8 +8795,8 @@
 			(uuid "57cb92dc-25f4-4af2-8746-079b3112bef6")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0209")
 					(unit 1)
 				)
@@ -8863,8 +8863,8 @@
 			(uuid "327b6aee-b6cf-4ce4-ad71-a55b89239cbc")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C57")
 					(unit 1)
 				)
@@ -8933,8 +8933,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0189")
 					(unit 1)
 				)
@@ -8996,8 +8996,8 @@
 			(uuid "cfc234ea-90a0-4883-86e3-531ec437aefe")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H13")
 					(unit 1)
 				)
@@ -9066,8 +9066,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0185")
 					(unit 1)
 				)
@@ -9140,8 +9140,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R50")
 					(unit 1)
 				)
@@ -9214,8 +9214,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C51")
 					(unit 1)
 				)
@@ -9278,8 +9278,8 @@
 			(uuid "9fa4bc64-31c6-4aca-88a4-a8169210cd14")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0225")
 					(unit 1)
 				)
@@ -9348,8 +9348,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0175")
 					(unit 1)
 				)
@@ -9418,8 +9418,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0176")
 					(unit 1)
 				)
@@ -9488,8 +9488,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0188")
 					(unit 1)
 				)
@@ -9560,8 +9560,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "BZ1")
 					(unit 1)
 				)
@@ -9628,8 +9628,8 @@
 			(uuid "0ac887a5-a9ac-4462-b40e-d592b172a075")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C54")
 					(unit 1)
 				)
@@ -9698,8 +9698,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0172")
 					(unit 1)
 				)
@@ -9768,8 +9768,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0184")
 					(unit 1)
 				)
@@ -9832,8 +9832,8 @@
 			(uuid "fc9e9f70-6b6d-4bcc-b7b7-ee6f78472ceb")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0197")
 					(unit 1)
 				)
@@ -9896,8 +9896,8 @@
 			(uuid "158c297d-7005-468e-ad45-9b7239d7882e")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0216")
 					(unit 1)
 				)
@@ -9970,8 +9970,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R48")
 					(unit 1)
 				)
@@ -10044,8 +10044,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C49")
 					(unit 1)
 				)
@@ -10124,8 +10124,8 @@
 			(uuid "f18526f8-cce7-4b4e-8af1-cc2dbae77897")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "U20")
 					(unit 1)
 				)
@@ -10188,8 +10188,8 @@
 			(uuid "f6d54d46-3a32-414c-8a8d-f3c798faa634")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0215")
 					(unit 1)
 				)
@@ -10258,8 +10258,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0190")
 					(unit 1)
 				)
@@ -10322,8 +10322,8 @@
 			(uuid "82b52757-744f-4cd2-9645-4bec175b8bb3")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0224")
 					(unit 1)
 				)
@@ -10386,8 +10386,8 @@
 			(uuid "647373d8-68b8-4146-b9f7-8337dbc80b37")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0212")
 					(unit 1)
 				)
@@ -10454,8 +10454,8 @@
 			(uuid "873113c3-e64a-4959-923f-baf029e482d7")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C56")
 					(unit 1)
 				)
@@ -10518,8 +10518,8 @@
 			(uuid "e280e020-e9ec-4517-b6b1-a5441ee71b93")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0179")
 					(unit 1)
 				)
@@ -10582,8 +10582,8 @@
 			(uuid "a030becb-c9f6-44e6-a0b3-0d03f246ddbf")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0203")
 					(unit 1)
 				)
@@ -10650,8 +10650,8 @@
 			(uuid "61caeda5-59d0-4c21-9b3e-ce709c18fc39")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R52")
 					(unit 1)
 				)
@@ -10714,8 +10714,8 @@
 			(uuid "5e547dd7-3a32-4491-aa33-791401a0ba2f")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0196")
 					(unit 1)
 				)
@@ -10778,8 +10778,8 @@
 			(uuid "00ac692b-0cb9-429e-ba9b-c01009d6b49d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0206")
 					(unit 1)
 				)
@@ -10862,8 +10862,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "SW3")
 					(unit 1)
 				)
@@ -10997,8 +10997,8 @@
 			(uuid "e073c7b7-4c78-49e0-be30-e7807f5c921d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "J14")
 					(unit 1)
 				)
@@ -11074,8 +11074,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "Q7")
 					(unit 1)
 				)
@@ -11142,8 +11142,8 @@
 			(uuid "be15c4b7-3fe8-4a62-937c-5803182a0381")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R54")
 					(unit 1)
 				)
@@ -11212,8 +11212,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0178")
 					(unit 1)
 				)
@@ -11276,8 +11276,8 @@
 			(uuid "c84c7551-2968-4a04-b126-a09511ab9c19")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0213")
 					(unit 1)
 				)
@@ -11350,8 +11350,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C52")
 					(unit 1)
 				)
@@ -11414,8 +11414,8 @@
 			(uuid "296665be-1065-4cb4-b98b-6860c23c5186")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0177")
 					(unit 1)
 				)
@@ -11478,8 +11478,8 @@
 			(uuid "12d2b64a-1be8-492f-bb4e-a11cd45bf135")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0226")
 					(unit 1)
 				)
@@ -11546,8 +11546,8 @@
 			(uuid "d409843d-477c-4868-a535-1477d0d433c1")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "L3")
 					(unit 1)
 				)
@@ -11614,8 +11614,8 @@
 			(uuid "1b54bcad-84be-4d33-b9d0-135d41cbe84e")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R55")
 					(unit 1)
 				)
@@ -11678,8 +11678,8 @@
 			(uuid "87fbedd4-d1ce-486d-9a3d-efa23163548f")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0193")
 					(unit 1)
 				)
@@ -11741,8 +11741,8 @@
 			(uuid "2bddafb5-7350-456b-81c3-c7455260f5f7")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H11")
 					(unit 1)
 				)
@@ -11805,8 +11805,8 @@
 			(uuid "d807472c-1803-49d5-a8e4-1f862b24915b")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0207")
 					(unit 1)
 				)
@@ -11869,8 +11869,8 @@
 			(uuid "737d52d6-8dc5-44af-9c09-8b13abae2f77")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0210")
 					(unit 1)
 				)
@@ -11933,8 +11933,8 @@
 			(uuid "a0253bfd-ba53-4364-92c6-dd39c32b764f")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0200")
 					(unit 1)
 				)
@@ -11997,8 +11997,8 @@
 			(uuid "47606586-28a0-4d5f-a9e5-9fe616573cd9")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0202")
 					(unit 1)
 				)
@@ -12096,8 +12096,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "J13")
 					(unit 1)
 				)
@@ -12160,8 +12160,8 @@
 			(uuid "1bace17e-d17d-47ba-b483-344e8a6c2d32")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0204")
 					(unit 1)
 				)
@@ -12224,8 +12224,8 @@
 			(uuid "b56b3201-1939-456e-be3b-3ee5eb516c37")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0221")
 					(unit 1)
 				)
@@ -12296,8 +12296,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "SW4")
 					(unit 1)
 				)
@@ -12359,8 +12359,8 @@
 			(uuid "48e35909-87d6-44b7-96fa-1f83d7381ad0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H9")
 					(unit 1)
 				)
@@ -12423,8 +12423,8 @@
 			(uuid "090f289d-709a-46b4-ba8f-00202a4ebf83")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0205")
 					(unit 1)
 				)
@@ -12491,8 +12491,8 @@
 			(uuid "db634e5e-d385-4639-bde6-a887e46173ba")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C55")
 					(unit 1)
 				)
@@ -12561,8 +12561,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0171")
 					(unit 1)
 				)
@@ -12625,8 +12625,8 @@
 			(uuid "5d25086c-d856-4f92-9da0-7ab2f813a7d5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0208")
 					(unit 1)
 				)
@@ -12689,8 +12689,8 @@
 			(uuid "9b534896-c416-4383-b3e0-8e3304013722")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0195")
 					(unit 1)
 				)
@@ -12759,8 +12759,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0174")
 					(unit 1)
 				)
@@ -12823,8 +12823,8 @@
 			(uuid "5671c097-9173-458c-b8ea-1ddb43197861")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0198")
 					(unit 1)
 				)
@@ -12891,8 +12891,8 @@
 			(uuid "7f37342f-ada6-4833-b5f6-1176de59f2d5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "C53")
 					(unit 1)
 				)
@@ -12955,8 +12955,8 @@
 			(uuid "2f0affdc-9c30-40d0-a826-1421590ab6eb")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0194")
 					(unit 1)
 				)
@@ -13025,8 +13025,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0191")
 					(unit 1)
 				)
@@ -13091,8 +13091,8 @@
 			(uuid "efe8471a-34b5-4889-91c2-7418966e10e2")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "D5")
 					(unit 1)
 				)
@@ -13155,8 +13155,8 @@
 			(uuid "b23cb78e-3e8c-4bba-ad9b-cc2e4921edd5")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0217")
 					(unit 1)
 				)
@@ -13218,8 +13218,8 @@
 			(uuid "31aa06e9-601a-4257-8050-76306c5f65b7")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "H10")
 					(unit 1)
 				)
@@ -13282,8 +13282,8 @@
 			(uuid "a59d6a01-2a60-48c8-9a23-f72e4e676c8e")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0218")
 					(unit 1)
 				)
@@ -13346,8 +13346,8 @@
 			(uuid "c0e25c12-368f-4a80-91c7-f3455da2fe95")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0181")
 					(unit 1)
 				)
@@ -13420,8 +13420,8 @@
 					(unit 1)
 				)
 			)
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "R51")
 					(unit 1)
 				)
@@ -13484,12 +13484,48 @@
 			(uuid "0ce29a13-97a8-449d-adcc-1a8f1719f740")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/90f630c4-8332-4965-ab22-d375f31d16a8"
+			(project "front_panel"
+				(path "/90f630c4-8332-4965-ab22-d375f31d16a8"
 					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(symbol (lib_id "power:+3V3") (at 30.48 271.78 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "31c81077-8a59-5591-aac3-96b2f347b61e")
+		(property "Reference" "#PWR980" (at 30.48 269.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+3V3" (at 30.48 267.97 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 30.48 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 30.48 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "012abaa3-69e1-5e54-9d92-32615c1a21f0"))
+		(instances (project "front_panel" (path "/90f630c4-8332-4965-ab22-d375f31d16a8" (reference "#PWR980") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 30.48 271.78 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "251a2b90-0a5c-58e9-9a8f-c4324c8a1634")
+		(property "Reference" "#FLG980" (at 30.48 274.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 30.48 275.59 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 30.48 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 30.48 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "b2b0a8d9-3ba3-525f-b4a1-44634445ae1a"))
+		(instances (project "front_panel" (path "/90f630c4-8332-4965-ab22-d375f31d16a8" (reference "#FLG980") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 48.26 271.78 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "0cca8701-ebf6-58ad-a1ef-ee9a53b9ca3f")
+		(property "Reference" "#PWR981" (at 48.26 269.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 48.26 275.59 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 48.26 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0c776413-7cdb-5ca9-9d75-9cf85382b5d6"))
+		(instances (project "front_panel" (path "/90f630c4-8332-4965-ab22-d375f31d16a8" (reference "#PWR981") (unit 1))))
+	)
+	(symbol (lib_id "power:PWR_FLAG") (at 48.26 271.78 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "ec921635-2815-5674-b227-9240ef109e09")
+		(property "Reference" "#FLG981" (at 48.26 269.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 48.26 267.97 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 48.26 271.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f9ca6032-28e3-50f7-b9c9-e6ebe5fd3b8e"))
+		(instances (project "front_panel" (path "/90f630c4-8332-4965-ab22-d375f31d16a8" (reference "#FLG981") (unit 1))))
 	)
 )

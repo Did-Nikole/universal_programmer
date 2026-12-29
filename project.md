@@ -87,10 +87,11 @@ flowchart LR
   - `EXT_TRIG_N` (`PF9`, active-low, `10 kΩ` pull-up + `1 kΩ`/`100 nF` RC debounce) and `TGT_DETECT_N` (`PF10`, active-low GND-sense, matching RC debounce) are shared across both `J11` and `J12`.
   - Firmware enforces a **4-way safety interlock** before auto-triggering a jig run: (1) `Jig Auto-Trigger` explicitly enabled in software (`OFF` by default), (2) `TGT_DETECT_N == LOW` (cable/jig physically seated), (3) `VREF_SENSE` within target bounds, and (4) `EXT_TRIG_N` held `LOW` continuously for **500 ms** (rejects accidental bumps/knocks).
 
-### 2.5 Unified Split-PCB Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
-All 3 boards live in one unified KiCad 9 project (`universal_programmer_stm32f429zi.kicad_pcb`, split via plugin into separate manufacturing files):
-- **Top Main PCB (`100 × 100 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +3V3`, 90 Ω USB differential pair, standalone USB-C + local `AP2112K-3.3` LDO so the Main board can be flashed and tested standalone without the PSU board.
-- **Break-Away Front Panel (`100 × 45 mm`)**: V-scored below the Main PCB with 6× M2.5 mounting holes and reversible 10-pin 1.0 mm FFC interconnect (`J6` ↔ `J13`).
+### 2.5 3-Board Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
+Split into 3 standalone KiCad 9 projects tailored to each board's optimal JLCPCB layer count:
+- **Main Board (`main_board/`, `100 × 100 mm`, 6-layer JLCPCB `JLC06161H-3313`)**: `F.Cu / In1.Cu (GND) / In2.Cu (Sig) / In3.Cu (Sig) / In4.Cu (+3V3) / B.Cu`, free via-in-pad (POFV) for the 36-ball BGA SRAM, 90 Ω USB & 100 Ω Ethernet diff pairs, `J7` 12 V barrel jack, standalone USB-C + local `AP2112K-3.3` LDO.
+- **Bottom PSU Board (`psu_board/`, `100 × 100 mm`, 4-layer JLCPCB `JLC04161H-7628`)**: `In1.Cu = GND`, `In2.Cu = +5V`, exact `0.000 mm` shared origin `(20, 20) → (120, 120)` with `main_board` for M3 holes (`H5`–`H8`) and stacking headers (`J8`/`J9`).
+- **Front Panel (`front_panel/`, `100 × 45 mm`, 2-layer JLCPCB Standard)**: 6× M2.5 mounting holes, bare 2.42" OLED bezel + rear boost, Omron `B3FS-4055P` + `B32-1360` `PROG` button, `EC11E-15SW` encoder, and reversible 10-pin 1.0 mm FFC interconnect (`J6` ↔ `J13`).
 - **Bottom PSU PCB (`100 × 80 mm`, 2-layer)**: Stacks underneath the Main PCB on 4× shared M3 corner standoffs (`H8–H11 ↔ H12–H15`) via physically separated `2×6` Power/HV (`J10 ↔ J12`) and `2×5` 3.3 V Control (`J11 ↔ J13`) 2.54 mm headers. Hosts the `12 VDC` `5.5×2.1 mm` barrel jack (`J14`), `TPS54302` `5.08 V / 3 A` synchronous buck (`U20`), `SS34` OR-ing (`D6`), 12 V HV UPDI stage (`Q8`/`Q9`/`U21`), and optional DNP programmable `1.26–5.05 V` DUT supply (`U22`–`U25`).
 
 ---

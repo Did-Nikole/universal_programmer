@@ -485,7 +485,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "universal_programmer_stm32f429zi.kicad_pro",
+    "filename": "psu_board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -950,36 +950,12 @@
       "Root"
     ],
     [
-      "7fa74a8d-6bab-4862-99ef-b461145fabd6",
-      "Power, USB-C & Stacking Sockets"
-    ],
-    [
-      "db506edc-7e27-4394-a04c-2023507e0b7a",
-      "STM32F429ZI & Storage"
-    ],
-    [
       "00a3c6cf-3df1-5f60-afe4-1706b5b81ff5",
       "Bottom PSU: 12V Buck & Stacking"
     ],
     [
-      "c70c6de9-771d-5c15-9e66-9d715690982d",
-      "10/100 RMII Ethernet"
-    ],
-    [
-      "73b4036a-988c-4284-a88b-c44c7a8bdf47",
-      "FMC 512KB Parallel SRAM"
-    ],
-    [
       "b6caf08b-cdd6-51d9-847b-b4a82e9a41b7",
       "Bottom PSU: 12V HV UPDI & DUT Supply"
-    ],
-    [
-      "2500c8a3-31f5-4f28-9831-938cad2f83fd",
-      "Target I/O & Headers"
-    ],
-    [
-      "90f630c4-8332-4965-ab22-d375f31d16a8",
-      "Break-Away Front Panel"
     ]
   ],
   "text_variables": {}

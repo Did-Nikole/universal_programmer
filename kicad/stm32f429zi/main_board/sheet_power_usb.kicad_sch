@@ -12,6 +12,228 @@
 		(comment 1 "Top Main Board: USB-C + ESD + SS34 OR-ing, Local AP2112K-3.3 LDO (Standalone USB Capable), VREF Sense, J10/J11 Stacking Sockets")
 	)
 	(lib_symbols
+		(symbol "Connector:Barrel_Jack_Switch"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.334 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Barrel_Jack_Switch"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 1.27 -1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "DC Barrel Jack with an internal switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "DC power barrel jack connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "BarrelJack*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Barrel_Jack_Switch_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.54 -2.54) (xy -1.27 -1.27) (xy 0 -2.54) (xy 2.54 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.302 1.905)
+					(mid -3.9343 2.54)
+					(end -3.302 3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.302 1.905)
+					(mid -3.9343 2.54)
+					(end -3.302 3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.286) (xy 1.905 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.683 3.175)
+					(end -3.302 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 1.27 0) (xy 1.27 -2.286) (xy 0.635 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Barrel_Jack_Switch_1_1"
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -3338,12 +3560,6 @@
 		(uuid "30de54eb-ed02-519c-969e-0bb3cd7fb3e5")
 	)
 	(junction
-		(at 289.56 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33ed51cd-26e0-5857-a8a0-7db1a7fb9f46")
-	)
-	(junction
 		(at 154.94 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3372,6 +3588,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95e223ff-5f30-5f64-92e7-0e7a036e4a29")
+	)
+	(junction
+		(at 289.56 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "996f43a2-0b44-49f7-aa49-a5216f13df88")
 	)
 	(junction
 		(at 116.84 210.82)
@@ -3671,6 +3893,16 @@
 	)
 	(wire
 		(pts
+			(xy 289.56 88.9) (xy 289.56 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "508ab56e-0f44-4f95-b19b-f0c97258892b")
+	)
+	(wire
+		(pts
 			(xy 88.9 115.57) (xy 88.9 110.49)
 		)
 		(stroke
@@ -3738,6 +3970,16 @@
 			(type default)
 		)
 		(uuid "59339487-05a1-5b20-802f-4124131b19d2")
+	)
+	(wire
+		(pts
+			(xy 284.48 93.98) (xy 294.64 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "595224da-2903-514a-8956-a7aee172249f")
 	)
 	(wire
 		(pts
@@ -3951,16 +4193,6 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 91.44) (xy 294.64 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abe43acf-8cd1-580b-979a-1dad0a0cb7be")
-	)
-	(wire
-		(pts
 			(xy 104.14 115.57) (xy 104.14 110.49)
 		)
 		(stroke
@@ -4031,13 +4263,13 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 88.9) (xy 289.56 111.76)
+			(xy 284.48 91.44) (xy 294.64 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b2834abd-364f-54cd-8e9b-2c71dad1e970")
+		(uuid "b51aadd6-1be7-4388-9e14-faf90ed13170")
 	)
 	(wire
 		(pts
@@ -4541,6 +4773,26 @@
 			)
 		)
 	)
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 294.64 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2cc756d-181e-5048-9a85-d289d18b1923")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 294.64 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "I2C_SCL"
 		(shape bidirectional)
 		(at 335.28 91.44 180)
@@ -4639,7 +4891,7 @@
 			(uuid "218c6e7b-ed37-5973-bd72-c5d74095a1ab")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR09")
 					(unit 1)
@@ -4703,7 +4955,7 @@
 			(uuid "6091dab7-caa7-541a-b825-fda70d0951c9")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR013")
 					(unit 1)
@@ -4767,7 +5019,7 @@
 			(uuid "add4bc93-fda4-5bfa-b6e4-32aab6db3182")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR01")
 					(unit 1)
@@ -4835,7 +5087,7 @@
 			(uuid "ae6c11b8-ed8f-5ef0-b819-1475070f1af4")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "R4")
 					(unit 1)
@@ -4903,7 +5155,7 @@
 			(uuid "a3706eb6-f392-502f-b51b-da20024f0e47")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "C3")
 					(unit 1)
@@ -4967,7 +5219,7 @@
 			(uuid "a5c4048f-83a0-5e3e-9c5e-26f8ff8fbe33")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR011")
 					(unit 1)
@@ -5031,7 +5283,7 @@
 			(uuid "4bc2257a-529f-5fe9-8479-78b831131e1e")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#FLG02")
 					(unit 1)
@@ -5095,7 +5347,7 @@
 			(uuid "b6e94be2-960a-51c5-89b8-1327d4b3d573")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR018")
 					(unit 1)
@@ -5159,7 +5411,7 @@
 			(uuid "6d638a86-e919-5e90-afbf-0409bc1d00cc")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR014")
 					(unit 1)
@@ -5227,7 +5479,7 @@
 			(uuid "0ff89d07-2025-5e5d-97f5-e142ed904503")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "R1")
 					(unit 1)
@@ -5291,7 +5543,7 @@
 			(uuid "842cff0a-eafa-5fce-a6f9-c68b7a0e3655")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#FLG01")
 					(unit 1)
@@ -5355,7 +5607,7 @@
 			(uuid "1bea0737-4a16-57d2-acf4-900dcfdaf9db")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR012")
 					(unit 1)
@@ -5468,7 +5720,7 @@
 			(uuid "87248744-c832-5f83-9019-46b69ab9a3aa")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "J1")
 					(unit 1)
@@ -5532,7 +5784,7 @@
 			(uuid "e404be6f-3138-5e38-8e3a-7b247bffed75")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR08")
 					(unit 1)
@@ -5600,7 +5852,7 @@
 			(uuid "8cf4b407-69c8-5094-8b51-46c5cc2630ab")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "R2")
 					(unit 1)
@@ -5664,7 +5916,7 @@
 			(uuid "72d2f5b5-9596-5f9f-8591-10f649803cea")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR010")
 					(unit 1)
@@ -5730,7 +5982,7 @@
 			(uuid "119c95cf-8a66-5684-90e6-8e816a9c1110")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "F1")
 					(unit 1)
@@ -5822,7 +6074,7 @@
 			(uuid "ca1e0dc9-06d7-5659-9fa5-aeb23353b820")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "J3")
 					(unit 1)
@@ -5886,7 +6138,7 @@
 			(uuid "bc7fc7be-fb6e-5650-a1b0-104a10dfaf32")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR019")
 					(unit 1)
@@ -5963,7 +6215,7 @@
 			(uuid "49c64e69-51c3-520f-952f-6d813f03f3c0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "U2")
 					(unit 1)
@@ -6061,7 +6313,7 @@
 			(uuid "10e2c121-11b7-5468-828a-8f8d87d25ace")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "J2")
 					(unit 1)
@@ -6125,7 +6377,7 @@
 			(uuid "01504061-93c8-52a5-8f82-f835ed7e513b")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR015")
 					(unit 1)
@@ -6189,7 +6441,7 @@
 			(uuid "4641ec8f-7e02-5636-8c61-ab1efdd7ce0d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR05")
 					(unit 1)
@@ -6257,7 +6509,7 @@
 			(uuid "6dc9a1dd-6d4b-5006-99e2-459fa2f3b2db")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "C2")
 					(unit 1)
@@ -6325,7 +6577,7 @@
 			(uuid "a9af4a4a-3238-58cb-8d7f-14eb93653c6a")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "R3")
 					(unit 1)
@@ -6389,7 +6641,7 @@
 			(uuid "f7bb4528-40e8-59da-af21-a26d0f44415a")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR017")
 					(unit 1)
@@ -6453,7 +6705,7 @@
 			(uuid "99207fa6-31f6-5fb1-b1b5-ca11f461704b")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR06")
 					(unit 1)
@@ -6517,7 +6769,7 @@
 			(uuid "7a9c1a02-8a4f-5020-9a25-32fd540a7e48")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR04")
 					(unit 1)
@@ -6585,7 +6837,7 @@
 			(uuid "fbb0143c-1892-583d-99a6-284732375a8d")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "C1")
 					(unit 1)
@@ -6649,7 +6901,7 @@
 			(uuid "f5859240-2040-515d-ad6d-9831de46c508")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR016")
 					(unit 1)
@@ -6729,7 +6981,7 @@
 			(uuid "d580aa1f-3c37-5c1c-a2c4-d630efc45c10")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "U1")
 					(unit 1)
@@ -6793,7 +7045,7 @@
 			(uuid "3df437d6-9963-513b-97da-fb718c080c04")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR02")
 					(unit 1)
@@ -6857,7 +7109,7 @@
 			(uuid "cfa70653-be32-5882-84a0-aae3f605913c")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR03")
 					(unit 1)
@@ -6921,7 +7173,7 @@
 			(uuid "97ca971c-d63c-5a92-9762-3af4ecea949c")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR07")
 					(unit 1)
@@ -6987,7 +7239,7 @@
 			(uuid "1179b3a7-67dd-538b-948d-5a2d80788da0")
 		)
 		(instances
-			(project "universal_programmer_stm32f429zi"
+			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "D1")
 					(unit 1)
@@ -7001,13 +7253,101 @@
 		)
 	)
 	(embedded_fonts no)
-	(wire (pts (xy 284.48 93.98) (xy 294.64 93.98)) (stroke (width 0) (type default)) (uuid "595224da-2903-514a-8956-a7aee172249f"))
-	(global_label "12V_IN_RAW"
-		(shape bidirectional)
-		(at 294.64 93.98 0)
-		(effects (font (size 1.27 1.27)) (justify left))
-		(uuid "e2cc756d-181e-5048-9a85-d289d18b1923")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 294.64 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	(rectangle (start 340.36 172.72) (end 396.24 213.36) (stroke (width 0.254) (type dash) (color 0 90 190 1)) (fill (type none)) (uuid "0d868731-ed98-5aa7-919c-9025bd95c6b2"))
+	(text "12V DC INPUT (TO PSU VIA J2.12)" (exclude_from_sim no) (at 342.9 171.45 0) (effects (font (size 2 2) bold (color 0 90 190 1)) (justify left bottom)) (uuid "ddbc70a7-45dd-5a9f-b75d-275704a5e0c6"))
+	(symbol
+		(lib_id "Connector:Barrel_Jack_Switch")
+		(at 355.6 193.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ff0ad8e-ae13-4ebe-93c7-5defc5bf3ed2")
+		(property "Reference" "J7"
+			(at 40.64 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DC_IN_12V_3A"
+			(at 40.64 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b49fa7d-8b31-4f3b-980d-11dbc20085ff")
+		)
+		(pin "2"
+			(uuid "d7d1c4f0-66ba-40f6-aa5e-0ee33a58d2ec")
+		)
+		(pin "3"
+			(uuid "c853e162-3b0c-4979-888d-2b6e7bb2585e")
+		)
+		(instances
+			(project "main_board"
+				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(junction (at 289.56 91.44) (diameter 0) (color 0 0 0 0) (uuid "55d65520-e256-54e1-b5d2-1e980b875a31"))
+	(wire (pts (xy 363.22 190.5) (xy 370.84 190.5)) (stroke (width 0) (type default)) (uuid "e011bfbb-4595-53dd-8d9c-d87d3e59fd09"))
+	(global_label "12V_IN_RAW" (shape bidirectional) (at 370.84 190.5 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c718d6a-ba70-59a1-bbb6-e9f9e6443666") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 190.5 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(no_connect (at 363.22 193.04) (uuid "939f9f0f-1fc7-5043-8367-f7a059725bc7"))
+	(wire (pts (xy 363.22 195.58) (xy 368.3 195.58)) (stroke (width 0) (type default)) (uuid "111649e2-c923-50a0-a4b0-2640ef600b75"))
+	(wire (pts (xy 368.3 195.58) (xy 368.3 203.2)) (stroke (width 0) (type default)) (uuid "c5fcb2ab-46e3-5164-bbc3-9f8e3a1f9c75"))
+	(symbol (lib_id "power:GND") (at 368.3 203.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "8e8c9461-f29a-5e25-ab74-b3ae7e0ee71d")
+		(property "Reference" "#PWR960" (at 368.3 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 368.3 207.01 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 368.3 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 368.3 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "c621d5d2-d0a8-5d9d-a15d-a64d3a540d37"))
+		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR960") (unit 1))))
+	)
+	(global_label "TGT_VREF" (shape bidirectional) (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f9c669be-0cb3-5739-a73a-14f7758281b9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol (lib_id "power:PWR_FLAG") (at 294.64 201.93 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+		(uuid "d2bbdc96-daf7-5449-9dad-7c5b966ed816")
+		(property "Reference" "#FLG960" (at 294.64 204.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 294.64 205.74 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a95211ec-6d9a-5626-96b3-0200455f6cdf"))
+		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#FLG960") (unit 1))))
+	)
 )
