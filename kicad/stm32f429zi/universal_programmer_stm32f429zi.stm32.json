@@ -662,6 +662,20 @@
       "af": 12,
       "label": "USB_HS_D+ (N/C)",
       "note": "N/C in Rev 1 - reserved for future expansion"
+    },
+    "PF9": {
+      "mode": "gpio_input",
+      "net": "EXT_TRIG_N",
+      "pull": "none",
+      "label": "EXT_TRIG_N",
+      "note": "Active-low jig micro-switch trigger (J11.7 / J12.6); SW-enabled + 500ms continuous hold"
+    },
+    "PF10": {
+      "mode": "gpio_input",
+      "net": "TGT_DETECT_N",
+      "pull": "none",
+      "label": "TGT_DETECT_N",
+      "note": "Active-low GND-sense cable/jig presence detect (J11.9 GNDDetect / J12.4)"
     }
   },
   "peripherals": {

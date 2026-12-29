@@ -7797,10 +7797,6 @@
 		(uuid "26fde4e5-2f21-403b-8444-985ff3b6616f")
 	)
 	(no_connect
-		(at 119.38 218.44)
-		(uuid "2749b890-fd55-45c2-8a15-9ae1f07d251e")
-	)
-	(no_connect
 		(at 518.16 67.31)
 		(uuid "3e8abcd8-9177-4136-aa8f-a8338b447556")
 	)
@@ -7827,10 +7823,6 @@
 	(no_connect
 		(at 185.42 246.38)
 		(uuid "5d945d42-2940-4355-bdae-47bec777ed85")
-	)
-	(no_connect
-		(at 119.38 220.98)
-		(uuid "5ed5c6db-3a07-47e5-865b-884a52dabad0")
 	)
 	(no_connect
 		(at 119.38 175.26)
@@ -19306,5 +19298,21 @@
 				)
 			)
 		)
+	)
+	(wire (pts (xy 119.38 218.44) (xy 111.76 218.44)) (stroke (width 0) (type default)) (uuid "9cda0285-b9d9-5335-a0bf-fc8531e14826"))
+	(global_label "EXT_TRIG_N"
+		(shape input)
+		(at 111.76 218.44 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "40da4a1f-3a3e-50f6-aef7-bd29fd93d7fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+	)
+	(wire (pts (xy 119.38 220.98) (xy 111.76 220.98)) (stroke (width 0) (type default)) (uuid "d9dea18d-f921-5b5c-80fb-4718bc799a7f"))
+	(global_label "TGT_DETECT_N"
+		(shape input)
+		(at 111.76 220.98 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "6efc4a0b-5599-55d0-838a-dd6b267295e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

@@ -31,6 +31,8 @@
 | | `UPDI_DIR` | **`PD10`** *(legacy `PB14`)* | `SN74LXC1T45` (3.3 V ↔ `VREF`; frees `PB14` `OTG_HS_DM`) |
 | | `HV_BOOST_EN` | `PB12` | 12 V HV high-side enable (10 kΩ pull-down) |
 | | `HV_PULSE_EN` | `PB10` | `DG419LDY` SPDT + `AO3401A` 12 V inject (10 kΩ pull-down) |
+| **Jig Trigger & Detect** | `EXT_TRIG_N` | **`PF9`** | Active-low production jig micro-switch trigger (`J11.7` / `J12.6`, `10 kΩ` pull-up + `1 kΩ`/`100 nF` RC; SW-enabled + 500 ms hold) |
+| | `TGT_DETECT_N` | **`PF10`** | Active-low GND-sense cable/jig presence detect (`J11.9` `GNDDetect` / `J12.4`, `10 kΩ` pull-up + `1 kΩ`/`100 nF` RC) |
 | **ADC Sense** | `VREF_SENSE` | `PA0` | `ADC1_IN0` (100 kΩ / 100 kΩ divider from `TGT_VREF`) |
 | | `HV_12V_SENSE` | **`PA3`** *(legacy `PA1`)* | `ADC1_IN3` (100 kΩ / 22 kΩ divider from `+12V_HV`; frees `PA1` `ETH_RMII_REF_CLK`) |
 | **10/100 RMII Ethernet (`LAN8742A` + `HR911105A`)** | `ETH_REF_CLK` / `ETH_MDIO` / `ETH_MDC` | **`PA1` / `PA2` / `PC1`** | `AF11` (`50 MHz` from `LAN8742A` `REFCLKO` via `33 Ω`, `1.5 kΩ` `MDIO` pull-up) |

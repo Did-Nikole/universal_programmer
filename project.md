@@ -78,11 +78,14 @@ flowchart LR
 
 ### 2.4 Target Level Shifting (1.1 V – 5.5 V) & Direct 12 V HV UPDI
 - **Level Shifters**: Explicit direction-controlled dual-supply **`SN74LXC1T45DBVR`** transceivers (`U14`–`U19`, **1.1 V – 5.5 V**, `Ioff` partial-power-down when `VREF = 0 V`).
-- **SWD / JTAG / SPI / I²C Header (`J11`)**: Standard **10-pin 1.27 mm ARM Cortex Debug** (2×5) carrying `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, and `GND`, with 33 Ω series damping resistors and **MOSFET-switched 4.7 kΩ I²C pull-ups** (`Q4` `2N7002` + `Q5`/`Q6` `AO3401A` controlled by `PB9`).
-- **UPDI + 12 V HV Header (`J12`)**: Physically separate **6-pin 2.54 mm UPDI** header (`TGT_UPDI`, `GND`, `TGT_VREF`):
+- **SWD / JTAG / SPI / I²C Header (`J11`, 90° Shrouded `2×5` `2.54 mm` IDC)**: Carries `SWDIO/TMS` (`CS_N`/`SDA`), `SWCLK/TCK` (`SCK`/`SCL`), `TDI` (`MOSI`), `TDO/SWO` (`MISO`), open-drain `nSRST` (`ISP RESET`), `VREF`, `GND`, **`EXT_TRIG_N`** (Pin 7, jig micro-switch trigger), and **`TGT_DETECT_N`** (Pin 9, `GNDDetect` cable/jig presence sense), with 33 Ω series damping resistors and **MOSFET-switched 4.7 kΩ I²C pull-ups** (`Q4` `2N7002` + `Q5`/`Q6` `AO3401A` controlled by `PB9`).
+- **UPDI + 12 V HV Header (`J12`, 90° Shrouded `2×3` `2.54 mm` IDC)**: Physically separate 6-pin UPDI header (`TGT_UPDI`, `TGT_VREF`, `GND`, `TGT_DETECT_N` on Pin 4, `TGT_NRST` on Pin 5, `EXT_TRIG_N` on Pin 6):
   - Driven directly from the Bottom PSU Board's `12 VDC` input (no boost converter needed on the HV rail!) via high-side `AO3401A` (`Q1`) + `2N7002` (`Q2`) gate switch (`PB12` `HV_BOOST_EN`) and `150 Ω` current-limiting resistor.
   - 44 V-rated break-before-make SPDT switch **`DG419DY-T1-E3`** (`U9`, `PB10` `HV_PULSE_EN`, default NC = `UPDI_DATA_LV`, NO = `HV_PULSE_LIM`) isolates the 5.5 V-max `SN74LXC1T45` during 12 V pulses.
   - STM32 `ADC1` monitors both `VREF` (`PA0`) and `12V_HV` (`PA3`) before any programming or HV pulse begins.
+- **Production Jig Auto-Trigger & Cable Presence Interlock (`PF9` / `PF10`)**:
+  - `EXT_TRIG_N` (`PF9`, active-low, `10 kΩ` pull-up + `1 kΩ`/`100 nF` RC debounce) and `TGT_DETECT_N` (`PF10`, active-low GND-sense, matching RC debounce) are shared across both `J11` and `J12`.
+  - Firmware enforces a **4-way safety interlock** before auto-triggering a jig run: (1) `Jig Auto-Trigger` explicitly enabled in software (`OFF` by default), (2) `TGT_DETECT_N == LOW` (cable/jig physically seated), (3) `VREF_SENSE` within target bounds, and (4) `EXT_TRIG_N` held `LOW` continuously for **500 ms** (rejects accidental bumps/knocks).
 
 ### 2.5 Unified Split-PCB Stacked Mechanical Form Factor (`kicad/stm32f429zi/`)
 All 3 boards live in one unified KiCad 9 project (`universal_programmer_stm32f429zi.kicad_pcb`, split via plugin into separate manufacturing files):
