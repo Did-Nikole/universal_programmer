@@ -510,7 +510,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -521,14 +521,14 @@
         "pcb_color": "rgb(255, 220, 0)",
         "priority": 4,
         "schematic_color": "rgb(190, 155, 0)",
-        "track_width": 0.2,
+        "track_width": 0.16,
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.18,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.13,
@@ -546,7 +546,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -582,7 +582,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -600,7 +600,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.4,
@@ -636,7 +636,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -785,18 +785,6 @@
       },
       {
         "netclass": "HV_12V",
-        "pattern": "*HV_12V*"
-      },
-      {
-        "netclass": "HV_12V",
-        "pattern": "*HV_BOOST*"
-      },
-      {
-        "netclass": "HV_12V",
-        "pattern": "*HV_PULSE*"
-      },
-      {
-        "netclass": "HV_12V",
         "pattern": "*OLED_VCC_12V6*"
       },
       {
@@ -814,6 +802,14 @@
       {
         "netclass": "I2C_BUS",
         "pattern": "*I2C_SCL*"
+      },
+      {
+        "netclass": "HV_12V",
+        "pattern": "*HV_12V_SW*"
+      },
+      {
+        "netclass": "HV_12V",
+        "pattern": "*HV_PULSE_LIM*"
       }
     ]
   },
