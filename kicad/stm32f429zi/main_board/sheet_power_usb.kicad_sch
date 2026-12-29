@@ -3378,6 +3378,19 @@
 		)
 	)
 	(rectangle
+		(start 340.36 172.72)
+		(end 396.24 213.36)
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 0 90 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 0d868731-ed98-5aa7-919c-9025bd95c6b2)
+	)
+	(rectangle
 		(start 231.14 25.4)
 		(end 393.7 170.18)
 		(stroke
@@ -3529,6 +3542,19 @@
 		)
 		(uuid "c5a10c4d-abc7-51bd-8789-7e2c8df31105")
 	)
+	(text "12V DC INPUT (TO PSU VIA J2.12)"
+		(exclude_from_sim no)
+		(at 342.9 171.45 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 90 190 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddbc70a7-45dd-5a9f-b75d-275704a5e0c6")
+	)
 	(junction
 		(at 73.66 195.58)
 		(diameter 0)
@@ -3626,6 +3652,10 @@
 	(no_connect
 		(at 121.92 198.12)
 		(uuid "85b3764e-92ae-53ad-8767-223db611f12d")
+	)
+	(no_connect
+		(at 363.22 193.04)
+		(uuid "939f9f0f-1fc7-5043-8367-f7a059725bc7")
 	)
 	(no_connect
 		(at 71.12 93.98)
@@ -3730,6 +3760,16 @@
 			(type default)
 		)
 		(uuid "108412af-b186-5e96-a0e5-77453492bab7")
+	)
+	(wire
+		(pts
+			(xy 363.22 195.58) (xy 368.3 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "111649e2-c923-50a0-a4b0-2640ef600b75")
 	)
 	(wire
 		(pts
@@ -4333,6 +4373,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 195.58) (xy 368.3 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5fcb2ab-46e3-5164-bbc3-9f8e3a1f9c75")
+	)
+	(wire
+		(pts
 			(xy 284.48 81.28) (xy 289.56 81.28)
 		)
 		(stroke
@@ -4390,6 +4440,16 @@
 			(type default)
 		)
 		(uuid "d6604cbe-6026-5bc8-bf97-b4fd45d1e05c")
+	)
+	(wire
+		(pts
+			(xy 363.22 190.5) (xy 370.84 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e011bfbb-4595-53dd-8d9c-d87d3e59fd09")
 	)
 	(wire
 		(pts
@@ -4481,6 +4541,16 @@
 		)
 		(uuid "17fc1463-d9d9-54bd-9338-88a227920165")
 	)
+	(label "SK_USB_D-"
+		(at 116.84 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30766a58-4cc1-474b-9233-1d673d160e31")
+	)
 	(label "USB_CC2"
 		(at 78.74 71.12 0)
 		(effects
@@ -4490,6 +4560,16 @@
 			(justify left bottom)
 		)
 		(uuid "485e245e-df39-5b62-bded-6f7f1ea6eb8d")
+	)
+	(label "SK_USB_D+"
+		(at 116.84 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "538b6b3c-59a6-47ab-830c-979fa36d7ebd")
 	)
 	(label "USB_CC1"
 		(at 88.9 110.49 90)
@@ -4510,6 +4590,16 @@
 			(justify left bottom)
 		)
 		(uuid "b04501fa-d88f-5576-9f25-58e82030dfc2")
+	)
+	(label "VBUS"
+		(at 80.01 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1b757ab-0f0f-4a10-a239-f6a99af4d6e0")
 	)
 	(label "VBUS_FUSED"
 		(at 130.18 63.5 0)
@@ -4660,6 +4750,26 @@
 		(uuid "62cc0514-f0ab-561f-a12c-4ad113063991")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 363.22 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "12V_IN_RAW"
+		(shape bidirectional)
+		(at 370.84 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c718d6a-ba70-59a1-bbb6-e9f9e6443666")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.84 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4827,6 +4937,26 @@
 		(uuid "f7632684-92fe-5376-a02f-36c714424501")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 335.28 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TGT_VREF"
+		(shape bidirectional)
+		(at 294.64 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9c669be-0cb3-5739-a73a-14f7758281b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 294.64 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5642,7 +5772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "user_parts:SAMESKY_UJ20-C-H-G-SMT-1-P16-TR"
 			(at 55.88 78.74 0)
 			(effects
 				(font
@@ -6083,6 +6213,77 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Barrel_Jack_Switch")
+		(at 355.6 193.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ff0ad8e-ae13-4ebe-93c7-5defc5bf3ed2")
+		(property "Reference" "J7"
+			(at 40.64 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DC_IN_12V_3A"
+			(at 40.64 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b49fa7d-8b31-4f3b-980d-11dbc20085ff")
+		)
+		(pin "2"
+			(uuid "d7d1c4f0-66ba-40f6-aa5e-0ee33a58d2ec")
+		)
+		(pin "3"
+			(uuid "c853e162-3b0c-4979-888d-2b6e7bb2585e")
+		)
+		(instances
+			(project "main_board"
+				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 314.96 234.95 0)
 		(unit 1)
@@ -6444,6 +6645,70 @@
 			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 203.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8e8c9461-f29a-5e25-ab74-b3ae7e0ee71d")
+		(property "Reference" "#PWR960"
+			(at 368.3 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 368.3 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c621d5d2-d0a8-5d9d-a15d-a64d3a540d37")
+		)
+		(instances
+			(project "main_board"
+				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
+					(reference "#PWR960")
 					(unit 1)
 				)
 			)
@@ -6990,6 +7255,70 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 294.64 201.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d2bbdc96-daf7-5449-9dad-7c5b966ed816")
+		(property "Reference" "#FLG960"
+			(at 294.64 204.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 294.64 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a95211ec-6d9a-5626-96b3-0200455f6cdf")
+		)
+		(instances
+			(project "main_board"
+				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
+					(reference "#FLG960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 266.7 73.66 0)
 		(unit 1)
@@ -7253,101 +7582,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(rectangle (start 340.36 172.72) (end 396.24 213.36) (stroke (width 0.254) (type dash) (color 0 90 190 1)) (fill (type none)) (uuid "0d868731-ed98-5aa7-919c-9025bd95c6b2"))
-	(text "12V DC INPUT (TO PSU VIA J2.12)" (exclude_from_sim no) (at 342.9 171.45 0) (effects (font (size 2 2) bold (color 0 90 190 1)) (justify left bottom)) (uuid "ddbc70a7-45dd-5a9f-b75d-275704a5e0c6"))
-	(symbol
-		(lib_id "Connector:Barrel_Jack_Switch")
-		(at 355.6 193.04 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6ff0ad8e-ae13-4ebe-93c7-5defc5bf3ed2")
-		(property "Reference" "J7"
-			(at 40.64 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DC_IN_12V_3A"
-			(at 40.64 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
-			(at 355.6 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 355.6 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 355.6 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b49fa7d-8b31-4f3b-980d-11dbc20085ff")
-		)
-		(pin "2"
-			(uuid "d7d1c4f0-66ba-40f6-aa5e-0ee33a58d2ec")
-		)
-		(pin "3"
-			(uuid "c853e162-3b0c-4979-888d-2b6e7bb2585e")
-		)
-		(instances
-			(project "main_board"
-				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 363.22 190.5) (xy 370.84 190.5)) (stroke (width 0) (type default)) (uuid "e011bfbb-4595-53dd-8d9c-d87d3e59fd09"))
-	(global_label "12V_IN_RAW" (shape bidirectional) (at 370.84 190.5 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c718d6a-ba70-59a1-bbb6-e9f9e6443666") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 190.5 0) (effects (font (size 1.27 1.27)) (hide yes))))
-	(no_connect (at 363.22 193.04) (uuid "939f9f0f-1fc7-5043-8367-f7a059725bc7"))
-	(wire (pts (xy 363.22 195.58) (xy 368.3 195.58)) (stroke (width 0) (type default)) (uuid "111649e2-c923-50a0-a4b0-2640ef600b75"))
-	(wire (pts (xy 368.3 195.58) (xy 368.3 203.2)) (stroke (width 0) (type default)) (uuid "c5fcb2ab-46e3-5164-bbc3-9f8e3a1f9c75"))
-	(symbol (lib_id "power:GND") (at 368.3 203.2 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
-		(uuid "8e8c9461-f29a-5e25-ab74-b3ae7e0ee71d")
-		(property "Reference" "#PWR960" (at 368.3 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 368.3 207.01 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 368.3 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 368.3 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "c621d5d2-d0a8-5d9d-a15d-a64d3a540d37"))
-		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#PWR960") (unit 1))))
-	)
-	(global_label "TGT_VREF" (shape bidirectional) (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f9c669be-0cb3-5739-a73a-14f7758281b9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes))))
-	(symbol (lib_id "power:PWR_FLAG") (at 294.64 201.93 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
-		(uuid "d2bbdc96-daf7-5449-9dad-7c5b966ed816")
-		(property "Reference" "#FLG960" (at 294.64 204.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "PWR_FLAG" (at 294.64 205.74 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "" (at 294.64 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(pin "1" (uuid "a95211ec-6d9a-5626-96b3-0200455f6cdf"))
-		(instances (project "main_board" (path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/7fa74a8d-6bab-4862-99ef-b461145fabd6" (reference "#FLG960") (unit 1))))
-	)
 )

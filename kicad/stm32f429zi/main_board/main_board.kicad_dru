@@ -16,3 +16,12 @@
     (condition "A.NetClass == 'ETH_100OHM' && A.Type == 'Track' && B.Type == 'Track' && A.DiffPair != B.DiffPair")
     (constraint clearance (min 0.30mm))
 )
+
+# USB-C Receptacle (J1) Native Pad & Alignment-Peg Clearances:
+# Allow 0.15 mm copper clearance and 0.18 mm NPTH hole clearance strictly at J1
+# so PWR_5V_3A keeps full 0.25 mm clearance everywhere else on the board.
+(rule "USB-C J1 Native Pad Clearance"
+    (condition "A.MemberOfFootprint('J1') || B.MemberOfFootprint('J1')")
+    (constraint clearance (min 0.15mm))
+    (constraint hole_clearance (min 0.18mm))
+)
