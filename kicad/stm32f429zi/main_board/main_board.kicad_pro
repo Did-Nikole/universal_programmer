@@ -65,16 +65,8 @@
       ],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|110000000|19910000|65288a98-37e6-5062-85c1-87a93579fa36|c8d8f1ba-0c13-4b7f-bdd2-dd0246f5d9b6",
-          "case protrusion"
-        ],
-        [
-          "hole_clearance|102020000|25780000|d0c98b32-ae56-4772-ae71-bb9b1dc12de0|87eb1625-f56f-5e61-8466-7d5613f10a09",
-          ""
-        ],
-        [
-          "hole_clearance|107820000|25780000|118180ea-292e-496f-8a54-530591e134f8|0fecc0ea-6a34-548f-80d4-7c1753cbbab5",
-          ""
+          "lib_footprint_mismatch|27555000|47560000|5f8a6713-697d-4785-a2ad-1df9b3d4a501|00000000-0000-0000-0000-000000000000",
+          "Pin1 Mark Relocated"
         ],
         [
           "lib_footprint_mismatch|60842500|52620000|7ea1edaf-5129-5621-a688-50e67a91d50d|00000000-0000-0000-0000-000000000000",

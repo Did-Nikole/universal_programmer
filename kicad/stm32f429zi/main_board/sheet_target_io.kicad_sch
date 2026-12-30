@@ -2372,12 +2372,6 @@
 		(uuid "82236cc2-7ccd-583c-8460-42159ad4f11d")
 	)
 	(junction
-		(at 124.46 214.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8b117cf3-7c9a-4cd1-80e6-bacbdd662e16")
-	)
-	(junction
 		(at 160.02 261.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2405,6 +2399,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 219.71) (xy 123.19 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9beea0-90c2-4f9e-bb28-941ebec80001")
+	)
+	(wire
+		(pts
 			(xy 83.82 261.62) (xy 83.82 265.43)
 		)
 		(stroke
@@ -2425,23 +2429,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 217.17) (xy 124.46 217.17)
+			(xy 120.65 217.17) (xy 125.73 217.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "29551386-1578-4748-9133-a8baf98db0e1")
-	)
-	(wire
-		(pts
-			(xy 125.73 214.63) (xy 124.46 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "345dbab2-9095-548d-9d62-f0a18b46ce73")
 	)
 	(wire
 		(pts
@@ -2565,16 +2559,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 217.17) (xy 124.46 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9376c785-7467-4825-9c52-9cdae1be58c7")
-	)
-	(wire
-		(pts
 			(xy 60.96 215.9) (xy 48.26 215.9)
 		)
 		(stroke
@@ -2595,13 +2579,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 214.63) (xy 120.65 214.63)
+			(xy 123.19 214.63) (xy 125.73 214.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e13a40b1-112b-43c4-abbb-c0485542ba50")
+		(uuid "d59c9769-254a-4424-952d-37de59478b38")
 	)
 	(wire
 		(pts
@@ -2724,7 +2708,7 @@
 		(uuid "2d4a09f6-60f3-4963-8403-705676ce254f")
 	)
 	(label "EXT_TRIG_N_EXT"
-		(at 120.65 214.63 180)
+		(at 120.65 217.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4710,6 +4694,70 @@
 			(project "main_board"
 				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
 					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "356a9b9c-4116-4399-97f2-233fa8dbe078")
+		(property "Reference" "#PWR0137"
+			(at 123.19 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bec24c2-a7af-4c22-ac01-be46a0f1f06d")
+		)
+		(instances
+			(project "main_board"
+				(path "/c1cb2af8-57a8-4e9b-85b5-063dde51ece6/2500c8a3-31f5-4f28-9831-938cad2f83fd"
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
