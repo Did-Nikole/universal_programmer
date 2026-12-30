@@ -18,10 +18,11 @@
 )
 
 # USB-C Receptacle (J1) Native Pad & Alignment-Peg Clearances:
-# Allow 0.15 mm copper clearance and 0.18 mm NPTH hole clearance strictly at J1
+# Allow 0.15 mm copper clearance and 0.15 mm NPTH hole clearance strictly at J1
+# (native NPTH alignment peg to A12/B12 pad is 0.1651 mm)
 # so PWR_5V_3A keeps full 0.25 mm clearance everywhere else on the board.
 (rule "USB-C J1 Native Pad Clearance"
     (condition "A.MemberOfFootprint('J1') || B.MemberOfFootprint('J1')")
     (constraint clearance (min 0.15mm))
-    (constraint hole_clearance (min 0.18mm))
+    (constraint hole_clearance (min 0.15mm))
 )
